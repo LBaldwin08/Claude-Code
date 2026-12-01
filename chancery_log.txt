@@ -13548,3 +13548,32 @@ Call log:
 [2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=403980
 [2026-12-01 03:27:53] ERROR sending email: Connection unexpectedly closed
 [2026-12-01 03:27:53] Done.
+[2026-12-01 21:51:07] Checking for new DE court opinions...
+[2026-12-01 21:51:07] Using Playwright to fetch opinions page...
+[2026-12-01 21:51:11] Playwright found 25 opinion(s).
+[2026-12-01 21:51:11] Found 25 opinions on page.
+[2026-12-01 21:51:11] 11 new opinion(s)!
+[2026-12-01 21:51:11]   NEW: [12/01/2026] [Court of Chancery] Delano v. Invictus Special Situations Master I, L.P., et al. & Invictus Global Management, LLC, et al. v. Invictus Special Situations I, L.P., et al | C.A. No. 2026-1137-TJF --&-- 2026-1280-TJF | FoxM.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404260
+[2026-12-01 21:51:11]   NEW: [12/01/2026] [Court of Chancery] Forian Holdings LLC (f/k/a Forian Inc.,), et al. v. Symphony Health Solutions Corporation, et al. | 2026-0686-LWW | WillV.C.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404200
+[2026-12-01 21:51:11]   NEW: [12/01/2026] [Court of Chancery] InterDigital Patent Holdings, Inc. et al. v. Walmart Inc. | 2026-0657-KHL | LachmundV.C.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404210
+[2026-12-01 21:51:11]   NEW: [12/01/2026] [Superior Court] DOE V. CAPITAL SCHOOL DISTRICT ET AL. | K22C-10-022 JJC | ClarkR.J.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404280
+[2026-12-01 21:51:11]   NEW: [12/01/2026] [Supreme Court(Superior Court)] Shiwpal v. State | 162, 2026 | LeGrowJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404270
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Court of Chancery)] Anderson, Bonita vs. Belvie C. Haygood, III | 479, 2026 | ZurnJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404080
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Bradley v. State | 319, 2026 | LeGrowJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404010
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Roberts, Wanda vs. Moffa Construction Company, LLC. | 92, 2026 | LeGrowJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404070
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Staats v. State | 514, 2025 | LeGrowJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404020
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Tamba v. State | 471, 2026 | ZurnJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404100
+[2026-12-01 21:51:11]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Taylor v. State | 292, 2026 | GriffithsJ.
+[2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404040
+[2026-12-01 21:51:11] ERROR sending email: Connection unexpectedly closed
+[2026-12-01 21:51:11] Done.
