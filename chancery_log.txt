@@ -13509,3 +13509,42 @@ Call log:
 [2026-11-30 12:49:52] Found 25 opinions on page.
 [2026-11-30 12:49:52] No new opinions.
 [2026-11-30 12:49:52] Done.
+[2026-12-01 03:27:49] Checking for new DE court opinions...
+[2026-12-01 03:27:49] Using Playwright to fetch opinions page...
+[2026-12-01 03:27:53] Playwright found 25 opinion(s).
+[2026-12-01 03:27:53] Found 25 opinions on page.
+[2026-12-01 03:27:53] 16 new opinion(s)!
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Court of Chancery] Ling Chai, et al. v. Lincoln Frank, John Cook and Jenzabar, Inc. | 2026-0727-LWW | WillV.C.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404140
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Court of Chancery] Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc. | 2025-1439 KMM | MillerJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404170
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Superior Court] Hichez v. Delmarva Power & Light Company, et al. | N19C-10-273 KMM | MillerJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404190
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Superior Court] JCDP-6 AI LLC, JCDP-6 QP LLC, VR Fund, L.P., and Neha Singh v. Infinite Reality, Inc. | N25C-06-034 KMM CCLD | MillerJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404120
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Superior Court] Marquisa Edmond v. Bayhealth Medical Center INC. d/b/a Bayhealth Hospital et al. | K26C-01-003 NEP | PrimosJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404160
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Superior Court] Taneasha Ratchford v. Ken Brown State Farm Agency | N26C-03-371 SPL | LuggJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404150
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Superior Court] USP Maryland, Inc. v. Raley | N23C-07-132 EMD CCLD | DavisP.J.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404180
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Court of Chancery)] Dr. David M. Goldenberg v. Immunomedics, Inc. | 64, 2026 | ZurnJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404090
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Court of Chancery)] Eric Bischoff v. Robert S. Martin, et al. | 456, 2026 | GriffithsJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404050
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Garcia-Vincente v. State | 65, 2026 | TraynorJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404060
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Lauer v. State | 21, 2026 | LeGrowJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404110
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Murphy v. State | 42, 2026 | LeGrowJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404000
+[2026-12-01 03:27:53]   NEW: [11/30/2026] [Supreme Court(Superior Court)] Rodriguez v. State | 27, 2026 | TraynorJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404130
+[2026-12-01 03:27:53]   NEW: [11/25/2026] [Court of Chancery] In re R1 RCM Inc. Merger Litigation | C.A. No. 2025-1067-JTL | LasterV.C.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404030
+[2026-12-01 03:27:53]   NEW: [11/25/2026] [Supreme Court(Superior Court)] Fletcher, Doreen vs. Christiana Care | 180, 2026 | GriffithsJ.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=403990
+[2026-12-01 03:27:53]   NEW: [11/25/2026] [Supreme Court(Superior Court)] IMO the Petition of Donald Schiavello for a Writ of Mandamus | 317, 2026 | SeitzC.J.
+[2026-12-01 03:27:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=403980
+[2026-12-01 03:27:53] ERROR sending email: Connection unexpectedly closed
+[2026-12-01 03:27:53] Done.
