@@ -13577,3 +13577,22 @@ Call log:
 [2026-12-01 21:51:11]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404040
 [2026-12-01 21:51:11] ERROR sending email: Connection unexpectedly closed
 [2026-12-01 21:51:11] Done.
+[2026-12-02 17:12:18] Checking for new DE court opinions...
+[2026-12-02 17:12:18] Using Playwright to fetch opinions page...
+[2026-12-02 17:12:22] Playwright found 25 opinion(s).
+[2026-12-02 17:12:22] Found 25 opinions on page.
+[2026-12-02 17:12:22] 6 new opinion(s)!
+[2026-12-02 17:12:22]   NEW: [12/02/2026] [Superior Court] Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC | N24C-09-104 PAW CCLD | WinstonJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404310
+[2026-12-02 17:12:22]   NEW: [12/01/2026] [Superior Court] Adage Investment Partners, LLC v. Bounce AI, Inc. | N25C-10-327 KMM CCLD | MillerJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404300
+[2026-12-02 17:12:22]   NEW: [12/01/2026] [Supreme Court(Family Court)] Matthews, Porter vs. Marie Hughes | 263, 2026 | ZurnJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404230
+[2026-12-02 17:12:22]   NEW: [12/01/2026] [Supreme Court(Family Court)] Smith, Simon vs. Marissa Fisher | 165, 2026 | GriffithsJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404220
+[2026-12-02 17:12:22]   NEW: [12/01/2026] [Supreme Court(Superior Court)] LaBarge v. State | 240, 2026 | LeGrowJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404250
+[2026-12-02 17:12:22]   NEW: [11/30/2026] [Court of Chancery] Flagler Holdings VI Beta, Inc., et al. vs. Airline Accommodations Solutions, LLC, et al. | 2023-0050 SKR | RennieJ.
+[2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404290
+[2026-12-02 17:12:23] ERROR sending email: Connection unexpectedly closed
+[2026-12-02 17:12:23] Done.
