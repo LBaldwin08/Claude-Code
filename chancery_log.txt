@@ -13596,3 +13596,22 @@ Call log:
 [2026-12-02 17:12:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404290
 [2026-12-02 17:12:23] ERROR sending email: Connection unexpectedly closed
 [2026-12-02 17:12:23] Done.
+[2026-12-03 18:59:10] Checking for new DE court opinions...
+[2026-12-03 18:59:10] Using Playwright to fetch opinions page...
+[2026-12-03 18:59:14] Playwright found 25 opinion(s).
+[2026-12-03 18:59:14] Found 25 opinions on page.
+[2026-12-03 18:59:14] 6 new opinion(s)!
+[2026-12-03 18:59:14]   NEW: [12/03/2026] [Court of Chancery] Charlie Javice v. JPMorgan Chase Bank, N.A., JPMorgan Chase & Co., and TAPD, LLC and Olivier Amar v. JPMorgan Chasebank, N.A., et al. | C.A.2022-1179-CDW--&-- 2023-0040-CDW | WrightM.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404380
+[2026-12-03 18:59:14]   NEW: [12/03/2026] [Superior Court] State v. Eric Witherspoon | 9610003447, 9510020272 | MillerJ.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404370
+[2026-12-03 18:59:14]   NEW: [12/03/2026] [Supreme Court(Court of Chancery)] Nautic Partners IX, L.P. vs. Enhabit, Inc. | 179, 2026 | GriffithsJ.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404360
+[2026-12-03 18:59:14]   NEW: [12/02/2026] [Superior Court] King, et al. v. Pabin Ventures, LLC, et al | N26C-08-289 FJJ | JonesJ.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404330
+[2026-12-03 18:59:14]   NEW: [12/02/2026] [Supreme Court(Superior Court)] Pitts v. State | 520, 2025 | GriffithsJ.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404320
+[2026-12-03 18:59:14]   NEW: [11/30/2026] [Superior Court] Palmer v. Advanced Solar Heating & Cooling of Maryland, Inc. | N24C-02-149 DJB | BrennanJ.
+[2026-12-03 18:59:14]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404350
+[2026-12-03 18:59:15] ERROR sending email: Connection unexpectedly closed
+[2026-12-03 18:59:15] Done.
