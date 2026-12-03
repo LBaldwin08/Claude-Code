@@ -4772,3 +4772,26 @@
 [2026-12-02 12:22:35] [cdc_newsroom] No new items.
 [2026-12-02 12:22:35] No new cyclospora + Taylor Farms/Taco Bell matches.
 [2026-12-02 12:22:35] Done.
+[2026-12-03 16:24:00] Checking for new FDA/CDC cyclospora items...
+[2026-12-03 16:24:00] [fda_outbreaks] Fetching https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+[2026-12-03 16:24:00]   Using Playwright headless browser for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+[2026-12-03 16:24:04]   Playwright loaded page: 'Investigations of Foodborne Illness Outbreaks | FDA' (1017851 chars)
+[2026-12-03 16:24:05]   Playwright found 94 item(s) with configured selector
+[2026-12-03 16:24:05] [fda_outbreaks] Found 94 item(s) on page.
+[2026-12-03 16:24:05] [fda_outbreaks] No new items.
+[2026-12-03 16:24:05] [fda_recalls] Fetching https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml
+[2026-12-03 16:24:05] [fda_recalls] ERROR: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
+[2026-12-03 16:24:05] [cdc_cyclospora] Fetching https://www.cdc.gov/cyclosporiasis/outbreaks/index.html
+[2026-12-03 16:24:05]   Using Playwright headless browser for https://www.cdc.gov/cyclosporiasis/outbreaks/index.html
+[2026-12-03 16:24:07]   Playwright loaded page: 'Cyclosporiasis Outbreaks and Investigations | Cyclosporiasis | CDC' (65156 chars)
+[2026-12-03 16:24:07]   Playwright found 5 item(s) with configured selector
+[2026-12-03 16:24:07] [cdc_cyclospora] Found 5 item(s) on page.
+[2026-12-03 16:24:07] [cdc_cyclospora] No new items.
+[2026-12-03 16:24:07] [cdc_newsroom] Fetching https://www.cdc.gov/media/index.html
+[2026-12-03 16:24:07]   Using Playwright headless browser for https://www.cdc.gov/media/index.html
+[2026-12-03 16:24:10]   Playwright loaded page: 'CDC Newsroom | CDC' (100185 chars)
+[2026-12-03 16:24:10]   Playwright found 11 item(s) with configured selector
+[2026-12-03 16:24:10] [cdc_newsroom] Found 11 item(s) on page.
+[2026-12-03 16:24:10] [cdc_newsroom] No new items.
+[2026-12-03 16:24:10] No new cyclospora + Taylor Farms/Taco Bell matches.
+[2026-12-03 16:24:10] Done.
