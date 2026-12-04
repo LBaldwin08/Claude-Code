@@ -68,16 +68,21 @@ filings through <latest filing date>". Sections, in order:
    CEO, website.
 2. **Business overview** — 2–3 paragraphs: what it sells, to whom, how it makes money.
 3. **Segments and revenue mix** — table by segment and/or region with % of total.
-4. **Financial summary** — 3-year annual table + latest quarter vs prior-year
-   quarter: revenue, growth %, operating income and margin, net income, diluted
-   EPS, operating cash flow, capex, free cash flow (OCF − capex, labeled as a
-   calculation), cash, debt, buybacks/dividends. State units ($M).
+4. **Financial summary** — one table: the last 3 fiscal years plus a
+   **trailing twelve months (TTM)** column to the latest 10-Q (from the
+   script's `ttm` output; omit it when the latest filing is the 10-K). Rows:
+   revenue, growth % (TTM vs the prior TTM), operating income and margin, net
+   income, diluted EPS (TTM EPS is a sum of periods — mark approximate),
+   operating cash flow, capex, free cash flow (OCF − capex, labeled as a
+   calculation). Do not use year-to-date columns. State units ($M) and the TTM
+   formula (FY + current YTD − prior-year YTD) under the table. A quarterly
+   revenue/margin chart is optional; it must not repeat the table's numbers.
 5. **Strategy and outlook** — management's stated priorities and guidance, quoted or closely paraphrased.
 6. **Recent developments** — dated list of the last ~12 months of material events (from 8-Ks).
 7. **Leadership and governance** — executives, board chair, board size/independence, CEO pay.
 8. **Key risks** — 5–8 bullets, company-specific.
 9. **Competitive landscape** — competitors named in the 10-K, plus positioning.
-10. **Capital allocation** — buybacks, dividends, M&A, leverage.
+10. **Capital allocation** — buybacks and dividends (fiscal years + TTM), M&A, cash, debt and net debt at the latest balance sheet date.
 11. **Sources** — every filing used, with form, date and link.
 
 ## Rules

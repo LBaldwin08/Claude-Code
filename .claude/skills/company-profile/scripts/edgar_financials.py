@@ -13,7 +13,8 @@ Writes to DIR (default ./edgar_<ticker>):
 and prints a Markdown summary.
 
 Every figure is taken from the MOST RECENT 10-K (annual, up to 3 fiscal years)
-or MOST RECENT 10-Q (latest quarter and year-to-date), so prior periods are on
+or MOST RECENT 10-Q (latest quarter and year-to-date), plus a computed
+trailing-twelve-months (TTM) column = FY + current YTD - prior-year YTD, so prior periods are on
 the restated, current basis (e.g. after stock splits) and each number has an
 accession number to cite.
 """
@@ -94,6 +95,38 @@ def table(gaap, accn, want_flow, want_stock, flow_filter):
                 break
     return res
 
+def ttm(summary):
+    """Trailing twelve months for flow items: last fiscal year + current YTD - prior-year YTD.
+
+    If the latest 10-K is newer than the latest 10-Q, TTM is simply the fiscal year.
+    Per-share TTM (EPS) is a sum of periods and therefore approximate.
+    """
+    ann, ytd = summary.get("annual"), summary.get("ytd")
+    if not ann: return None
+    if not ytd or ytd["source"]["filed"] < ann["source"]["filed"]:
+        out = {}
+        for name, d in ann["data"].items():
+            if ".." in next(iter(d["values"])):
+                p, v = max(d["values"].items())
+                out[name] = {"unit": d["unit"], "period": p, "value": v}
+        return {"method": "latest fiscal year (no newer 10-Q)", "data": out}
+    out = {}
+    for name, a in ann["data"].items():
+        y = ytd["data"].get(name)
+        if not y or ".." not in next(iter(a["values"])): continue
+        fy_p, fy_v = max(a["values"].items(), key=lambda kv: kv[0].split("..")[1])
+        periods = sorted(y["values"].items(), key=lambda kv: kv[0].split("..")[1])
+        if len(periods) < 2: continue
+        (prior_p, prior_v), (cur_p, cur_v) = periods[-2], periods[-1]
+        prior_end, cur_end = prior_p.split("..")[1], cur_p.split("..")[1]
+        if not (prior_end <= fy_p.split("..")[1] < cur_end): continue
+        start = prior_end  # TTM runs from the day after prior YTD end to current YTD end
+        out[name] = {"unit": a["unit"], "period": f"after {start}..{cur_end}",
+                     "value": fy_v + cur_v - prior_v,
+                     "approximate": a["unit"].startswith("USD/"),
+                     "calc": f"{fy_p} + {cur_p} - {prior_p}"}
+    return {"method": "FY + current YTD - prior-year YTD", "source_10k": ann["source"], "source_10q": ytd["source"], "data": out}
+
 def fmt(v, unit):
     if unit.startswith("USD/"): return f"{v:,.2f}"
     if unit == "USD": return f"{v/1e6:,.0f}"
@@ -150,6 +183,7 @@ def main():
         q = latest["10-Q"]
         summary["quarter"] = {"source": q, "data": table(gaap, q["accession"], FLOW, STOCK, lambda x: 80 < (days(x) or 0) < 100)}
         summary["ytd"] = {"source": q, "data": table(gaap, q["accession"], FLOW, {}, lambda x: (days(x) or 0) > 170)}
+    summary["ttm"] = ttm(summary)
     json.dump(summary, open(f"{out}/summary.json", "w"), indent=2)
 
     # Markdown printout
@@ -166,6 +200,12 @@ def main():
         for name, d in s["data"].items():
             vals = " | ".join(f"{p}: {fmt(v, d['unit'])}" for p, v in d["values"].items())
             print(f"- {name} [{d['concept']}]: {vals}")
+    t = summary.get("ttm")
+    if t:
+        print(f"\n## TTM — {t['method']} (USD millions except per share)")
+        for name, d in t["data"].items():
+            approx = " (approx.)" if d.get("approximate") else ""
+            print(f"- {name}: {fmt(d['value'], d['unit'])}{approx}  [{d.get('calc', d['period'])}]")
     print(f"\nWrote {out}/summary.json")
 
 if __name__ == "__main__":
