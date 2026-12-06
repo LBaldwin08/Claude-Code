@@ -48759,3 +48759,207 @@ Call log:
 [2026-12-05 21:27:52] Sending email: 11 new item(s) across 4 state(s).
 [2026-12-05 21:27:52] ERROR sending email: Connection unexpectedly closed
 [2026-12-05 21:27:52] Done.
+[2026-12-06 21:25:25] Checking for new AG press releases...
+[2026-12-06 21:25:25] Checking 50 state(s).
+[2026-12-06 21:25:25] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-06 21:25:25]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-06 21:25:29]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (244189 chars)
+[2026-12-06 21:25:29]   Playwright found 27 item(s) with configured selector
+[2026-12-06 21:25:29] [AL] Found 27 item(s) on page.
+[2026-12-06 21:25:29] [AL] No new items.
+[2026-12-06 21:25:29] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-06 21:25:29] [AK] Found 50 item(s) on page.
+[2026-12-06 21:25:29] [AK] No new items.
+[2026-12-06 21:25:29] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-06 21:25:30] [AZ] Found 10 item(s) on page.
+[2026-12-06 21:25:30] [AZ] No new items.
+[2026-12-06 21:25:30] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-06 21:25:31] [AR] Found 50 item(s) on page.
+[2026-12-06 21:25:31] [AR] No new items.
+[2026-12-06 21:25:31] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-06 21:25:31] [CA] Found 10 item(s) on page.
+[2026-12-06 21:25:31] [CA] No new items.
+[2026-12-06 21:25:31] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-06 21:25:31] [CO] Found 50 item(s) on page.
+[2026-12-06 21:25:31] [CO] No new items.
+[2026-12-06 21:25:31] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-06 21:25:32] [CT] Found 33 item(s) on page.
+[2026-12-06 21:25:32] [CT] 2 new item(s):
+[2026-12-06 21:25:32]   NEW: Attorney General Tong Statement on Decision by Senator Schumer Not to Seek Re-Election | 12/6/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-statement-on-decision-by-senator-schumer-not-to-seek-re-election
+[2026-12-06 21:25:32]   NEW: Attorney General William Tong Statement Following Fatal Attack on Jacky Jie Cai Liang | 12/5/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang
+[2026-12-06 21:25:32] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-06 21:25:33] [DE] Found 300 item(s) on page.
+[2026-12-06 21:25:33] [DE] No new items.
+[2026-12-06 21:25:33] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-06 21:25:33] [FL] Found 20 item(s) on page.
+[2026-12-06 21:25:33] [FL] No new items.
+[2026-12-06 21:25:33] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-06 21:25:33] [GA] Found 11 item(s) on page.
+[2026-12-06 21:25:33] [GA] No new items.
+[2026-12-06 21:25:33] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-06 21:25:34] [HI] Found 26 item(s) on page.
+[2026-12-06 21:25:34] [HI] No new items.
+[2026-12-06 21:25:34] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-06 21:25:34]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-06 21:25:37]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (68938 chars)
+[2026-12-06 21:25:37]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-06 21:25:37] [ID] Found 28 item(s) on page.
+[2026-12-06 21:25:37] [ID] No new items.
+[2026-12-06 21:25:37] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-06 21:25:38] [IL] Found 50 item(s) on page.
+[2026-12-06 21:25:38] [IL] No new items.
+[2026-12-06 21:25:38] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-06 21:25:39] [IN] Found 34 item(s) on page.
+[2026-12-06 21:25:39] [IN] No new items.
+[2026-12-06 21:25:39] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-06 21:25:39] [IA] Found 10 item(s) on page.
+[2026-12-06 21:25:39] [IA] No new items.
+[2026-12-06 21:25:39] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-06 21:25:39]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-06 21:25:42]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-06 21:25:42]   Playwright: page loaded but no links matched — check selectors
+[2026-12-06 21:25:42]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-06 21:25:42]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-06 21:26:03]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-06 21:26:23]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-06 21:26:23] [KS] No items returned (fetch failed or empty page).
+[2026-12-06 21:26:23] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-06 21:26:24] [KY] Found 27 item(s) on page.
+[2026-12-06 21:26:24] [KY] No new items.
+[2026-12-06 21:26:24] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-06 21:26:25] [LA] Found 20 item(s) on page.
+[2026-12-06 21:26:25] [LA] No new items.
+[2026-12-06 21:26:25] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-06 21:26:25] [ME] Found 22 item(s) on page.
+[2026-12-06 21:26:25] [ME] No new items.
+[2026-12-06 21:26:25] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-06 21:26:26] [MD] Found 50 item(s) on page.
+[2026-12-06 21:26:26] [MD] No new items.
+[2026-12-06 21:26:26] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-06 21:26:26]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-06 21:26:29]   Playwright loaded page: 'News and Announcements | Mass.gov' (180105 chars)
+[2026-12-06 21:26:29]   Playwright found 15 item(s) with configured selector
+[2026-12-06 21:26:29] [MA] Found 15 item(s) on page.
+[2026-12-06 21:26:29] [MA] No new items.
+[2026-12-06 21:26:29] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-06 21:26:29]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-06 21:26:33]   Playwright loaded page: 'Attorney General: Press Releases' (376953 chars)
+[2026-12-06 21:26:33]   Playwright found 10 item(s) with configured selector
+[2026-12-06 21:26:33] [MI] Found 10 item(s) on page.
+[2026-12-06 21:26:33] [MI] No new items.
+[2026-12-06 21:26:33] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-06 21:26:33] [MN] Found 50 item(s) on page.
+[2026-12-06 21:26:33] [MN] No new items.
+[2026-12-06 21:26:33] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-06 21:26:33] [MS] Found 1 item(s) on page.
+[2026-12-06 21:26:33] [MS] No new items.
+[2026-12-06 21:26:33] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-06 21:26:34] [MO] Found 50 item(s) on page.
+[2026-12-06 21:26:34] [MO] No new items.
+[2026-12-06 21:26:34] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-06 21:26:34] [MT] Found 10 item(s) on page.
+[2026-12-06 21:26:34] [MT] No new items.
+[2026-12-06 21:26:34] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-06 21:26:34] [NE] Found 10 item(s) on page.
+[2026-12-06 21:26:34] [NE] No new items.
+[2026-12-06 21:26:34] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-06 21:26:35] [NV] Found 50 item(s) on page.
+[2026-12-06 21:26:35] [NV] No new items.
+[2026-12-06 21:26:35] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-06 21:26:35]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-06 21:26:38]   Playwright loaded page: 'Access Denied' (316 chars)
+[2026-12-06 21:26:38]   Playwright: page loaded but no links matched — check selectors
+[2026-12-06 21:26:38]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-06 21:26:38]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-06 21:26:58]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-06 21:27:18]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-06 21:27:18] [NH] No items returned (fetch failed or empty page).
+[2026-12-06 21:27:18] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-06 21:27:20] [NJ] Found 5 item(s) on page.
+[2026-12-06 21:27:20] [NJ] No new items.
+[2026-12-06 21:27:20] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-06 21:27:21] [NM] Found 14 item(s) on page.
+[2026-12-06 21:27:21] [NM] No new items.
+[2026-12-06 21:27:21] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-06 21:27:21] [NY] Found 25 item(s) on page.
+[2026-12-06 21:27:21] [NY] No new items.
+[2026-12-06 21:27:21] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-06 21:27:25]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-06 21:27:45]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-06 21:28:08]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-06 21:28:08] [NC] No items returned (fetch failed or empty page).
+[2026-12-06 21:28:08] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-06 21:28:08] [ND] Found 10 item(s) on page.
+[2026-12-06 21:28:08] [ND] No new items.
+[2026-12-06 21:28:08] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-06 21:28:08] [OH] Found 10 item(s) on page.
+[2026-12-06 21:28:08] [OH] No new items.
+[2026-12-06 21:28:08] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-06 21:28:08]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-06 21:28:12]   Playwright loaded page: 'News Releases' (847422 chars)
+[2026-12-06 21:28:12]   Playwright: page loaded but no links matched — check selectors
+[2026-12-06 21:28:12]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-06 21:28:12] [OK] No items returned (fetch failed or empty page).
+[2026-12-06 21:28:12] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-06 21:28:13] [OR] Found 10 item(s) on page.
+[2026-12-06 21:28:13] [OR] No new items.
+[2026-12-06 21:28:13] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-06 21:28:14] [PA] Found 12 item(s) on page.
+[2026-12-06 21:28:14] [PA] No new items.
+[2026-12-06 21:28:14] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-06 21:28:14] [RI] Found 10 item(s) on page.
+[2026-12-06 21:28:14] [RI] No new items.
+[2026-12-06 21:28:14] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-06 21:28:14]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-06 21:28:17]   Playwright loaded page: 'News - South Carolina Attorney General' (109079 chars)
+[2026-12-06 21:28:17]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-06 21:28:17] [SC] Found 9 item(s) on page.
+[2026-12-06 21:28:17] [SC] No new items.
+[2026-12-06 21:28:17] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-06 21:28:17]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-06 21:28:20]   Playwright loaded page: 'South Dakota Attorney General' (36019 chars)
+[2026-12-06 21:28:20]   Playwright found 1 item(s) with fallback 'a' selector
+[2026-12-06 21:28:20] [SD] Found 1 item(s) on page.
+[2026-12-06 21:28:20] [SD] No new items.
+[2026-12-06 21:28:20] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-06 21:28:20]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-06 21:28:41]   Attempt 2/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-06 21:29:01]   Attempt 3/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-06 21:29:01] [TN] No items returned (fetch failed or empty page).
+[2026-12-06 21:29:01] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-06 21:29:01] [TX] Found 50 item(s) on page.
+[2026-12-06 21:29:01] [TX] No new items.
+[2026-12-06 21:29:01] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-06 21:29:01]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-06 21:29:04]   Playwright loaded page: 'Press Releases - Utah Attorney General' (304463 chars)
+[2026-12-06 21:29:04]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-06 21:29:04] [UT] Found 50 item(s) on page.
+[2026-12-06 21:29:04] [UT] No new items.
+[2026-12-06 21:29:04] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-06 21:29:04] [VT] Found 50 item(s) on page.
+[2026-12-06 21:29:04] [VT] No new items.
+[2026-12-06 21:29:04] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-06 21:29:06] [VA] Found 50 item(s) on page.
+[2026-12-06 21:29:06] [VA] No new items.
+[2026-12-06 21:29:06] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-06 21:29:06] [WA] Found 15 item(s) on page.
+[2026-12-06 21:29:06] [WA] No new items.
+[2026-12-06 21:29:06] [WV] Fetching https://ago.wv.gov/news
+[2026-12-06 21:29:06]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-06 21:29:09]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55809 chars)
+[2026-12-06 21:29:09]   Playwright found 30 item(s) with configured selector
+[2026-12-06 21:29:09] [WV] Found 30 item(s) on page.
+[2026-12-06 21:29:09] [WV] No new items.
+[2026-12-06 21:29:09] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-06 21:29:09]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-06 21:29:13]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1603922 chars)
+[2026-12-06 21:29:13]   Playwright found 50 item(s) with configured selector
+[2026-12-06 21:29:13] [WI] Found 50 item(s) on page.
+[2026-12-06 21:29:13] [WI] No new items.
+[2026-12-06 21:29:13] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-06 21:29:14] [WY] Found 2 item(s) on page.
+[2026-12-06 21:29:14] [WY] No new items.
+[2026-12-06 21:29:14] States with fetch errors: KS, NH, NC, OK, TN
+[2026-12-06 21:29:14] Sending email: 2 new item(s) across 1 state(s).
+[2026-12-06 21:29:14] ERROR sending email: Connection unexpectedly closed
+[2026-12-06 21:29:14] Done.
