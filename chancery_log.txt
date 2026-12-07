@@ -13688,3 +13688,14 @@ Call log:
 [2026-12-07 05:49:13] Found 25 opinions on page.
 [2026-12-07 05:49:13] No new opinions.
 [2026-12-07 05:49:13] Done.
+[2026-12-07 18:14:35] Checking for new DE court opinions...
+[2026-12-07 18:14:35] Using Playwright to fetch opinions page...
+[2026-12-07 18:14:41] Playwright found 25 opinion(s).
+[2026-12-07 18:14:41] Found 25 opinions on page.
+[2026-12-07 18:14:41] 2 new opinion(s)!
+[2026-12-07 18:14:41]   NEW: [12/07/2026] [Court of Chancery] Lawrence E. Pinczower v. Hava Nation Corp. | C.A. No. 2025-1011-DH (BWD) | David, Bonnie W.V.C.
+[2026-12-07 18:14:41]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404460
+[2026-12-07 18:14:41]   NEW: [12/07/2026] [Court of Chancery] Minnie Sarwal v. NephroSant, Inc., | C.A. No. 2026-0756-LM (BWD) | David, Bonnie W.V.C.
+[2026-12-07 18:14:41]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404480
+[2026-12-07 18:14:41] ERROR sending email: Connection unexpectedly closed
+[2026-12-07 18:14:41] Done.
