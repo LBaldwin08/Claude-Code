@@ -13710,3 +13710,16 @@ Call log:
 [2026-12-08 06:12:26]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404490
 [2026-12-08 06:12:27] ERROR sending email: Connection unexpectedly closed
 [2026-12-08 06:12:27] Done.
+[2026-12-08 18:54:30] Checking for new DE court opinions...
+[2026-12-08 18:54:30] Using Playwright to fetch opinions page...
+[2026-12-08 18:54:34] Playwright found 25 opinion(s).
+[2026-12-08 18:54:34] Found 25 opinions on page.
+[2026-12-08 18:54:34] 3 new opinion(s)!
+[2026-12-08 18:54:34]   NEW: [12/07/2026] [Superior Court] Bowman v. Duran-Mardigal, et al. | N23C-04-059 DJB | BrennanJ.
+[2026-12-08 18:54:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404520
+[2026-12-08 18:54:34]   NEW: [12/07/2026] [Supreme Court(Superior Court)] Pierce v. State | 58, 2026 | GriffithsJ.
+[2026-12-08 18:54:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404470
+[2026-12-08 18:54:34]   NEW: [12/07/2026] [Supreme Court(Superior Court)] Sadler v. State | 265, 2026 | ZurnJ.
+[2026-12-08 18:54:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404510
+[2026-12-08 18:54:34] ERROR sending email: Connection unexpectedly closed
+[2026-12-08 18:54:34] Done.
