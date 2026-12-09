@@ -13729,3 +13729,22 @@ Call log:
 [2026-12-09 03:59:32] Found 25 opinions on page.
 [2026-12-09 03:59:32] No new opinions.
 [2026-12-09 03:59:32] Done.
+[2026-12-09 17:44:27] Checking for new DE court opinions...
+[2026-12-09 17:44:27] Using Playwright to fetch opinions page...
+[2026-12-09 17:44:31] Playwright found 25 opinion(s).
+[2026-12-09 17:44:31] Found 25 opinions on page.
+[2026-12-09 17:44:31] 6 new opinion(s)!
+[2026-12-09 17:44:31]   NEW: [12/09/2026] [Court of Chancery] Kaul v. CloudFlare, Inc. | C.A. No. 2026-0810-JTL | LasterV.C.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404580
+[2026-12-09 17:44:31]   NEW: [12/08/2026] [Superior Court] Wilson, III v. The Delaware Department of Insurance | N26A-09-003 DJB | BrennanJ.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404560
+[2026-12-09 17:44:31]   NEW: [12/08/2026] [Supreme Court(Family Court)] Pinehurst, Samantha vs. Christian Pinehurst III | 130, 2026 | LeGrowJ.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404530
+[2026-12-09 17:44:31]   NEW: [12/08/2026] [Supreme Court(Superior Court)] Cooper v. State | 332, 2026 | ZurnJ.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404570
+[2026-12-09 17:44:31]   NEW: [12/08/2026] [Supreme Court(Superior Court)] Lemon v. State | 100, 2026 | GriffithsJ.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404550
+[2026-12-09 17:44:31]   NEW: [12/08/2026] [Supreme Court(Superior Court)] Monroe v. State | 292, 2025 | LeGrowJ.
+[2026-12-09 17:44:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404540
+[2026-12-09 17:44:32] ERROR sending email: Connection unexpectedly closed
+[2026-12-09 17:44:32] Done.
