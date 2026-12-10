@@ -49401,3 +49401,237 @@ Call log:
 [2026-12-09 00:17:48] Sending email: 18 new item(s) across 16 state(s).
 [2026-12-09 00:17:48] ERROR sending email: Connection unexpectedly closed
 [2026-12-09 00:17:48] Done.
+[2026-12-10 04:23:33] Checking for new AG press releases...
+[2026-12-10 04:23:33] Checking 50 state(s).
+[2026-12-10 04:23:33] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-10 04:23:33]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-10 04:23:37]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (244189 chars)
+[2026-12-10 04:23:37]   Playwright found 27 item(s) with configured selector
+[2026-12-10 04:23:37] [AL] Found 27 item(s) on page.
+[2026-12-10 04:23:37] [AL] No new items.
+[2026-12-10 04:23:37] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-10 04:23:37]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-10 04:23:57]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-10 04:24:17]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-10 04:24:17] [AK] No items returned (fetch failed or empty page).
+[2026-12-10 04:24:17] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-10 04:24:17] [AZ] Found 10 item(s) on page.
+[2026-12-10 04:24:17] [AZ] 1 new item(s):
+[2026-12-10 04:24:17]   NEW: Attorney General Mayes Urges DHS to Abandon Proposed Surprise Immigration Detention Facility, Calls Draft Assessment Grossly Deficient |  | https://www.azag.gov/press-release/attorney-general-mayes-urges-dhs-abandon-proposed-surprise-immigration-detention
+[2026-12-10 04:24:17] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-10 04:24:18] [AR] Found 50 item(s) on page.
+[2026-12-10 04:24:18] [AR] 1 new item(s):
+[2026-12-10 04:24:18]   NEW: Wednesday, December 09, 2026Attorney General Griffin Meets with Community Leaders in Siloam Springs, Directs $250,000 to Aid Victims of TornadoRead More > |  | https://arkansasag.gov/news-release/attorney-general-griffin-meets-with-community-leaders-in-siloam-springs-directs-250000-to-aid-victims-of-tornado/
+[2026-12-10 04:24:18] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-10 04:24:18] [CA] Found 10 item(s) on page.
+[2026-12-10 04:24:18] [CA] 3 new item(s):
+[2026-12-10 04:24:18]   NEW: Attorney General Bonta Announces Agreement with City of Los Angeles to Ensure Transparency and Voting Rights in 2031 Redistricting Process | Wed, 09 Dec 2026 18:24:05 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-agreement-city-los-angeles-ensure-transparency
+[2026-12-10 04:24:18]   NEW: Attorney General Bonta, Together with Local, State, and Federal Partners, Announces Results of Narcotics Enforcement Operation "Pushing Weight" | Wed, 09 Dec 2026 21:21:43 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-together-local-state-and-federal-partners-announces
+[2026-12-10 04:24:18]   NEW: Attorney General Bonta Announces $1.7 Million Settlement with Bay Alarm for Illegal Disposal of Hazardous Waste and Customer Records | Wed, 09 Dec 2026 19:04:28 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-17-million-settlement-bay-alarm-illegal
+[2026-12-10 04:24:18] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-10 04:24:18] [CO] Found 50 item(s) on page.
+[2026-12-10 04:24:18] [CO] No new items.
+[2026-12-10 04:24:18] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-10 04:24:20] [CT] Found 33 item(s) on page.
+[2026-12-10 04:24:20] [CT] No new items.
+[2026-12-10 04:24:20] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-10 04:24:20] [DE] Found 300 item(s) on page.
+[2026-12-10 04:24:20] [DE] No new items.
+[2026-12-10 04:24:20] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-10 04:24:20] [FL] Found 20 item(s) on page.
+[2026-12-10 04:24:20] [FL] 1 new item(s):
+[2026-12-10 04:24:20]   NEW: Attorney General James Uthmeier Announces 35 Arrests in Large-Scale Fentanyl Trafficking Investigation | 2026-12-09T16:05:00Z | https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-announces-35-arrests-large-scale-fentanyl-trafficking
+[2026-12-10 04:24:20] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-10 04:24:21] [GA] Found 11 item(s) on page.
+[2026-12-10 04:24:21] [GA] 1 new item(s):
+[2026-12-10 04:24:21]   NEW: Carr: Personal Care Attendant Pleads Guilty to Timesheet TheftDecember 09, 2026 |  | https://law.georgia.gov/press-releases/2026-12-09/carr-personal-care-attendant-pleads-guilty-timesheet-theft
+[2026-12-10 04:24:21] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-10 04:24:21] [HI] Found 26 item(s) on page.
+[2026-12-10 04:24:21] [HI] No new items.
+[2026-12-10 04:24:21] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-10 04:24:21]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-10 04:24:24]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (69039 chars)
+[2026-12-10 04:24:24]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-10 04:24:24] [ID] Found 28 item(s) on page.
+[2026-12-10 04:24:24] [ID] No new items.
+[2026-12-10 04:24:24] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-10 04:24:26] [IL] Found 50 item(s) on page.
+[2026-12-10 04:24:26] [IL] 1 new item(s):
+[2026-12-10 04:24:26]   NEW: December 09, 2026ATTORNEY GENERAL RAOUL CHARGES VERMILION COUNTY MAN WITH POSSESSING CHILD SEXUAL ABUSE MATERIAL | 2026-12-09 4:45 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-charges-vermilion-county-man-with-possessing-child-sexual-abuse-material12.9.26
+[2026-12-10 04:24:26] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-10 04:24:27] [IN] Found 34 item(s) on page.
+[2026-12-10 04:24:27] [IN] No new items.
+[2026-12-10 04:24:27] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-10 04:24:27] [IA] Found 10 item(s) on page.
+[2026-12-10 04:24:27] [IA] No new items.
+[2026-12-10 04:24:27] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-10 04:24:27]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-10 04:24:30]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-10 04:24:30]   Playwright: page loaded but no links matched — check selectors
+[2026-12-10 04:24:30]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-10 04:24:30]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-10 04:24:50]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-10 04:25:11]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-10 04:25:11] [KS] No items returned (fetch failed or empty page).
+[2026-12-10 04:25:11] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-10 04:25:12] [KY] Found 27 item(s) on page.
+[2026-12-10 04:25:12] [KY] No new items.
+[2026-12-10 04:25:12] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-10 04:25:12] [LA] Found 20 item(s) on page.
+[2026-12-10 04:25:12] [LA] 2 new item(s):
+[2026-12-10 04:25:12]   NEW: LBI Arrests Former Tangipahoa Parish Sheriff's Office Captain on Multiple Felony Charges | 12/9/2026 | https://ag.louisiana.gov/Article/669
+[2026-12-10 04:25:12]   NEW: AG Liz Murrill Arrests New Orleans Man On 50 Counts Of Child Sexual Abuse Material | 12/9/2026 | https://ag.louisiana.gov/Article/668
+[2026-12-10 04:25:12] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-10 04:25:13] [ME] Found 22 item(s) on page.
+[2026-12-10 04:25:13] [ME] No new items.
+[2026-12-10 04:25:13] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-10 04:25:13]   Attempt 1/3 failed for https://oag.maryland.gov/News/Pages/press-release-archive.aspx: 403 Client Error: Forbidden for url: https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-10 04:25:33]   Attempt 2/3 failed for https://oag.maryland.gov/News/Pages/press-release-archive.aspx: 403 Client Error: Forbidden for url: https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-10 04:25:53]   Attempt 3/3 failed for https://oag.maryland.gov/News/Pages/press-release-archive.aspx: 403 Client Error: Forbidden for url: https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-10 04:25:53] [MD] No items returned (fetch failed or empty page).
+[2026-12-10 04:25:53] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-10 04:25:53]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-10 04:25:56]   Playwright loaded page: 'News and Announcements | Mass.gov' (180200 chars)
+[2026-12-10 04:25:56]   Playwright found 15 item(s) with configured selector
+[2026-12-10 04:25:56] [MA] Found 15 item(s) on page.
+[2026-12-10 04:25:56] [MA] No new items.
+[2026-12-10 04:25:56] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-10 04:25:56]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-10 04:25:59]   Playwright loaded page: 'Attorney General: Press Releases' (378775 chars)
+[2026-12-10 04:25:59]   Playwright found 10 item(s) with configured selector
+[2026-12-10 04:25:59] [MI] Found 10 item(s) on page.
+[2026-12-10 04:25:59] [MI] 2 new item(s):
+[2026-12-10 04:25:59]   NEW: Accreditation Assessment Team Invites Public Comment |  | https://www.michigan.gov/ag/news/press-releases/2026/12/09/accreditation-assessment-team-invites-public-comment
+[2026-12-10 04:25:59]   NEW: Attorney General Nessel Continues “Scampaign” with Alerts About Family Emergency Scams, Holiday Travel |  | https://www.michigan.gov/ag/news/press-releases/2026/12/09/attorney-general-nessel-continues-scampaign-with-alerts-about-family-emergency-scams-holiday-travel
+[2026-12-10 04:25:59] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-10 04:26:00] [MN] Found 50 item(s) on page.
+[2026-12-10 04:26:00] [MN] No new items.
+[2026-12-10 04:26:00] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-10 04:26:00] [MS] Found 1 item(s) on page.
+[2026-12-10 04:26:00] [MS] 1 new item(s):
+[2026-12-10 04:26:00]   NEW: AG Fitch Announces $53 Million False Claims Act Settlement with Medical Device Company (December 9, 2026) |  | https://attorneygenerallynnfitch.com/2026/12/09/ag-fitch-announces-53-million-false-claims-act-settlement-with-medical-device-company-december-9-2026/
+[2026-12-10 04:26:00] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-10 04:26:00] [MO] Found 50 item(s) on page.
+[2026-12-10 04:26:00] [MO] 1 new item(s):
+[2026-12-10 04:26:00]   NEW: Attorney General Hanaway Files Major Lawsuit against Fertilizer Cartel to Lower Costs for Families |  | https://ago.mo.gov/attorney-general-hanaway-files-major-lawsuit-against-fertilizer-cartel-to-lower-costs-for-families/
+[2026-12-10 04:26:00] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-10 04:26:01] [MT] Found 10 item(s) on page.
+[2026-12-10 04:26:01] [MT] 1 new item(s):
+[2026-12-10 04:26:01]   NEW: Attorney General Knudsen awards grants to nine Children’s Advocacy Centers of Montana in 2026 |  | https://dojmt.gov/attorney-general-knudsen-awards-grants-to-nine-childrens-advocacy-centers-of-montana/
+[2026-12-10 04:26:01] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-10 04:26:01] [NE] Found 10 item(s) on page.
+[2026-12-10 04:26:01] [NE] No new items.
+[2026-12-10 04:26:01] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-10 04:26:02] [NV] Found 50 item(s) on page.
+[2026-12-10 04:26:02] [NV] No new items.
+[2026-12-10 04:26:02] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-10 04:26:02]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-10 04:26:04]   Playwright loaded page: 'Access Denied' (316 chars)
+[2026-12-10 04:26:04]   Playwright: page loaded but no links matched — check selectors
+[2026-12-10 04:26:04]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-10 04:26:04]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-10 04:26:24]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-10 04:26:44]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-10 04:26:44] [NH] No items returned (fetch failed or empty page).
+[2026-12-10 04:26:44] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-10 04:26:46] [NJ] Found 5 item(s) on page.
+[2026-12-10 04:26:46] [NJ] No new items.
+[2026-12-10 04:26:46] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-10 04:26:48] [NM] Found 13 item(s) on page.
+[2026-12-10 04:26:48] [NM] No new items.
+[2026-12-10 04:26:48] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-10 04:26:48] [NY] Found 25 item(s) on page.
+[2026-12-10 04:26:48] [NY] 1 new item(s):
+[2026-12-10 04:26:48]   NEW: Attorney General James’ Office of Special Investigation Releases Report on Death of Prasanna Atluri |  | https://ag.ny.gov/press-release/2026/attorney-general-james-office-special-investigation-releases-report-death-10
+[2026-12-10 04:26:48] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-10 04:26:52]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-10 04:27:15]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-10 04:27:39]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-10 04:27:39] [NC] No items returned (fetch failed or empty page).
+[2026-12-10 04:27:39] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-10 04:27:40] [ND] Found 10 item(s) on page.
+[2026-12-10 04:27:40] [ND] No new items.
+[2026-12-10 04:27:40] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-10 04:27:42] [OH] Found 10 item(s) on page.
+[2026-12-10 04:27:42] [OH] 1 new item(s):
+[2026-12-10 04:27:42]   NEW: Former Director of Pickerington Food Pantry Takes Plea in Forgery Case | 12/9/2026 | https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/Former-Director-of-Pickerington-Food-Pantry-Takes
+[2026-12-10 04:27:42] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-10 04:27:42]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-10 04:27:45]   Playwright loaded page: 'News Releases' (847422 chars)
+[2026-12-10 04:27:46]   Playwright: page loaded but no links matched — check selectors
+[2026-12-10 04:27:46]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-10 04:27:46] [OK] No items returned (fetch failed or empty page).
+[2026-12-10 04:27:46] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-10 04:27:47] [OR] Found 10 item(s) on page.
+[2026-12-10 04:27:47] [OR] 2 new item(s):
+[2026-12-10 04:27:47]   NEW: AG Rayfield wins fight to protect young people’s access to the care they need |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-wins-fight-to-protect-young-peoples-access-to-the-care-they-need/
+[2026-12-10 04:27:47]   NEW: Attorney General Rayfield: Newport rescue helicopter will remain in place |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-newport-rescue-helicopter-will-remain-in-place/
+[2026-12-10 04:27:47] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-10 04:27:48] [PA] Found 12 item(s) on page.
+[2026-12-10 04:27:48] [PA] 3 new item(s):
+[2026-12-10 04:27:48]   NEW: Press ReleaseDEC 9, 2026AG Sunday’s Environmental Crimes Section Secures $400K Payment to Preserve Pa. Forest Land in Plea Resolution with Natural Gas CompanyHARRISBURG – Attorney General Dave Sunday announced that Seneca Resources Company, LLC, has pleaded no contest to several violations of Pennsylvania's environmental protection laws regarding the natural gas…Read more | 2026-12-09T15:13:45-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sundays-environmental-crimes-section-secures-400k-payment-to-preserve-pa-forest-land-in-plea-resolution-with-natural-gas-company/
+[2026-12-10 04:27:48]   NEW: CrimeDEC 9, 2026Erie County Man Jailed Up to 60 Years for Possessing Numerous CSAM Files, Including Videos of Very Young ChildrenHARRISBURG — Attorney General Dave Sunday announced that an Erie County man will serve 30 to 60 years in prison for possessing numerous videos and photos of child…Read more | 2026-12-09T14:45:30-05:00 | https://www.attorneygeneral.gov/taking-action/erie-county-man-jailed-up-to-60-years-for-possessing-numerous-csam-files-including-videos-of-very-young-children/
+[2026-12-10 04:27:48]   NEW: CrimeDEC 9, 2026AG Sunday Announces Charges Against 6 People in K2 Smuggling Conspiracy at Allegheny County JailHARRISBURG — Attorney General Dave Sunday announced charges against six people regarding a conspiracy to smuggle $130,000 worth of K2 (synthetic cannabinoids) into Allegheny County Jail. The six defendants…Read more | 2026-12-09T12:45:10-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-charges-against-6-people-in-k2-smuggling-conspiracy-at-allegheny-county-jail/
+[2026-12-10 04:27:48] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-10 04:27:48] [RI] Found 10 item(s) on page.
+[2026-12-10 04:27:48] [RI] No new items.
+[2026-12-10 04:27:48] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-10 04:27:48]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-10 04:27:51]   Playwright loaded page: 'News - South Carolina Attorney General' (108987 chars)
+[2026-12-10 04:27:51]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-10 04:27:51] [SC] Found 9 item(s) on page.
+[2026-12-10 04:27:51] [SC] No new items.
+[2026-12-10 04:27:51] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-10 04:27:51]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-10 04:28:22]   Playwright error for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12", waiting until "domcontentloaded"
+
+[2026-12-10 04:28:22]   [SD] Playwright fetch failed, falling back to regular scrape
+[2026-12-10 04:28:37]   Attempt 1/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: HTTPSConnectionPool(host='atg.sd.gov', port=443): Max retries exceeded with url: /pressreleasearchive.aspx?year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='atg.sd.gov', port=443) at 0x7a71064118b0>, 'Connection to atg.sd.gov timed out. (connect timeout=15)'))
+[2026-12-10 04:29:12]   Attempt 2/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: HTTPSConnectionPool(host='atg.sd.gov', port=443): Max retries exceeded with url: /pressreleasearchive.aspx?year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='atg.sd.gov', port=443) at 0x7a7106fb5c40>, 'Connection to atg.sd.gov timed out. (connect timeout=15)'))
+[2026-12-10 04:29:47]   Attempt 3/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: HTTPSConnectionPool(host='atg.sd.gov', port=443): Max retries exceeded with url: /pressreleasearchive.aspx?year=2026&month=12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='atg.sd.gov', port=443) at 0x7a7106fb6ab0>, 'Connection to atg.sd.gov timed out. (connect timeout=15)'))
+[2026-12-10 04:29:47] [SD] No items returned (fetch failed or empty page).
+[2026-12-10 04:29:47] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-10 04:29:47]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-10 04:30:07]   Attempt 2/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-10 04:30:27]   Attempt 3/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-10 04:30:27] [TN] No items returned (fetch failed or empty page).
+[2026-12-10 04:30:27] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-10 04:30:28] [TX] Found 50 item(s) on page.
+[2026-12-10 04:30:28] [TX] No new items.
+[2026-12-10 04:30:28] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-10 04:30:28]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-10 04:30:30]   Playwright loaded page: 'Press Releases - Utah Attorney General' (306405 chars)
+[2026-12-10 04:30:30]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-10 04:30:30] [UT] Found 50 item(s) on page.
+[2026-12-10 04:30:30] [UT] No new items.
+[2026-12-10 04:30:30] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-10 04:30:31] [VT] Found 50 item(s) on page.
+[2026-12-10 04:30:31] [VT] No new items.
+[2026-12-10 04:30:31] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-10 04:30:32] [VA] Found 50 item(s) on page.
+[2026-12-10 04:30:32] [VA] No new items.
+[2026-12-10 04:30:32] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-10 04:30:32] [WA] Found 15 item(s) on page.
+[2026-12-10 04:30:32] [WA] 1 new item(s):
+[2026-12-10 04:30:32]   NEW: Washington wins a federal appeals court victory in multistate gender-affirming care lawsuit | Wed, 09 Dec 2026 22:05:52 +0000 | https://www.atg.wa.gov/news/news-releases/washington-wins-federal-appeals-court-victory-multistate-gender-affirming-care
+[2026-12-10 04:30:32] [WV] Fetching https://ago.wv.gov/news
+[2026-12-10 04:30:32]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-10 04:30:35]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55809 chars)
+[2026-12-10 04:30:35]   Playwright found 30 item(s) with configured selector
+[2026-12-10 04:30:35] [WV] Found 30 item(s) on page.
+[2026-12-10 04:30:35] [WV] No new items.
+[2026-12-10 04:30:35] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-10 04:30:35]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-10 04:30:42]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1606689 chars)
+[2026-12-10 04:30:42]   Playwright found 50 item(s) with configured selector
+[2026-12-10 04:30:42] [WI] Found 50 item(s) on page.
+[2026-12-10 04:30:42] [WI] No new items.
+[2026-12-10 04:30:42] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-10 04:30:42] [WY] Found 2 item(s) on page.
+[2026-12-10 04:30:42] [WY] No new items.
+[2026-12-10 04:30:42] States with fetch errors: AK, KS, MD, NH, NC, OK, SD, TN
+[2026-12-10 04:30:42] Sending email: 23 new item(s) across 16 state(s).
+[2026-12-10 04:30:43] ERROR sending email: Connection unexpectedly closed
+[2026-12-10 04:30:43] Done.
