@@ -49635,3 +49635,248 @@ Call log:
 [2026-12-10 04:30:42] Sending email: 23 new item(s) across 16 state(s).
 [2026-12-10 04:30:43] ERROR sending email: Connection unexpectedly closed
 [2026-12-10 04:30:43] Done.
+[2026-12-11 06:42:37] Checking for new AG press releases...
+[2026-12-11 06:42:37] Checking 50 state(s).
+[2026-12-11 06:42:37] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-11 06:42:37]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-11 06:42:40]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (245416 chars)
+[2026-12-11 06:42:40]   Playwright found 27 item(s) with configured selector
+[2026-12-11 06:42:40] [AL] Found 27 item(s) on page.
+[2026-12-11 06:42:40] [AL] No new items.
+[2026-12-11 06:42:40] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-11 06:42:41]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-11 06:43:01]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-11 06:43:21]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-11 06:43:21] [AK] No items returned (fetch failed or empty page).
+[2026-12-11 06:43:21] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-11 06:43:21] [AZ] Found 10 item(s) on page.
+[2026-12-11 06:43:21] [AZ] 2 new item(s):
+[2026-12-11 06:43:21]   NEW: Arizona Attorney General Mayes Announces a 1-Million-Dollar Donation to 3 Arizona Food Service Providers |  | https://www.azag.gov/press-release/arizona-attorney-general-mayes-announces-1-million-dollar-donation-3-arizona-food
+[2026-12-11 06:43:21]   NEW: Attorney General Mayes Pushes Back Against the Trump Administration’s Latest Attempts to Take Food Off of Families’ Tables Ahead of the Holidays |  | https://www.azag.gov/press-release/attorney-general-mayes-pushes-back-against-trump-administrations-latest-attempts-take
+[2026-12-11 06:43:21] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-11 06:43:22] [AR] Found 50 item(s) on page.
+[2026-12-11 06:43:22] [AR] No new items.
+[2026-12-11 06:43:22] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-11 06:43:22] [CA] Found 10 item(s) on page.
+[2026-12-11 06:43:22] [CA] 4 new item(s):
+[2026-12-11 06:43:22]   NEW: California Department of Justice Releases Report on Officer-Involved Shooting of Jose de Jesus Mendez-Rios | Thu, 10 Dec 2026 17:56:04 +0000 | https://oag.ca.gov/news/press-releases/california-department-justice-releases-report-officer-involved-shooting-jose-de
+[2026-12-11 06:43:22]   NEW: California Department of Justice Investigating Riverside County Sheriff’s Office Officer-Involved Shooting Under AB 1506 | Thu, 10 Dec 2026 18:58:12 +0000 | https://oag.ca.gov/news/press-releases/california-department-justice-investigating-riverside-county-sheriff%E2%80%99s-office
+[2026-12-11 06:43:22]   NEW: Attorney General Bonta Pushes Back on the Trump Administration’s Latest Attempts to Take Food Off of Families’ Tables Ahead of the Holidays | Wed, 09 Dec 2026 18:08:51 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-pushes-back-trump-administration%E2%80%99s-latest-attempts-take
+[2026-12-11 06:43:22]   NEW: Attorney General Bonta, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers’ Right to Opt-Out of the Sale of Their Personal Information Through Global Privacy Control | Wed, 09 Dec 2026 23:23:38 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep
+[2026-12-11 06:43:22] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-11 06:43:22] [CO] Found 50 item(s) on page.
+[2026-12-11 06:43:22] [CO] No new items.
+[2026-12-11 06:43:22] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-11 06:43:23] [CT] Found 33 item(s) on page.
+[2026-12-11 06:43:23] [CT] 2 new item(s):
+[2026-12-11 06:43:23]   NEW: Attorney General Tong and Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers’ Right to Opt-Out of the Sale of Their Personal Information | 12/10/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-privacy-sweep-to-enforce-consumer-rights
+[2026-12-11 06:43:23]   NEW: Attorney General Tong Pushes Back Against the Trump Administration’s Latest Attempts to Take Food Off of Families’ Tables Ahead of the Holidays | 12/10/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-pushes-back-against-attempt-to-take-food-off-of-tables-ahead-of-the-holidays
+[2026-12-11 06:43:23] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-11 06:43:24] [DE] Found 300 item(s) on page.
+[2026-12-11 06:43:24] [DE] 1 new item(s):
+[2026-12-11 06:43:24]   NEW: AG Jennings, nationwide partners announce new bipartisan privacy protection for consumers’ privacy control rights | Thu, 10 Dec 2026 10:44:11 +0000 | https://news.delaware.gov/2026/12/10/ag-jennings-nationwide-partners-announce-new-bipartisan-privacy-protection-for-consumers-privacy-control-rights/
+[2026-12-11 06:43:24] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-11 06:43:24] [FL] Found 20 item(s) on page.
+[2026-12-11 06:43:24] [FL] 1 new item(s):
+[2026-12-11 06:43:24]   NEW: Attorney General James Uthmeier Awards $680,000 to Support Survivors of Human Trafficking | 2026-12-10T21:56:00Z | https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-awards-680000-support-survivors-human-trafficking
+[2026-12-11 06:43:24] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-11 06:43:24] [GA] Found 11 item(s) on page.
+[2026-12-11 06:43:24] [GA] No new items.
+[2026-12-11 06:43:24] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-11 06:43:24] [HI] Found 26 item(s) on page.
+[2026-12-11 06:43:24] [HI] No new items.
+[2026-12-11 06:43:24] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-11 06:43:24]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-11 06:43:28]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (69195 chars)
+[2026-12-11 06:43:28]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-11 06:43:28] [ID] Found 28 item(s) on page.
+[2026-12-11 06:43:28] [ID] No new items.
+[2026-12-11 06:43:28] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-11 06:43:28] [IL] Found 50 item(s) on page.
+[2026-12-11 06:43:28] [IL] 2 new item(s):
+[2026-12-11 06:43:28]   NEW: December 10, 2026ATTORNEY GENERAL RAOUL ANNOUNCES JURY CONVICTS VERMILION COUNTY WOMAN WHO SHOT BOYFRIEND DURING DOMESTIC DISPUTE | 2026-12-10 2:30 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-announces-jury-convicts-vermilion-county-woman-who-shot-boyfriend-during-domestic-dispute
+[2026-12-11 06:43:28]   NEW: December 10, 2026ATTORNEY GENERAL RAOUL PUSHES BACK AGAINST TRUMP ADMINISTRATION’S LATEST ATTEMPT AHEAD OF HOLIDAYS TO TAKE FOOD OFF FAMILY TABLES | 2026-12-10 2:30 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-pushes-back-against-trump-administrations-latest-attempt-ahead-of-holidays-to-take-food-off-family-tables
+[2026-12-11 06:43:28] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-11 06:43:29] [IN] Found 34 item(s) on page.
+[2026-12-11 06:43:29] [IN] No new items.
+[2026-12-11 06:43:29] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-11 06:43:29] [IA] Found 10 item(s) on page.
+[2026-12-11 06:43:29] [IA] No new items.
+[2026-12-11 06:43:29] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-11 06:43:29]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-11 06:43:32]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-11 06:43:32]   Playwright: page loaded but no links matched — check selectors
+[2026-12-11 06:43:32]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-11 06:43:33]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-11 06:43:53]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-11 06:44:14]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-11 06:44:14] [KS] No items returned (fetch failed or empty page).
+[2026-12-11 06:44:14] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-11 06:44:15] [KY] Found 27 item(s) on page.
+[2026-12-11 06:44:15] [KY] No new items.
+[2026-12-11 06:44:15] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-11 06:44:30]   Attempt 1/3 failed for https://ag.louisiana.gov/News: HTTPSConnectionPool(host='ag.louisiana.gov', port=443): Max retries exceeded with url: /News (Caused by ConnectTimeoutError(<HTTPSConnection(host='ag.louisiana.gov', port=443) at 0x7108abc2e4e0>, 'Connection to ag.louisiana.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:45:05]   Attempt 2/3 failed for https://ag.louisiana.gov/News: HTTPSConnectionPool(host='ag.louisiana.gov', port=443): Max retries exceeded with url: /News (Caused by ConnectTimeoutError(<HTTPSConnection(host='ag.louisiana.gov', port=443) at 0x7108ab368f80>, 'Connection to ag.louisiana.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:45:40]   Attempt 3/3 failed for https://ag.louisiana.gov/News: HTTPSConnectionPool(host='ag.louisiana.gov', port=443): Max retries exceeded with url: /News (Caused by ConnectTimeoutError(<HTTPSConnection(host='ag.louisiana.gov', port=443) at 0x7108abc5c3e0>, 'Connection to ag.louisiana.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:45:40] [LA] No items returned (fetch failed or empty page).
+[2026-12-11 06:45:40] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-11 06:45:41] [ME] Found 22 item(s) on page.
+[2026-12-11 06:45:41] [ME] No new items.
+[2026-12-11 06:45:41] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-11 06:45:41] [MD] Found 50 item(s) on page.
+[2026-12-11 06:45:41] [MD] No new items.
+[2026-12-11 06:45:41] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-11 06:45:41]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-11 06:45:44]   Playwright loaded page: 'News and Announcements | Mass.gov' (180200 chars)
+[2026-12-11 06:45:44]   Playwright found 15 item(s) with configured selector
+[2026-12-11 06:45:44] [MA] Found 15 item(s) on page.
+[2026-12-11 06:45:44] [MA] No new items.
+[2026-12-11 06:45:44] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-11 06:45:44]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-11 06:45:47]   Playwright loaded page: 'Access Denied' (314 chars)
+[2026-12-11 06:45:47]   Playwright: page loaded but no links matched — check selectors
+[2026-12-11 06:45:47]   [MI] Playwright fetch failed, falling back to regular scrape
+[2026-12-11 06:45:47]   Attempt 1/3 failed for https://www.michigan.gov/ag/news/press-releases: 403 Client Error: Forbidden for url: https://www.michigan.gov/ag/news/press-releases
+[2026-12-11 06:46:07]   Attempt 2/3 failed for https://www.michigan.gov/ag/news/press-releases: 403 Client Error: Forbidden for url: https://www.michigan.gov/ag/news/press-releases
+[2026-12-11 06:46:27]   Attempt 3/3 failed for https://www.michigan.gov/ag/news/press-releases: 403 Client Error: Forbidden for url: https://www.michigan.gov/ag/news/press-releases
+[2026-12-11 06:46:27] [MI] No items returned (fetch failed or empty page).
+[2026-12-11 06:46:27] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-11 06:46:42]   Attempt 1/3 failed for https://www.ag.state.mn.us/Office/Communications.asp: HTTPSConnectionPool(host='www.ag.state.mn.us', port=443): Max retries exceeded with url: /Office/Communications.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ag.state.mn.us', port=443) at 0x7108ab4988c0>, 'Connection to www.ag.state.mn.us timed out. (connect timeout=15)'))
+[2026-12-11 06:47:17]   Attempt 2/3 failed for https://www.ag.state.mn.us/Office/Communications.asp: HTTPSConnectionPool(host='www.ag.state.mn.us', port=443): Max retries exceeded with url: /Office/Communications.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ag.state.mn.us', port=443) at 0x7108ab498b00>, 'Connection to www.ag.state.mn.us timed out. (connect timeout=15)'))
+[2026-12-11 06:47:52]   Attempt 3/3 failed for https://www.ag.state.mn.us/Office/Communications.asp: HTTPSConnectionPool(host='www.ag.state.mn.us', port=443): Max retries exceeded with url: /Office/Communications.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ag.state.mn.us', port=443) at 0x7108ab4996a0>, 'Connection to www.ag.state.mn.us timed out. (connect timeout=15)'))
+[2026-12-11 06:47:52] [MN] No items returned (fetch failed or empty page).
+[2026-12-11 06:47:52] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-11 06:47:53] [MS] Found 1 item(s) on page.
+[2026-12-11 06:47:53] [MS] No new items.
+[2026-12-11 06:47:53] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-11 06:47:53] [MO] Found 50 item(s) on page.
+[2026-12-11 06:47:53] [MO] No new items.
+[2026-12-11 06:47:53] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-11 06:47:53] [MT] Found 10 item(s) on page.
+[2026-12-11 06:47:53] [MT] 1 new item(s):
+[2026-12-11 06:47:53]   NEW: Attorney General Knudsen announces $1 million in grants to help Montana law enforcement get deadly drugs off the street |  | https://dojmt.gov/attorney-general-knudsen-announces-1-million-in-grants-to-help-montana-law-enforcement-get-deadly-drugs-off-the-street/
+[2026-12-11 06:47:53] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-11 06:47:54] [NE] Found 10 item(s) on page.
+[2026-12-11 06:47:54] [NE] 1 new item(s):
+[2026-12-11 06:47:54]   NEW: Nebraska Attorney General’s Office Announces a Consent Judgment in its Lawsuit against AltEn, LLC for Environmental Violations | Thu, 10 Dec 2026 19:08:52 +0000 | https://ago.nebraska.gov/nebraska-attorney-generals-office-announces-consent-judgment-its-lawsuit-against-alten-llc
+[2026-12-11 06:47:54] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-11 06:47:54] [NV] Found 50 item(s) on page.
+[2026-12-11 06:47:54] [NV] No new items.
+[2026-12-11 06:47:54] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-11 06:47:54]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-11 06:47:57]   Playwright loaded page: 'Access Denied' (316 chars)
+[2026-12-11 06:47:57]   Playwright: page loaded but no links matched — check selectors
+[2026-12-11 06:47:57]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-11 06:47:58]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-11 06:48:18]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-11 06:48:38]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-11 06:48:38] [NH] No items returned (fetch failed or empty page).
+[2026-12-11 06:48:38] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-11 06:48:39] [NJ] Found 5 item(s) on page.
+[2026-12-11 06:48:39] [NJ] 1 new item(s):
+[2026-12-11 06:48:39]   NEW: New Jersey Joins Sweep Targeting Businesses That Disregard Consumers Data-Privacy Rights |  | https://www.njoag.gov/new-jersey-joins-sweep-targeting-businesses-that-disregard-consumers-data-privacy-rights/
+[2026-12-11 06:48:39] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-11 06:48:41] [NM] Found 13 item(s) on page.
+[2026-12-11 06:48:41] [NM] No new items.
+[2026-12-11 06:48:41] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-11 06:48:41] [NY] Found 25 item(s) on page.
+[2026-12-11 06:48:41] [NY] No new items.
+[2026-12-11 06:48:41] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-11 06:48:45]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-11 06:49:07]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-11 06:49:30]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-11 06:49:30] [NC] No items returned (fetch failed or empty page).
+[2026-12-11 06:49:30] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-11 06:49:45]   Attempt 1/3 failed for https://attorneygeneral.nd.gov/news/: HTTPSConnectionPool(host='attorneygeneral.nd.gov', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='attorneygeneral.nd.gov', port=443) at 0x7108abbcd400>, 'Connection to attorneygeneral.nd.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:50:20]   Attempt 2/3 failed for https://attorneygeneral.nd.gov/news/: HTTPSConnectionPool(host='attorneygeneral.nd.gov', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='attorneygeneral.nd.gov', port=443) at 0x7108abbced20>, 'Connection to attorneygeneral.nd.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:50:55]   Attempt 3/3 failed for https://attorneygeneral.nd.gov/news/: HTTPSConnectionPool(host='attorneygeneral.nd.gov', port=443): Max retries exceeded with url: /news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='attorneygeneral.nd.gov', port=443) at 0x7108abbcfb00>, 'Connection to attorneygeneral.nd.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:50:55] [ND] No items returned (fetch failed or empty page).
+[2026-12-11 06:50:55] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-11 06:51:10]   Attempt 1/3 failed for https://www.ohioattorneygeneral.gov/Media/News-Releases: HTTPSConnectionPool(host='www.ohioattorneygeneral.gov', port=443): Max retries exceeded with url: /Media/News-Releases (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ohioattorneygeneral.gov', port=443) at 0x7108abbcf9e0>, 'Connection to www.ohioattorneygeneral.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:51:45]   Attempt 2/3 failed for https://www.ohioattorneygeneral.gov/Media/News-Releases: HTTPSConnectionPool(host='www.ohioattorneygeneral.gov', port=443): Max retries exceeded with url: /Media/News-Releases (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ohioattorneygeneral.gov', port=443) at 0x7108abbcc800>, 'Connection to www.ohioattorneygeneral.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:52:20]   Attempt 3/3 failed for https://www.ohioattorneygeneral.gov/Media/News-Releases: HTTPSConnectionPool(host='www.ohioattorneygeneral.gov', port=443): Max retries exceeded with url: /Media/News-Releases (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ohioattorneygeneral.gov', port=443) at 0x7108abb00200>, 'Connection to www.ohioattorneygeneral.gov timed out. (connect timeout=15)'))
+[2026-12-11 06:52:20] [OH] No items returned (fetch failed or empty page).
+[2026-12-11 06:52:20] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-11 06:52:20]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-11 06:52:23]   Playwright loaded page: 'News Releases' (847509 chars)
+[2026-12-11 06:52:23]   Playwright: page loaded but no links matched — check selectors
+[2026-12-11 06:52:23]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-11 06:52:23] [OK] No items returned (fetch failed or empty page).
+[2026-12-11 06:52:23] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-11 06:52:24] [OR] Found 10 item(s) on page.
+[2026-12-11 06:52:24] [OR] 1 new item(s):
+[2026-12-11 06:52:24]   NEW: Attorney General Dan Rayfield Puts Businesses on Notice: Stop Selling Oregonians’ Data When They Say No |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-puts-businesses-on-notice-stop-selling-oregonians-data-when-they-say-no/
+[2026-12-11 06:52:24] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-11 06:52:24]   Attempt 1/3 failed for https://www.attorneygeneral.gov/taking-action/: 403 Client Error: Forbidden for url: https://www.attorneygeneral.gov/blocked/
+[2026-12-11 06:52:45]   Attempt 2/3 failed for https://www.attorneygeneral.gov/taking-action/: 403 Client Error: Forbidden for url: https://www.attorneygeneral.gov/blocked/
+[2026-12-11 06:53:05]   Attempt 3/3 failed for https://www.attorneygeneral.gov/taking-action/: 403 Client Error: Forbidden for url: https://www.attorneygeneral.gov/blocked/
+[2026-12-11 06:53:05] [PA] No items returned (fetch failed or empty page).
+[2026-12-11 06:53:05] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-11 06:53:05]   Attempt 1/3 failed for https://riag.ri.gov/press-releases.xml: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases.xml
+[2026-12-11 06:53:25]   Attempt 2/3 failed for https://riag.ri.gov/press-releases.xml: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases.xml
+[2026-12-11 06:53:45]   Attempt 3/3 failed for https://riag.ri.gov/press-releases.xml: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases.xml
+[2026-12-11 06:53:45]   [RI] RSS fetch failed, falling back to HTML scrape
+[2026-12-11 06:53:45]   Attempt 1/3 failed for https://riag.ri.gov/press-releases: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases
+[2026-12-11 06:54:05]   Attempt 2/3 failed for https://riag.ri.gov/press-releases: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases
+[2026-12-11 06:54:25]   Attempt 3/3 failed for https://riag.ri.gov/press-releases: 403 Client Error: Forbidden for url: https://riag.ri.gov/press-releases
+[2026-12-11 06:54:25] [RI] No items returned (fetch failed or empty page).
+[2026-12-11 06:54:25] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-11 06:54:25]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-11 06:54:28]   Playwright loaded page: 'News - South Carolina Attorney General' (108987 chars)
+[2026-12-11 06:54:28]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-11 06:54:28] [SC] Found 9 item(s) on page.
+[2026-12-11 06:54:28] [SC] No new items.
+[2026-12-11 06:54:28] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-11 06:54:28]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-11 06:54:58]   Playwright error for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12", waiting until "domcontentloaded"
+
+[2026-12-11 06:54:58]   [SD] Playwright fetch failed, falling back to regular scrape
+[2026-12-11 06:55:29]   Attempt 1/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: 520 Server Error: <none> for url: https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-11 06:56:19]   Attempt 2/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: 520 Server Error: <none> for url: https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-11 06:57:10]   Attempt 3/3 failed for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12: 520 Server Error: <none> for url: https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-11 06:57:10] [SD] No items returned (fetch failed or empty page).
+[2026-12-11 06:57:10] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-11 06:57:10]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-11 06:57:30] [TN] Found 50 item(s) on page.
+[2026-12-11 06:57:30] [TN] No new items.
+[2026-12-11 06:57:30] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-11 06:57:31] [TX] Found 50 item(s) on page.
+[2026-12-11 06:57:31] [TX] 1 new item(s):
+[2026-12-11 06:57:31]   NEW: Attor­ney Gen­er­al Ken Pax­ton Secures90-Year Prison Sen­tence for Human Traf­fick­er Respon­si­ble for Death of Collin Coun­ty Teen |  | https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-90-year-prison-sentence-human-trafficker-responsible-death
+[2026-12-11 06:57:31] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-11 06:57:31]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-11 06:57:34]   Playwright loaded page: 'Press Releases - Utah Attorney General' (306569 chars)
+[2026-12-11 06:57:34]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-11 06:57:34] [UT] Found 50 item(s) on page.
+[2026-12-11 06:57:34] [UT] No new items.
+[2026-12-11 06:57:34] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-11 06:57:35] [VT] Found 50 item(s) on page.
+[2026-12-11 06:57:35] [VT] No new items.
+[2026-12-11 06:57:35] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-11 06:57:36] [VA] Found 50 item(s) on page.
+[2026-12-11 06:57:36] [VA] 1 new item(s):
+[2026-12-11 06:57:36]   NEW: Attorney General Jay Jones Pushes Back Against the Trump Administration’s Latest Attempts to Gut Food Security Programs in Advance of the Holidays |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3172-attorney-general-jay-jones-pushes-back-against-the-trump-administrations-latest-attempts-to-gut-food-security-programs-in-advance-of-the-holidays
+[2026-12-11 06:57:36] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-11 06:57:36] [WA] Found 15 item(s) on page.
+[2026-12-11 06:57:36] [WA] No new items.
+[2026-12-11 06:57:36] [WV] Fetching https://ago.wv.gov/news
+[2026-12-11 06:57:36]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-11 06:57:39]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55809 chars)
+[2026-12-11 06:57:39]   Playwright found 30 item(s) with configured selector
+[2026-12-11 06:57:39] [WV] Found 30 item(s) on page.
+[2026-12-11 06:57:39] [WV] No new items.
+[2026-12-11 06:57:39] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-11 06:57:39]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-11 06:57:42]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1606827 chars)
+[2026-12-11 06:57:43]   Playwright found 50 item(s) with configured selector
+[2026-12-11 06:57:43] [WI] Found 50 item(s) on page.
+[2026-12-11 06:57:43] [WI] No new items.
+[2026-12-11 06:57:43] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-11 06:57:43] [WY] Found 2 item(s) on page.
+[2026-12-11 06:57:43] [WY] No new items.
+[2026-12-11 06:57:43] States with fetch errors: AK, KS, LA, MI, MN, NH, NC, ND, OH, OK, PA, RI, SD
+[2026-12-11 06:57:43] Sending email: 18 new item(s) across 12 state(s).
+[2026-12-11 06:57:43] ERROR sending email: Connection unexpectedly closed
+[2026-12-11 06:57:43] Done.
