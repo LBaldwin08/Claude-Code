@@ -13761,3 +13761,28 @@ Call log:
 [2026-12-10 07:17:31]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404600
 [2026-12-10 07:17:31] ERROR sending email: Connection unexpectedly closed
 [2026-12-10 07:17:31] Done.
+[2026-12-11 00:29:18] Checking for new DE court opinions...
+[2026-12-11 00:29:18] Using Playwright to fetch opinions page...
+[2026-12-11 00:29:22] Playwright found 25 opinion(s).
+[2026-12-11 00:29:22] Found 25 opinions on page.
+[2026-12-11 00:29:22] 9 new opinion(s)!
+[2026-12-11 00:29:22]   NEW: [12/10/2026] [Court of Chancery] Hossam Khunaizi v. George B. Holmes, et al. | C.A. No. 2023-0400-MTZ | ZurnV.C.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404690
+[2026-12-11 00:29:22]   NEW: [12/10/2026] [Supreme Court(Superior Court)] Lexington Insurance Company and National Union Fire Insurance Company of Pittsburgh, PA. vs. The Turner Corporation and Turner Construction Company | 400, 2026 | LeGrowJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404700
+[2026-12-11 00:29:22]   NEW: [12/10/2026] [Supreme Court(Superior Court)] Wright v. State | 66, 2026 | TraynorJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404710
+[2026-12-11 00:29:22]   NEW: [12/09/2026] [Court of Chancery] Nick Pearson et al. v. Smith Electric Vehicles Corp. | C.A. No. 2021-0834-KSJM | McCormick,C.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404680
+[2026-12-11 00:29:22]   NEW: [12/08/2026] [Superior Court] State v. Brewster | 2210005359 | RennieJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404640
+[2026-12-11 00:29:22]   NEW: [12/08/2026] [Superior Court] State v. Daniels | 2412007282; 2412008126 | GarrisonC.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404660
+[2026-12-11 00:29:22]   NEW: [12/08/2026] [Superior Court] State v. Murray | 2210005263 | RennieJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404650
+[2026-12-11 00:29:22]   NEW: [12/08/2026] [Superior Court] State v. Rivera | 0908013580 | RennieJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404620
+[2026-12-11 00:29:22]   NEW: [12/08/2026] [Superior Court] State v. Robinson | 1505024186 | RennieJ.
+[2026-12-11 00:29:22]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404630
+[2026-12-11 00:29:23] ERROR sending email: Connection unexpectedly closed
+[2026-12-11 00:29:23] Done.
