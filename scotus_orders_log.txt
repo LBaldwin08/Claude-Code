@@ -1717,3 +1717,13 @@
 [2026-12-10 04:51:20] Found 30 order(s) on page.
 [2026-12-10 04:51:20] No new orders.
 [2026-12-10 04:51:20] Done.
+[2026-12-11 06:55:09] Checking for new Supreme Court orders...
+[2026-12-11 06:55:09] Using Playwright to fetch https://www.supremecourt.gov/orders/ordersofthecourt/
+[2026-12-11 06:55:11] Could not detect term URL from index; using computed: https://www.supremecourt.gov/orders/ordersofthecourt/26
+[2026-12-11 06:55:14] Playwright found 31 order(s).
+[2026-12-11 06:55:14] Found 31 order(s) on page.
+[2026-12-11 06:55:14] 1 new order(s)!
+[2026-12-11 06:55:14]   NEW: [2026-12-10] Miscellaneous Order
+[2026-12-11 06:55:14]        https://www.supremecourt.gov/orders/courtorders/121026zr_3d9g.pdf
+[2026-12-11 06:55:14] ERROR sending email: Connection unexpectedly closed
+[2026-12-11 06:55:14] Done.
