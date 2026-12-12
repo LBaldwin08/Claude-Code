@@ -49880,3 +49880,290 @@ Call log:
 [2026-12-11 06:57:43] Sending email: 18 new item(s) across 12 state(s).
 [2026-12-11 06:57:43] ERROR sending email: Connection unexpectedly closed
 [2026-12-11 06:57:43] Done.
+[2026-12-12 06:39:32] Checking for new AG press releases...
+[2026-12-12 06:39:32] Checking 50 state(s).
+[2026-12-12 06:39:32] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-12 06:39:32]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-12 06:39:35]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (245417 chars)
+[2026-12-12 06:39:35]   Playwright found 27 item(s) with configured selector
+[2026-12-12 06:39:35] [AL] Found 27 item(s) on page.
+[2026-12-12 06:39:35] [AL] No new items.
+[2026-12-12 06:39:35] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-12 06:39:35]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-12 06:39:55]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-12 06:40:15]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-12 06:40:15] [AK] No items returned (fetch failed or empty page).
+[2026-12-12 06:40:15] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-12 06:40:16] [AZ] Found 10 item(s) on page.
+[2026-12-12 06:40:16] [AZ] 1 new item(s):
+[2026-12-12 06:40:16]   NEW: Attorney General Mayes Announces Sentencing in Drug Trafficking Case, Thanks Postal Inspectors |  | https://www.azag.gov/press-release/attorney-general-mayes-announces-sentencing-drug-trafficking-case-thanks-postal
+[2026-12-12 06:40:16] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-12 06:40:16] [AR] Found 50 item(s) on page.
+[2026-12-12 06:40:16] [AR] No new items.
+[2026-12-12 06:40:16] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-12 06:40:17] [CA] Found 10 item(s) on page.
+[2026-12-12 06:40:17] [CA] 3 new item(s):
+[2026-12-12 06:40:17]   NEW: Attorney General Bonta Secures Another Victory in Nexstar/Tegna Antitrust Lawsuit | Fri, 11 Dec 2026 20:53:11 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-another-victory-nexstartegna-antitrust-lawsuit
+[2026-12-12 06:40:17]   NEW: Attorney General Bonta: Court Upholds California’s Prohibition on the Possession of Silencers | Fri, 11 Dec 2026 19:52:06 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-court-upholds-california%E2%80%99s-prohibition-possession
+[2026-12-12 06:40:17]   NEW: Attorney General Bonta: Century-Old Human Remains Identified as “Thomas Guide” Founder | Fri, 11 Dec 2026 15:37:20 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-century-old-human-remains-identified-%E2%80%9Cthomas-guide%E2%80%9D
+[2026-12-12 06:40:17] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-12 06:40:17] [CO] Found 50 item(s) on page.
+[2026-12-12 06:40:17] [CO] No new items.
+[2026-12-12 06:40:17] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-12 06:40:17] [CT] Found 33 item(s) on page.
+[2026-12-12 06:40:17] [CT] No new items.
+[2026-12-12 06:40:17] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-12 06:40:18] [DE] Found 300 item(s) on page.
+[2026-12-12 06:40:18] [DE] No new items.
+[2026-12-12 06:40:18] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-12 06:40:18] [FL] Found 20 item(s) on page.
+[2026-12-12 06:40:18] [FL] No new items.
+[2026-12-12 06:40:18] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-12 06:40:18] [GA] Found 11 item(s) on page.
+[2026-12-12 06:40:18] [GA] No new items.
+[2026-12-12 06:40:18] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-12 06:40:18] [HI] Found 26 item(s) on page.
+[2026-12-12 06:40:18] [HI] No new items.
+[2026-12-12 06:40:18] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-12 06:40:18]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-12 06:40:22]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (68405 chars)
+[2026-12-12 06:40:22]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-12 06:40:22] [ID] Found 28 item(s) on page.
+[2026-12-12 06:40:22] [ID] 1 new item(s):
+[2026-12-12 06:40:22]   NEW: Dec 112026AG Labrador Pushes to Exclude Illegal Aliens from Census, Defends Congressional Apportionment Based on Legal Residency | Dec 112026 | https://www.ag.idaho.gov/newsroom/ag-labrador-pushes-to-exclude-illegal-aliens-from-census-defends-congressional-apportionment-based-on-legal-residency/
+[2026-12-12 06:40:22] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-12 06:40:22] [IL] Found 50 item(s) on page.
+[2026-12-12 06:40:22] [IL] 3 new item(s):
+[2026-12-12 06:40:22]   NEW: December 11, 2026ATTORNEY GENERAL RAOUL SECURES ANOTHER VICTORY IN NEXSTAR/TEGNA ANTITRUST LAWSUIT | 2026-12-11 5:30 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-secures-another-victory-in-nexstar-tegna-antitrust-lawsuit
+[2026-12-12 06:40:22]   NEW: December 11, 2026ATTORNEY GENERAL RAOUL ANNOUNCES 20-YEAR PRISON SENTENCE FOR CENTRAL ILLINOIS MAN WHO PRODUCED CHILD SEXUAL ABUSE MATERIAL | 2026-12-11 5:30 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-announces-20-year-prison-sentence-for-central-illinois-man-who-produced-child-sexual-abuse-material
+[2026-12-12 06:40:22]   NEW: December 11, 2026ATTORNEY GENERAL RAOUL OBTAINS $1.27 MILLION JUDGMENT IN UNPAID WAGES FOR TRANSCRIPTION SERVICE WORKERS | 2026-12-11 5:30 PM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-obtains-127-million-judgment-in-unpaid-wages-for-transcription-service-workers
+[2026-12-12 06:40:22] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-12 06:40:23] [IN] Found 34 item(s) on page.
+[2026-12-12 06:40:23] [IN] No new items.
+[2026-12-12 06:40:23] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-12 06:40:23] [IA] Found 10 item(s) on page.
+[2026-12-12 06:40:23] [IA] No new items.
+[2026-12-12 06:40:23] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-12 06:40:23]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-12 06:40:26]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-12 06:40:26]   Playwright: page loaded but no links matched — check selectors
+[2026-12-12 06:40:26]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-12 06:40:26]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-12 06:40:47]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-12 06:41:07]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-12 06:41:07] [KS] No items returned (fetch failed or empty page).
+[2026-12-12 06:41:07] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-12 06:41:08] [KY] Found 27 item(s) on page.
+[2026-12-12 06:41:08] [KY] No new items.
+[2026-12-12 06:41:08] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-12 06:41:08] [LA] Found 20 item(s) on page.
+[2026-12-12 06:41:08] [LA] 2 new item(s):
+[2026-12-12 06:41:08]   NEW: AG Liz Murrill Rearrests Recently Released Child Sex Predator on 1,000 Additional Counts | 12/11/2026 | https://ag.louisiana.gov/Article/671
+[2026-12-12 06:41:08]   NEW: AG Liz Murrill’s Medicaid Fraud Unit Arrests Alexandria Woman for Abusing a Disabled Resident | 12/10/2026 | https://ag.louisiana.gov/Article/670
+[2026-12-12 06:41:08] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-12 06:41:08] [ME] Found 22 item(s) on page.
+[2026-12-12 06:41:08] [ME] No new items.
+[2026-12-12 06:41:08] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-12 06:41:09] [MD] Found 50 item(s) on page.
+[2026-12-12 06:41:09] [MD] No new items.
+[2026-12-12 06:41:09] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-12 06:41:09]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-12 06:41:12]   Playwright loaded page: 'News and Announcements | Mass.gov' (180200 chars)
+[2026-12-12 06:41:12]   Playwright found 15 item(s) with configured selector
+[2026-12-12 06:41:12] [MA] Found 15 item(s) on page.
+[2026-12-12 06:41:12] [MA] No new items.
+[2026-12-12 06:41:12] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-12 06:41:12]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-12 06:41:16]   Playwright loaded page: 'Attorney General: Press Releases' (378976 chars)
+[2026-12-12 06:41:16]   Playwright found 10 item(s) with configured selector
+[2026-12-12 06:41:16] [MI] Found 10 item(s) on page.
+[2026-12-12 06:41:16] [MI] 4 new item(s):
+[2026-12-12 06:41:16]   NEW: Attorney General Nessel Pushes Back Against the Trump Administration’s Latest SNAP Cuts |  | https://www.michigan.gov/ag/news/press-releases/2026/12/11/attorney-general-nessel-pushes-back-against-the-trump-administration-latest-snap-cuts
+[2026-12-12 06:41:16]   NEW: AG Reviews Non-Fatal April 2026 Shooting by Michigan State Police, Finds Trooper Acted in Defense of Self and Others |  | https://www.michigan.gov/ag/news/press-releases/2026/12/11/ag-reviews-non-fatal-april-2026-shooting-by-michigan-state-police
+[2026-12-12 06:41:16]   NEW: Attorney General Nessel Announces New Webpage for Non-Professional Caregivers |  | https://www.michigan.gov/ag/news/press-releases/2026/12/10/attorney-general-nessel-announces-new-webpage-for-non-professional-caregivers
+[2026-12-12 06:41:16]   NEW: Former Priest Brian Stanley Charged with First-Degree Criminal Sexual Conduct |  | https://www.michigan.gov/ag/news/press-releases/2026/12/10/former-priest-brian-stanley-charged-with-first-degree-criminal-sexual-conduct
+[2026-12-12 06:41:16] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-12 06:41:16] [MN] Found 50 item(s) on page.
+[2026-12-12 06:41:16] [MN] No new items.
+[2026-12-12 06:41:16] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-12 06:41:16] [MS] Found 1 item(s) on page.
+[2026-12-12 06:41:16] [MS] 1 new item(s):
+[2026-12-12 06:41:16]   NEW: AG Fitch Outlines FY 2028 Budget Request (December 11, 2026) |  | https://attorneygenerallynnfitch.com/2026/12/11/ag-fitch-outlines-fy-2028-budget-request-december-11-2026/
+[2026-12-12 06:41:16] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-12 06:41:16] [MO] Found 50 item(s) on page.
+[2026-12-12 06:41:16] [MO] No new items.
+[2026-12-12 06:41:16] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-12 06:41:17] [MT] Found 10 item(s) on page.
+[2026-12-12 06:41:17] [MT] 1 new item(s):
+[2026-12-12 06:41:17]   NEW: Attorney General Knudsen provides life-saving naloxone kits to Montana schools |  | https://dojmt.gov/attorney-general-knudsen-provides-life-saving-naloxone-kits-to-montana-schools/
+[2026-12-12 06:41:17] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-12 06:41:17] [NE] Found 10 item(s) on page.
+[2026-12-12 06:41:17] [NE] 1 new item(s):
+[2026-12-12 06:41:17]   NEW: Attorney General Hilgers Sues Kalshi to Stop Illegal Online Gambling in Nebraska | Fri, 11 Dec 2026 17:18:17 +0000 | https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska
+[2026-12-12 06:41:17] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-12 06:41:17] [NV] Found 50 item(s) on page.
+[2026-12-12 06:41:17] [NV] 49 new item(s):
+[2026-12-12 06:41:17]   NEW: About |  | https://ag.nv.gov/about/
+[2026-12-12 06:41:17]   NEW: AG Topics |  | https://ag.nv.gov/ag-topics/
+[2026-12-12 06:41:17]   NEW: Complaints & FAQs |  | https://ag.nv.gov/complaints-faqs/
+[2026-12-12 06:41:17]   NEW: Grants |  | https://ag.nv.gov/grants/
+[2026-12-12 06:41:17]   NEW: NVPAC |  | https://ag.nv.gov/nvpac/
+[2026-12-12 06:41:17]   NEW: Contact |  | https://ag.nv.gov/contact/
+[2026-12-12 06:41:17]   NEW: Archived Press Releases |  | https://ag.nv.gov/news/archived-press-releases/
+[2026-12-12 06:41:17]   NEW: Sign Up to Receive Press Releases |  | https://ag.nv.gov/news/sign-up-to-receive-press-releases/
+[2026-12-12 06:41:17]   NEW: Media Contact Information |  | https://ag.nv.gov/news/media-contact-information/
+[2026-12-12 06:41:17]   NEW: Request a Speaker |  | https://ag.nv.gov/news/request-a-speaker/
+[2026-12-12 06:41:17]   NEW: From the Attorney General |  | https://ag.nv.gov/news/from-the-attorney-general/
+[2026-12-12 06:41:17]   NEW: 10/19/2026 - Attorney General Ford Co-Leads Coalition to Secure Yet Another Win in USPS Election Rule Case, Supreme Court Decision Ensures USPS Will Not Disrupt 2026 Voting by Mail |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-co-leads-coalition-to-secure-yet-another-win-in-usps-election-rule-case-supreme-court-decision-ensures-usps-will-not-disrupt-2026-voting-by-mail/
+[2026-12-12 06:41:17]   NEW: 09/09/2026 - Attorney General Ford Joins State Coalition Urging Court to Halt Warrantless Arrests by ICE |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-joins-state-coalition-urging-court-to-halt-warrantless-arrests-by-ice/
+[2026-12-12 06:41:17]   NEW: 09/04/2026 - Attorney General Ford Invites Ratepayers to Participate in Online Consumer Survey on NV Energy's Integrated Resource Plan |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-invites-ratepayers-to-participate-in-online-consumer-survey-on-nv-energy-s-integrated-resource-plan/
+[2026-12-12 06:41:17]   NEW: 09/04/2026 - Attorney General Ford Secures Court Order Blocking Postal Service's Unlawful Mail Voting Rule While Case Proceeds |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-secures-court-order-blocking-postal-service-s-unlawful-mail-voting-rule-while-case-proceeds/
+[2026-12-12 06:41:17]   NEW: 09/01/2026 - Attorney General Ford Announces Filing of Biennial Report |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-filing-of-biennial-report/
+[2026-12-12 06:41:17]   NEW: 08/28/2026 - Attorney General Ford Announces Victory Over Kalshi, Protecting Nevada's Right to Regulate Sports Betting |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-victory-over-kalshi-protecting-nevada-s-right-to-regulate-sports-betting/
+[2026-12-12 06:41:17]   NEW: 08/28/2026 - Attorney General Ford Secures Court Order Temporarily Blocking Postal Service's Unlawful Mail Voting Rule |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-secures-court-order-temporarily-blocking-postal-service-s-unlawful-mail-voting-rule/
+[2026-12-12 06:41:17]   NEW: 08/27/2026 - Attorney General Ford Sues to Protect Title X Family Planning Health Care Funding for Nevada Communities |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-to-protect-title-x-family-planning-health-care-funding-for-nevada-communities/
+[2026-12-12 06:41:17]   NEW: 08/26/2026 - Attorney General Ford Announces Historic Settlement with Meta that Will Protect Nevada's Children |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-historic-settlement-with-meta-that-will-protect-nevada-s-children/
+[2026-12-12 06:41:17]   NEW: 08/26/2026 - Attorney General Ford Sues Postal Service Over Unlawful Attempt to Interfere with States' Vote-by-Mail Procedures |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-postal-service-over-unlawful-attempt-to-interfere-with-states-vote-by-mail-procedures/
+[2026-12-12 06:41:17]   NEW: 08/25/2026 - Attorney General Ford Responds to U.S. Supreme Court Decision Allowing President Trump's Second Elections-Related Executive Order to Be Implemented |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-responds-to-u-s-supreme-court-decision-allowing-president-trump-s-second-elections-related-executive-order-to-be-implemented/
+[2026-12-12 06:41:17]   NEW: 08/24/2026 - Attorney General Ford Responds to Reports of Price Gouging in Hawk Fire Disaster Areas |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-responds-to-reports-of-price-gouging-in-hawk-fire-disaster-areas/
+[2026-12-12 06:41:17]   NEW: 08/21/2026 - Attorney General Ford Joins Multistate Coalition to Protect Law Enforcement Funding |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-joins-multistate-coalition-to-protect-law-enforcement-funding/
+[2026-12-12 06:41:17]   NEW: 08/18/2026 - Attorney General Ford Announces Grant Opportunities to Combat Domestic Violence, Dating Violence, Sexual Assault and Stalking |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-grant-opportunities-to-combat-domestic-violence-dating-violence-sexual-assault-and-stalking/
+[2026-12-12 06:41:17]   NEW: 08/14/2026 - Attorney General Ford Announces Win Protecting Nevadans' Privacy and Halting Federal Overreach into Elections |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-win-protecting-nevadans-privacy-and-halting-federal-overreach-into-elections/
+[2026-12-12 06:41:17]   NEW: 08/13/2026 - Attorney General Ford Sues Trump Administration for Unlawfully Demanding Personal Information of CDL Drivers |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-trump-administration-for-unlawfully-demanding-personal-information-of-cdl-drivers/
+[2026-12-12 06:41:17]   NEW: 08/10/2026 - Attorney General Ford Reminds Nevada that Price Gouging is Illegal During States of Emergency |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-reminds-nevada-that-price-gouging-is-illegal-during-states-of-emergency/
+[2026-12-12 06:41:17]   NEW: 08/06/2026 - Attorney General Ford Issues Statement on President Trump's Latest Attempt to Infringe on Americans' Constitutional Rights |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-issues-statement-on-president-trump-s-latest-attempt-to-infringe-on-americans-constitutional-rights/
+[2026-12-12 06:41:17]   NEW: 08/06/2026 - Attorney General Ford Announces Grant Opportunity for Youth Cyber Safety Programs |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-grant-opportunity-for-youth-cyber-safety-programs/
+[2026-12-12 06:41:17]   NEW: 08/03/2026 - Attorney General Ford Sues Trump Administration to Protect Nevada Residents' Personal Information |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-trump-administration-to-protect-nevada-residents-personal-information/
+[2026-12-12 06:41:17]   NEW: 08/03/2026 - Attorney General Ford Sues Trump Administration Again to Stop Illegal Tariffs |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-trump-administration-again-to-stop-illegal-tariffs/
+[2026-12-12 06:41:17]   NEW: 07/31/2026 - Attorney General Ford Sues Trump Administration Over Effort to Again Undermine Affordable Care Act Protections |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-trump-administration-over-effort-to-again-undermine-affordable-care-act-protections/
+[2026-12-12 06:41:17]   NEW: 07/28/2026 - Attorney General Ford Leads Bipartisan Coalition Opposing Federal Overreach in Prediction Market Regulations |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-leads-bipartisan-coalition-opposing-federal-overreach-in-prediction-market-regulations/
+[2026-12-12 06:41:17]   NEW: 07/23/2026 - Attorney General Ford Files Lawsuit Challenging Unlawful Conditions on Federal Counterterrorism Funding |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-files-lawsuit-challenging-unlawful-conditions-on-federal-counterterrorism-funding/
+[2026-12-12 06:41:17]   NEW: 07/22/2026 - Attorney General Ford Announces Win in Case Against Meta |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-win-in-case-against-meta/
+[2026-12-12 06:41:17]   NEW: 07/21/2026 - Attorney General Ford Files Lawsuit Challenging Trump Administration Rule That Weakens Regulation of Highly Potent Greenhouse Gas |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-files-lawsuit-challenging-trump-administration-rule-that-weakens-regulation-of-highly-potent-greenhouse-gas/
+[2026-12-12 06:41:17]   NEW: 07/20/2026 - Attorney General Ford Secures Critical Win in Lawsuit to Block Warner Bros./Paramount Merger |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-secures-critical-win-in-lawsuit-to-block-warner-bros-paramount-merger/
+[2026-12-12 06:41:17]   NEW: 07/16/2026 - Attorney General Ford Issues Statement After President Trump's Misleading Speech on Elections |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-issues-statement-after-president-trump-s-misleading-speech-on-elections/
+[2026-12-12 06:41:17]   NEW: 07/15/2026 - Attorney General Ford Issues Statement After NV Energy Begins Issuing More Than $63 Million in Refunds |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-issues-statement-after-nv-energy-begins-issuing-more-than-63-million-in-refunds/
+[2026-12-12 06:41:17]   NEW: 07/15/2026 - Attorney General Ford Calls on Federal Regulators to Deny Banking Charters for High-Risk or Predatory Financial Technology Companies |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-calls-on-federal-regulators-to-deny-banking-charters-for-high-risk-or-predatory-financial-technology-companies/
+[2026-12-12 06:41:17]   NEW: 07/15/2026 - Attorney General Ford Announces $29.6 Million Settlement with Glenmark over Conspiracy to Inflate Prices and Limit Competition Regarding Generic Drugs |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-29-6-million-settlement-with-glenmark-over-conspiracy-to-inflate-prices-and-limit-competition-regarding-generic-drugs/
+[2026-12-12 06:41:17]   NEW: 07/13/2026 - Attorney General Ford Challenges Warner Bros./Paramount Merger |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-challenges-warner-bros-paramount-merger/
+[2026-12-12 06:41:17]   NEW: 07/09/2026 - Attorney General Ford Announces Release of Annual Report on the Statewide Substance Use Response Working Group for 2025-2026 |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-release-of-annual-report-on-the-statewide-substance-use-response-working-group-for-2025-2026/
+[2026-12-12 06:41:17]   NEW: 07/08/2026 - Attorney General Ford Announces $45 Million Multistate Settlement with Block Inc. Over Deceptive Practices on Cash App |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-announces-45-million-multistate-settlement-with-block-inc-over-deceptive-practices-on-cash-app/
+[2026-12-12 06:41:17]   NEW: 07/06/2026 - Attorney General Ford Urges U.S. Trade Representative to Stop Crushing Nevada Consumers and Businesses with Illegal Tariffs |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-urges-u-s-trade-representative-to-stop-crushing-nevada-consumers-and-businesses-with-illegal-tariffs/
+[2026-12-12 06:41:17]   NEW: 07/02/2026 - Attorney General Ford Leads Multistate Opposition to Postal Service's Attempt to Undermine Voting Rights |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-leads-multistate-opposition-to-postal-service-s-attempt-to-undermine-voting-rights/
+[2026-12-12 06:41:17]   NEW: 07/01/2026 - Attorney General Ford Blocks Weaponization of Public Service Loan Forgiveness Program |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-blocks-weaponization-of-public-service-loan-forgiveness-program/
+[2026-12-12 06:41:17]   NEW: 06/30/2026 - Attorney General Ford Sues Trump Administration over Unlawful Implementation of Medicaid Work Requirements for Medically Frail Individuals |  | https://ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-trump-administration-over-unlawful-implementation-of-medicaid-work-requirements-for-medically-frail-individuals/
+[2026-12-12 06:41:17] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-12 06:41:17]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-12 06:41:20]   Playwright loaded page: 'Access Denied' (316 chars)
+[2026-12-12 06:41:20]   Playwright: page loaded but no links matched — check selectors
+[2026-12-12 06:41:20]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-12 06:41:20]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-12 06:41:40]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-12 06:42:00]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-12 06:42:00] [NH] No items returned (fetch failed or empty page).
+[2026-12-12 06:42:00] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-12 06:42:02] [NJ] Found 5 item(s) on page.
+[2026-12-12 06:42:02] [NJ] 2 new item(s):
+[2026-12-12 06:42:02]   NEW: AG Davenport Asks Court to Temporarily Shut Down Raw Meat Dog Food Manufacturer for Unsanitary Conditions |  | https://www.njoag.gov/ag-davenport-asks-court-to-temporarily-shut-down-raw-meat-dog-food-manufacturer-for-unsanitary-conditions/
+[2026-12-12 06:42:02]   NEW: Attorney General Davenport and Division on Civil Rights Announce Youth Competition to Combat Bias |  | https://www.njoag.gov/attorney-general-davenport-and-division-on-civil-rights-announce-youth-competition-to-combat-bias/
+[2026-12-12 06:42:02] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-12 06:42:03] [NM] Found 13 item(s) on page.
+[2026-12-12 06:42:03] [NM] No new items.
+[2026-12-12 06:42:03] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-12 06:42:04] [NY] Found 25 item(s) on page.
+[2026-12-12 06:42:04] [NY] 2 new item(s):
+[2026-12-12 06:42:04]   NEW: Attorney General James Announces Additional Criminal Charges for Unlicensed Westchester Funeral Director |  | https://ag.ny.gov/press-release/2026/attorney-general-james-announces-additional-criminal-charges-unlicensed
+[2026-12-12 06:42:04]   NEW: Attorney General James Secures $550,000 from CPA Advisory Firm for Failing to Protect Clients’ Customer Data |  | https://ag.ny.gov/press-release/2026/attorney-general-james-secures-550000-cpa-advisory-firm-failing-protect-clients
+[2026-12-12 06:42:04] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-12 06:42:11]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-12 06:42:33]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-12 06:42:56]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-12 06:42:56] [NC] No items returned (fetch failed or empty page).
+[2026-12-12 06:42:56] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-12 06:42:56] [ND] Found 10 item(s) on page.
+[2026-12-12 06:42:56] [ND] No new items.
+[2026-12-12 06:42:56] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-12 06:42:56] [OH] Found 10 item(s) on page.
+[2026-12-12 06:42:56] [OH] No new items.
+[2026-12-12 06:42:56] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-12 06:42:56]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-12 06:42:59]   Playwright loaded page: 'News Releases' (847509 chars)
+[2026-12-12 06:42:59]   Playwright: page loaded but no links matched — check selectors
+[2026-12-12 06:42:59]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-12 06:43:00] [OK] No items returned (fetch failed or empty page).
+[2026-12-12 06:43:00] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-12 06:43:00] [OR] Found 10 item(s) on page.
+[2026-12-12 06:43:00] [OR] 1 new item(s):
+[2026-12-12 06:43:00]   NEW: AG Rayfield Defends First Amendment Rights from Federal  Use of Tear Gas and Rubber Bullets |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-defends-1st-amendment-rights-from-federal-use-of-tear-gas-rubber-bullets/
+[2026-12-12 06:43:00] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-12 06:43:01] [PA] Found 12 item(s) on page.
+[2026-12-12 06:43:01] [PA] 7 new item(s):
+[2026-12-12 06:43:01]   NEW: Press ReleaseDEC 11, 2026Attorney General Sunday, Partners Resolve Allegations over Rocket Money’s Deceptive Savings Claims and Hard-to-Cancel SubscriptionsHARRISBURG – Attorney General Dave Sunday, in conjunction with the Federal Trade Commission (FTC) and several state attorneys general, sued Rocket Money for allegedly trapping consumers in unwanted,…Read more | 2026-12-11T09:31:48-05:00 | https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-partners-resolve-allegations-over-rocket-moneys-deceptive-savings-claims-and-hard-to-cancel-subscriptions/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 11, 2026NEW CHARGES: Incarceration Did Not Stop Upper-Level Methamphetamine Ring From Trafficking to Central PennsylvaniaHARRISBURG – Attorney General Dave Sunday announced new charges against five people involved in an upper-level methamphetamine ring that operated primarily in the Altoona area. The Office of…Read more | 2026-12-11T08:41:35-05:00 | https://www.attorneygeneral.gov/taking-action/new-charges-incarceration-did-not-stop-upper-level-methamphetamine-ring-from-trafficking-to-central-pennsylvania/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 10, 2026VERDICT: Cumberland County Man Guilty of 3rd-Degree Murder for Shooting Man Inside Mechanicsburg HomeHARRISBURG — Attorney General Dave Sunday announced the third-degree murder conviction of a Mechanicsburg man who fatally shot 35-year-old Zachary Gula inside the murderer’s home. A Cumberland County…Read more | 2026-12-10T16:37:14-05:00 | https://www.attorneygeneral.gov/taking-action/verdict-cumberland-county-man-guilty-of-3rd-degree-murder-for-shooting-man-inside-mechanicsburg-home/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 10, 2026VERDICT: AG Sunday’s Phila. Gun Violence Task Force, ATF Announce Conviction of Straw Purchaser who Trafficked Firearms from South CarolinaHARRISBURG — Attorney General Dave Sunday and the Bureau of Alcohol, Tobacco, Firearms and Explosives announced the conviction of a Pennsylvania man involved in the straw-purchasing of numerous…Read more | 2026-12-10T15:30:46-05:00 | https://www.attorneygeneral.gov/taking-action/verdict-ag-sundays-phila-gun-violence-task-force-atf-announce-conviction-of-straw-purchaser-who-trafficked-firearms-from-south-carolina/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 10, 2026Former Greene County District Attorney Sentenced to Probation for Illegal Seizures of Emergency KitsHARRISBURG — Attorney General Dave Sunday announced that former Greene County District Attorney, David Russo, was sentenced to two years of probation regarding his conviction of official oppression…Read more | 2026-12-10T15:02:00-05:00 | https://www.attorneygeneral.gov/taking-action/former-greene-county-district-attorney-sentenced-to-probation-for-illegal-seizures-of-emergency-kits/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 10, 2026AG Sunday’s Environmental Crimes Section Charges York County Salvage Yard, Owner with Illegal Storage of Hazardous Materials; Neglect Led to a Large FireHARRISBURG — Attorney General Dave Sunday announced charges against a York County salvage yard — J&K Salvage — and its owner — Harry J. Darrah III — for…Read more | 2026-12-10T10:36:27-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sundays-environmental-crimes-section-charges-york-county-salvage-yard-owner-with-illegal-storage-of-hazardous-materials-neglect-led-to-a-large-fire/
+[2026-12-12 06:43:01]   NEW: CrimeDEC 10, 2026AG Sunday’s Public Corruption Section, Pa. State Police Charge Donora Borough Council President with Secretly Recording Phone ConversationsHARRISBURG — Attorney General Dave Sunday announced Wiretap Act violations against Donora Borough Council President Casey Perrotta for secretly recording numerous phone calls — without notifying callers they…Read more | 2026-12-10T09:35:24-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sundays-public-corruption-section-pa-state-police-charge-donora-borough-council-president-with-secretly-recording-phone-conversations/
+[2026-12-12 06:43:01] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-12 06:43:02] [RI] Found 10 item(s) on page.
+[2026-12-12 06:43:02] [RI] No new items.
+[2026-12-12 06:43:02] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-12 06:43:02]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-12 06:43:05]   Playwright loaded page: 'News - South Carolina Attorney General' (108987 chars)
+[2026-12-12 06:43:05]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-12 06:43:05] [SC] Found 9 item(s) on page.
+[2026-12-12 06:43:05] [SC] No new items.
+[2026-12-12 06:43:05] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-12 06:43:05]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-12 06:43:07]   Playwright loaded page: 'South Dakota Attorney General' (36019 chars)
+[2026-12-12 06:43:07]   Playwright found 1 item(s) with fallback 'a' selector
+[2026-12-12 06:43:07] [SD] Found 1 item(s) on page.
+[2026-12-12 06:43:07] [SD] No new items.
+[2026-12-12 06:43:07] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-12 06:43:08]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-12 06:43:28]   Attempt 2/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-12 06:43:48]   Attempt 3/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-12 06:43:48] [TN] No items returned (fetch failed or empty page).
+[2026-12-12 06:43:48] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-12 06:43:48] [TX] Found 50 item(s) on page.
+[2026-12-12 06:43:48] [TX] 1 new item(s):
+[2026-12-12 06:43:48]   NEW: Attor­ney Gen­er­al Ken Pax­ton Secures Land­mark Legal Vic­to­ry Requir­ing Tik­Tok to Imple­ment New Age Rat­ings to Pro­tect Chil­dren from Harm­ful Content |  | https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-landmark-legal-victory-requiring-tiktok-implement-new-age
+[2026-12-12 06:43:48] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-12 06:43:48]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-12 06:43:51]   Playwright loaded page: 'Press Releases - Utah Attorney General' (306756 chars)
+[2026-12-12 06:43:51]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-12 06:43:51] [UT] Found 50 item(s) on page.
+[2026-12-12 06:43:51] [UT] No new items.
+[2026-12-12 06:43:51] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-12 06:43:51] [VT] Found 50 item(s) on page.
+[2026-12-12 06:43:51] [VT] 1 new item(s):
+[2026-12-12 06:43:51]   NEW: Attorney General's Office Settles Lawsuit Over Tree Cutting and Encroachments in Lake Shaftsbury State Park | DateDecember 11, 2026 | https://ago.vermont.gov/blog/2026/12/11/attorney-generals-office-settles-lawsuit-over-tree-cutting-and-encroachments-lake-shaftsbury-state
+[2026-12-12 06:43:51] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-12 06:43:52] [VA] Found 50 item(s) on page.
+[2026-12-12 06:43:52] [VA] 1 new item(s):
+[2026-12-12 06:43:52]   NEW: WHAT VIRGINIANS ARE SEEING: ATTORNEY GENERAL JAY JONES SHARES WEEKLY ROUNDUP OF ACTIONS TAKEN |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3173-what-virginians-are-seeing-attorney-general-jay-jones-shares-weekly-roundup-of-actions-taken-20
+[2026-12-12 06:43:52] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-12 06:43:52] [WA] Found 15 item(s) on page.
+[2026-12-12 06:43:52] [WA] No new items.
+[2026-12-12 06:43:52] [WV] Fetching https://ago.wv.gov/news
+[2026-12-12 06:43:52]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-12 06:43:55]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55809 chars)
+[2026-12-12 06:43:55]   Playwright found 30 item(s) with configured selector
+[2026-12-12 06:43:55] [WV] Found 30 item(s) on page.
+[2026-12-12 06:43:55] [WV] No new items.
+[2026-12-12 06:43:55] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-12 06:43:55]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-12 06:43:58]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1608948 chars)
+[2026-12-12 06:43:59]   Playwright found 50 item(s) with configured selector
+[2026-12-12 06:43:59] [WI] Found 50 item(s) on page.
+[2026-12-12 06:43:59] [WI] 2 new item(s):
+[2026-12-12 06:43:59]   NEW: Attorney General Kaul Releases 2025 Annual Crime Lab Report |  | https://www.wisdoj.gov/PressReleases/press-release-crime-lab-report.pdf
+[2026-12-12 06:43:59]   NEW: Vilas County Deputy Sheriff Charged with Misconduct in Public Office |  | https://www.wisdoj.gov/PressReleases/press-release-bedish-arrest.pdf
+[2026-12-12 06:43:59] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-12 06:43:59] [WY] Found 2 item(s) on page.
+[2026-12-12 06:43:59] [WY] No new items.
+[2026-12-12 06:43:59] States with fetch errors: AK, KS, NH, NC, OK, TN
+[2026-12-12 06:43:59] Sending email: 83 new item(s) across 18 state(s).
+[2026-12-12 06:43:59] ERROR sending email: Connection unexpectedly closed
+[2026-12-12 06:43:59] Done.
