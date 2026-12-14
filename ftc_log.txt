@@ -2057,3 +2057,11 @@
 [2026-12-13 05:20:56] Attempt 2/3 failed: 404 Client Error: Not Found for url: https://www.ftc.gov/news-events/news/press-releases
 [2026-12-13 05:21:16] Attempt 3/3 failed: 404 Client Error: Not Found for url: https://www.ftc.gov/news-events/news/press-releases
 [2026-12-13 05:21:16] No items returned (fetch failed or empty page). Skipping.
+[2026-12-14 04:31:20] Checking for new FTC press releases...
+[2026-12-14 04:31:20] Using Playwright to fetch https://www.ftc.gov/news-events/news/press-releases
+[2026-12-14 04:31:33] Playwright found 0 press release link(s).
+[2026-12-14 04:31:33] Playwright failed or unavailable; trying plain HTTP as fallback.
+[2026-12-14 04:31:33] Attempt 1/3 failed: 404 Client Error: Not Found for url: https://www.ftc.gov/news-events/news/press-releases
+[2026-12-14 04:31:53] Attempt 2/3 failed: 404 Client Error: Not Found for url: https://www.ftc.gov/news-events/news/press-releases
+[2026-12-14 04:32:13] Attempt 3/3 failed: 404 Client Error: Not Found for url: https://www.ftc.gov/news-events/news/press-releases
+[2026-12-14 04:32:13] No items returned (fetch failed or empty page). Skipping.
