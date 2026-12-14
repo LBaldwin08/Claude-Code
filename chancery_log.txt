@@ -13822,3 +13822,12 @@ Call log:
 [2026-12-14 02:35:04] Found 25 opinions on page.
 [2026-12-14 02:35:04] No new opinions.
 [2026-12-14 02:35:04] Done.
+[2026-12-14 18:21:43] Checking for new DE court opinions...
+[2026-12-14 18:21:43] Using Playwright to fetch opinions page...
+[2026-12-14 18:21:46] Playwright found 25 opinion(s).
+[2026-12-14 18:21:46] Found 25 opinions on page.
+[2026-12-14 18:21:46] 1 new opinion(s)!
+[2026-12-14 18:21:46]   NEW: [12/14/2026] [Supreme Court(Family Court)] Nyanna Royales v. Department of Services for Children, Youth, and their Families | 509, 2026 | ZurnJ.
+[2026-12-14 18:21:46]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404720
+[2026-12-14 18:21:47] ERROR sending email: Connection unexpectedly closed
+[2026-12-14 18:21:47] Done.
