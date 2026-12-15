@@ -13831,3 +13831,16 @@ Call log:
 [2026-12-14 18:21:46]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404720
 [2026-12-14 18:21:47] ERROR sending email: Connection unexpectedly closed
 [2026-12-14 18:21:47] Done.
+[2026-12-15 14:16:17] Checking for new DE court opinions...
+[2026-12-15 14:16:17] Using Playwright to fetch opinions page...
+[2026-12-15 14:16:21] Playwright found 25 opinion(s).
+[2026-12-15 14:16:21] Found 25 opinions on page.
+[2026-12-15 14:16:21] 3 new opinion(s)!
+[2026-12-15 14:16:21]   NEW: [12/14/2026] [Court of Chancery] Peter Buck et al. v. Andrew Shopfer et al. | 2026-0400-KHL | LachmundV.C.
+[2026-12-15 14:16:21]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404750
+[2026-12-15 14:16:21]   NEW: [12/14/2026] [Supreme Court(Superior Court)] Blackstone Power & Natural Resources Holdco L.P. v. NextEra Energy Transmission Investments, LLC | 189, 2026 | LeGrowJ.
+[2026-12-15 14:16:21]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404730
+[2026-12-15 14:16:21]   NEW: [12/14/2026] [Supreme Court(Superior Court)] Boyles v. State | 349, 2025 | ZurnJ.
+[2026-12-15 14:16:21]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404740
+[2026-12-15 14:16:22] ERROR sending email: Connection unexpectedly closed
+[2026-12-15 14:16:22] Done.
