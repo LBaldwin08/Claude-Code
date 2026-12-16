@@ -13844,3 +13844,24 @@ Call log:
 [2026-12-15 14:16:21]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404740
 [2026-12-15 14:16:22] ERROR sending email: Connection unexpectedly closed
 [2026-12-15 14:16:22] Done.
+[2026-12-16 07:06:48] Checking for new DE court opinions...
+[2026-12-16 07:06:48] Using Playwright to fetch opinions page...
+[2026-12-16 07:06:53] Playwright found 25 opinion(s).
+[2026-12-16 07:06:53] Found 25 opinions on page.
+[2026-12-16 07:06:53] 7 new opinion(s)!
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Court of Chancery] Armadillo Financial Holdings III LP v. Tautfest Bond, PLLC, et al. | 2025-0673-LWW | WillV.C.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404820
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Court of Chancery] Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated | C.A. No. 2025-1374-BWD | David, Bonnie W.V.C.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404850
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Court of Chancery] Valley Strong Credit Union v. Exeter Finance LLC, | C.A. No. 2025-0427-NAC | CookV.C.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404870
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Superior Court] Davenport Investments, LLC v. Toro Real Estate Partners, LLC, et al. | N25C-01-330 MAA CCLD | AdamsJ.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404830
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Supreme Court(Court of Chancery)] Martin Shaw v. NFP Ultimate Holdings, LLC, NFP Canada Corp., AON PLC, AON Reed Stenhouse, Inc. | 205, 2026 | ZurnJ.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404840
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Supreme Court(Superior Court)] Lynam v. State | 25, 2026 | GriffithsJ.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404780
+[2026-12-16 07:06:53]   NEW: [12/15/2026] [Supreme Court(Superior Court)] The State of Delaware, Upon the Relation of the Secretary of Transportation v. PITB, LLC and Stafford Street Capital, LLC | 46, 2026 | ZurnJ.
+[2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404880
+[2026-12-16 07:06:53] ERROR sending email: Connection unexpectedly closed
+[2026-12-16 07:06:53] Done.
