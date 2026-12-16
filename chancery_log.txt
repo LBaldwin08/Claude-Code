@@ -13865,3 +13865,22 @@ Call log:
 [2026-12-16 07:06:53]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404880
 [2026-12-16 07:06:53] ERROR sending email: Connection unexpectedly closed
 [2026-12-16 07:06:53] Done.
+[2026-12-16 18:11:27] Checking for new DE court opinions...
+[2026-12-16 18:11:27] Using Playwright to fetch opinions page...
+[2026-12-16 18:11:30] Playwright found 25 opinion(s).
+[2026-12-16 18:11:30] Found 25 opinions on page.
+[2026-12-16 18:11:30] 6 new opinion(s)!
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Family Court)] Bell, Ralph Tran vs. Lydia Hughes | 297, 2026 | ZurnJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404760
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Superior Court)] Carnevale v. State | 133, 2026 | GriffithsJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404770
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Superior Court)] Gupta, Lachhman Dass and Manjula Gupta vs. Citizens Bank, successor to Mellon Bank (DE) National Association | 437, 2026 | GriffithsJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404860
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Superior Court)] McCrary v. State | 213, 2026 | GriffithsJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404790
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Superior Court)] Simpkins v. State | 298, 2026 | GriffithsJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404800
+[2026-12-16 18:11:30]   NEW: [12/15/2026] [Supreme Court(Superior Court)] Wilson v. State | 390, 2026 | GriffithsJ.
+[2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404810
+[2026-12-16 18:11:30] ERROR sending email: Connection unexpectedly closed
+[2026-12-16 18:11:30] Done.
