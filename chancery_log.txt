@@ -13938,3 +13938,26 @@ Call log:
 [2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404960
 [2026-12-17 18:48:01] ERROR sending email: Connection unexpectedly closed
 [2026-12-17 18:48:01] Done.
+[2026-12-17 22:38:35] Checking for new DE court opinions...
+[2026-12-17 22:38:35] Using Playwright to fetch opinions page...
+[2026-12-17 22:38:38] Playwright found 25 opinion(s).
+[2026-12-17 22:38:38] Found 25 opinions on page.
+[2026-12-17 22:38:38] 8 new opinion(s)!
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Court of Chancery] Cindy Chen Delano v. Invictus Special Situations Domestic I, L.P. --&-- Invictus Global Management, LLC v. Invictus Special Situations Master I, L.P. | C.A. No. 2026-1137-TJF --&-- 2026-1280-TJF | FoxM.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405050
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Court of Chancery] In re AmerisourceBergen Corp. (n/k/a Cencora) Delaware Insurance Litigation | N22C-01-182 MAA CCLD | AdamsJ.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405060
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Court of Chancery] Jefferies LLC v. Mountain State Energy Holdings, LLC | C.A. No. 2026-0410-CDW (LWW) | WillV.C.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405150
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Superior Court] State v. Hutt | 2410004403 | RennieJ.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405130
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Superior Court] State v. Lowe | 2412010456 | RennieJ.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405140
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Superior Court] State v. Smith | 2508003118 2409013023 | RennieJ.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405120
+[2026-12-17 22:38:38]   NEW: [12/17/2026] [Superior Court] Taylor v. Lemadawn Healthcare Staffing LLC, et al. | K26C-04-021 JJC | ClarkR.J.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405110
+[2026-12-17 22:38:38]   NEW: [12/16/2026] [Justice Of The Peace Court] MERION MILLSBORO LP VS BENJAMIN LIGGIO AND JESSICA LIGGIO | JP17-26-005859 | Three Judge PanelJ.
+[2026-12-17 22:38:38]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405040
+[2026-12-17 22:38:38] ERROR sending email: Connection unexpectedly closed
+[2026-12-17 22:38:38] Done.
