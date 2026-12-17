@@ -13884,3 +13884,20 @@ Call log:
 [2026-12-16 18:11:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404810
 [2026-12-16 18:11:30] ERROR sending email: Connection unexpectedly closed
 [2026-12-16 18:11:30] Done.
+[2026-12-17 00:27:26] Checking for new DE court opinions...
+[2026-12-17 00:27:26] Using Playwright to fetch opinions page...
+[2026-12-17 00:27:30] Playwright found 25 opinion(s).
+[2026-12-17 00:27:30] Found 25 opinions on page.
+[2026-12-17 00:27:30] 5 new opinion(s)!
+[2026-12-17 00:27:30]   NEW: [12/16/2026] [Court of Chancery] In re Irrevocable Resignation Bylaw Litigation | C.A. No. 2024-0538-JTL | LasterV.C.
+[2026-12-17 00:27:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404950
+[2026-12-17 00:27:30]   NEW: [12/16/2026] [Court of Chancery] In re Roblox Corporation Derivative Litigation | C.A. No. 2024-1068-KSJM | McCormick,C.
+[2026-12-17 00:27:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404940
+[2026-12-17 00:27:30]   NEW: [12/15/2026] [Superior Court] Crazy Horse v. McQueen Classics, Inc. | S24C-02-038 CAK | KarsnitzR.J.
+[2026-12-17 00:27:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404910
+[2026-12-17 00:27:30]   NEW: [12/15/2026] [Superior Court] State v. Bradley | 2204007572 | JonesJ.
+[2026-12-17 00:27:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404920
+[2026-12-17 00:27:30]   NEW: [12/15/2026] [Superior Court] State v. Lucas | 9604013921 9605020926 | RennieJ.
+[2026-12-17 00:27:30]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404930
+[2026-12-17 00:27:30] ERROR sending email: Connection unexpectedly closed
+[2026-12-17 00:27:30] Done.
