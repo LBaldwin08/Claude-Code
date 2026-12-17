@@ -13919,3 +13919,22 @@ Call log:
 [2026-12-17 13:39:36] Attempt 3/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x78c1010551c0>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-17 13:39:36] ERROR fetching page after 3 attempts: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x78c1010551c0>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-17 13:39:36] Skipping this run — will retry next scheduled check.
+[2026-12-17 18:47:57] Checking for new DE court opinions...
+[2026-12-17 18:47:57] Using Playwright to fetch opinions page...
+[2026-12-17 18:48:01] Playwright found 25 opinion(s).
+[2026-12-17 18:48:01] Found 25 opinions on page.
+[2026-12-17 18:48:01] 6 new opinion(s)!
+[2026-12-17 18:48:01]   NEW: [12/17/2026] [Court of Chancery] In re Agiliti, Inc. Stockholder Litigation | C.A. No. 2024-1247-NAC | CookV.C.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405020
+[2026-12-17 18:48:01]   NEW: [12/17/2026] [Supreme Court(Court of Chancery)] Deutsche Bank AG v. Universal Logistic Matters, S.A. | 256, 2026 | ZurnJ.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404980
+[2026-12-17 18:48:01]   NEW: [12/17/2026] [Supreme Court(Court of Chancery)] Michael Robert Marchner, Jr. v. Bryant R. Riley et al. and B. Riley Financial, Inc. | 175, 2026 | GriffithsJ.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404970
+[2026-12-17 18:48:01]   NEW: [12/17/2026] [Supreme Court(Superior Court)] Selective Way Insurance Company v. House of Cheatham, LLC | 169, 2026 | LeGrowJ.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404990
+[2026-12-17 18:48:01]   NEW: [12/16/2026] [Supreme Court(Family Court)] Singer, Caroline vs. Anthony Williams | 145, 2026 | GriffithsJ.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404890
+[2026-12-17 18:48:01]   NEW: [12/16/2026] [Supreme Court(Superior Court)] Cropper v. State | 394, 2026 | ZurnJ.
+[2026-12-17 18:48:01]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=404960
+[2026-12-17 18:48:01] ERROR sending email: Connection unexpectedly closed
+[2026-12-17 18:48:01] Done.
