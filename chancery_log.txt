@@ -14005,3 +14005,22 @@ Call log:
 [2026-12-18 19:27:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405010
 [2026-12-18 19:27:19] ERROR sending email: Connection unexpectedly closed
 [2026-12-18 19:27:19] Done.
+[2026-12-18 22:58:29] Checking for new DE court opinions...
+[2026-12-18 22:58:29] Using Playwright to fetch opinions page...
+[2026-12-18 22:58:32] Playwright found 25 opinion(s).
+[2026-12-18 22:58:32] Found 25 opinions on page.
+[2026-12-18 22:58:32] 6 new opinion(s)!
+[2026-12-18 22:58:32]   NEW: [12/18/2026] [Court of Chancery] SBV, LLC v. Joth Ricci, Patrick Criteser, and Burgerville USA LLC | C.A. No. 2026-0779-BWD | David, Bonnie W.V.C.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405250
+[2026-12-18 22:58:32]   NEW: [12/18/2026] [Superior Court] Dowey, et al. v. Meta Platforms, et al. | N25C-12-250 CLS | ScottJ.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405240
+[2026-12-18 22:58:32]   NEW: [12/18/2026] [Superior Court] Investview, Inc. et al. v. UIU Holdings LLC et al. | N26C-01-448 KMM CCLD | MillerJ.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405220
+[2026-12-18 22:58:32]   NEW: [12/18/2026] [Superior Court] State v. Allison | 0512013537 | ScottJ.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405230
+[2026-12-18 22:58:32]   NEW: [12/17/2026] [Superior Court] HASH Asset Management Ltd. v. DMA LABS, INC. | N26C-02-622 SKR CCLD | RennieJ.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405200
+[2026-12-18 22:58:32]   NEW: [12/17/2026] [Superior Court] Mogo Inc. v. Cricket Media, Inc. | N25C-05-263 SKR CCLD | RennieJ.
+[2026-12-18 22:58:32]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405210
+[2026-12-18 22:58:33] ERROR sending email: Connection unexpectedly closed
+[2026-12-18 22:58:33] Done.
