@@ -14079,3 +14079,10 @@ Call log:
 [2026-12-20 15:30:25] Found 25 opinions on page.
 [2026-12-20 15:30:25] No new opinions.
 [2026-12-20 15:30:25] Done.
+[2026-12-20 19:31:31] Checking for new DE court opinions...
+[2026-12-20 19:31:31] Using Playwright to fetch opinions page...
+[2026-12-20 19:31:41] DEBUG: 0 opinions found. Sample links on page: [('javascript:history.back();', '[Go Back]')]
+[2026-12-20 19:31:41] Playwright found 0 opinion(s).
+[2026-12-20 19:31:41] Found 0 opinions on page.
+[2026-12-20 19:31:41] No new opinions.
+[2026-12-20 19:31:41] Done.
