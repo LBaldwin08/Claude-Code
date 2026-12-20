@@ -1801,3 +1801,10 @@
 [2026-12-19 18:01:04] Found 35 order(s) on page.
 [2026-12-19 18:01:04] No new orders.
 [2026-12-19 18:01:04] Done.
+[2026-12-20 18:06:51] Checking for new Supreme Court orders...
+[2026-12-20 18:06:51] Using Playwright to fetch https://www.supremecourt.gov/orders/ordersofthecourt/
+[2026-12-20 18:06:54] Could not detect term URL from index; using computed: https://www.supremecourt.gov/orders/ordersofthecourt/26
+[2026-12-20 18:06:56] Playwright found 35 order(s).
+[2026-12-20 18:06:56] Found 35 order(s) on page.
+[2026-12-20 18:06:56] No new orders.
+[2026-12-20 18:06:56] Done.
