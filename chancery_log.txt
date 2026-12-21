@@ -14105,3 +14105,18 @@ Call log:
 [2026-12-21 08:25:31] Found 25 opinions on page.
 [2026-12-21 08:25:31] No new opinions.
 [2026-12-21 08:25:31] Done.
+[2026-12-21 18:04:16] Checking for new DE court opinions...
+[2026-12-21 18:04:16] Using Playwright to fetch opinions page...
+[2026-12-21 18:04:19] Playwright found 25 opinion(s).
+[2026-12-21 18:04:19] Found 25 opinions on page.
+[2026-12-21 18:04:19] 4 new opinion(s)!
+[2026-12-21 18:04:19]   NEW: [12/21/2026] [Superior Court] Berkley Insurance Company v. Zagg, Inc. | N25C-12-306 PAW CCLD | WinstonJ.
+[2026-12-21 18:04:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405260
+[2026-12-21 18:04:19]   NEW: [12/21/2026] [Superior Court] Climb Bio, Inc. v. Alumis, Inc., et al. | N25C-12-669 PAW CCLD | WinstonJ.
+[2026-12-21 18:04:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405280
+[2026-12-21 18:04:19]   NEW: [12/21/2026] [Supreme Court(Superior Court)] Albertsons Companies, Inc., et al. vs. Ace American Insurance Company, et al. | 212, 2026 | ZurnJ.
+[2026-12-21 18:04:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405270
+[2026-12-21 18:04:19]   NEW: [12/21/2026] [Supreme Court(Superior Court)] Gerald Masarone V. Susan Welan | 489, 2025 | LeGrowJ.
+[2026-12-21 18:04:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405290
+[2026-12-21 18:04:20] ERROR sending email: Connection unexpectedly closed
+[2026-12-21 18:04:20] Done.
