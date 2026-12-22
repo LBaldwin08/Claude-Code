@@ -14139,3 +14139,9 @@ Call log:
 [2026-12-22 07:15:18] Found 25 opinions on page.
 [2026-12-22 07:15:18] No new opinions.
 [2026-12-22 07:15:18] Done.
+[2026-12-22 15:12:08] Checking for new DE court opinions...
+[2026-12-22 15:12:08] Using Playwright to fetch opinions page...
+[2026-12-22 15:12:12] Playwright found 25 opinion(s).
+[2026-12-22 15:12:12] Found 25 opinions on page.
+[2026-12-22 15:12:12] No new opinions.
+[2026-12-22 15:12:12] Done.
