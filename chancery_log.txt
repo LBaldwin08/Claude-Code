@@ -14120,3 +14120,16 @@ Call log:
 [2026-12-21 18:04:19]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405290
 [2026-12-21 18:04:20] ERROR sending email: Connection unexpectedly closed
 [2026-12-21 18:04:20] Done.
+[2026-12-22 00:55:16] Checking for new DE court opinions...
+[2026-12-22 00:55:16] Using Playwright to fetch opinions page...
+[2026-12-22 00:55:20] Playwright found 25 opinion(s).
+[2026-12-22 00:55:20] Found 25 opinions on page.
+[2026-12-22 00:55:20] 3 new opinion(s)!
+[2026-12-22 00:55:20]   NEW: [12/21/2026] [Court of Chancery] Bitgo Holdings, Inc. v. Galaxy Digital Holdings, LP, et al. | C.A. No. 2022-0808-KSJM | McCormick,C.
+[2026-12-22 00:55:20]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405340
+[2026-12-22 00:55:20]   NEW: [12/21/2026] [Superior Court] D.R. Horton, Inc. - New Jersey v. Bunting Macks LLC et al. | N25C-01-343 PRW | WallaceJ.
+[2026-12-22 00:55:20]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405310
+[2026-12-22 00:55:20]   NEW: [12/21/2026] [Supreme Court(Court of Chancery)] Seva Holdings Inc. v. Octo Platform Equity Holdings, LLC | 206, 2026 | LeGrowJ.
+[2026-12-22 00:55:20]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405320
+[2026-12-22 00:55:20] ERROR sending email: Connection unexpectedly closed
+[2026-12-22 00:55:20] Done.
