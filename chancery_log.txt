@@ -14157,3 +14157,16 @@ Call log:
 [2026-12-22 20:59:34] Attempt 3/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7f78cb249490>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-22 20:59:34] ERROR fetching page after 3 attempts: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7f78cb249490>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-22 20:59:34] Skipping this run — will retry next scheduled check.
+[2026-12-23 01:01:05] Checking for new DE court opinions...
+[2026-12-23 01:01:05] Using Playwright to fetch opinions page...
+[2026-12-23 01:01:08] Playwright found 25 opinion(s).
+[2026-12-23 01:01:08] Found 25 opinions on page.
+[2026-12-23 01:01:08] 3 new opinion(s)!
+[2026-12-23 01:01:08]   NEW: [12/22/2026] [Court of Chancery] Christina M. Vettori, Personal Representative of the Estate of Linda M. Stevenson, v. William W. Stevenson, III. | C.A. No. 2026-0502-CDW | WrightM.
+[2026-12-23 01:01:08]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405350
+[2026-12-23 01:01:08]   NEW: [12/21/2026] [Supreme Court(Court of Chancery)] Hamassian, Shant v. Cineverse Corp. | 261, 2026 | ZurnJ.
+[2026-12-23 01:01:08]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405330
+[2026-12-23 01:01:08]   NEW: [12/21/2026] [Supreme Court(Superior Court)] Stanley v. State | 391, 2026 | ZurnJ.
+[2026-12-23 01:01:08]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405300
+[2026-12-23 01:01:08] ERROR sending email: Connection unexpectedly closed
+[2026-12-23 01:01:08] Done.
