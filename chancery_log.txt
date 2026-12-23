@@ -14182,3 +14182,12 @@ Call log:
 [2026-12-23 07:36:15] Attempt 3/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc1f45d00>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-23 07:36:15] ERROR fetching page after 3 attempts: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc1f45d00>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
 [2026-12-23 07:36:15] Skipping this run — will retry next scheduled check.
+[2026-12-23 15:26:57] Checking for new DE court opinions...
+[2026-12-23 15:26:57] Using Playwright to fetch opinions page...
+[2026-12-23 15:27:00] Playwright found 25 opinion(s).
+[2026-12-23 15:27:00] Found 25 opinions on page.
+[2026-12-23 15:27:00] 1 new opinion(s)!
+[2026-12-23 15:27:00]   NEW: [12/23/2026] [Supreme Court(Superior Court)] Piper v. State | 68, 2026 | SeitzC.J.
+[2026-12-23 15:27:00]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405360
+[2026-12-23 15:27:00] ERROR sending email: Connection unexpectedly closed
+[2026-12-23 15:27:00] Done.
