@@ -14170,3 +14170,15 @@ Call log:
 [2026-12-23 01:01:08]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405300
 [2026-12-23 01:01:08] ERROR sending email: Connection unexpectedly closed
 [2026-12-23 01:01:08] Done.
+[2026-12-23 07:33:44] Checking for new DE court opinions...
+[2026-12-23 07:33:44] Using Playwright to fetch opinions page...
+[2026-12-23 07:34:30] Playwright error: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://courts.delaware.gov/opinions/", waiting until "domcontentloaded"
+
+[2026-12-23 07:34:30] Playwright unavailable or failed; falling back to requests.
+[2026-12-23 07:34:45] Attempt 1/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc28a2c90>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
+[2026-12-23 07:35:30] Attempt 2/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc1f45670>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
+[2026-12-23 07:36:15] Attempt 3/3 failed: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc1f45d00>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
+[2026-12-23 07:36:15] ERROR fetching page after 3 attempts: HTTPSConnectionPool(host='courts.delaware.gov', port=443): Max retries exceeded with url: /opinions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='courts.delaware.gov', port=443) at 0x7fbdc1f45d00>, 'Connection to courts.delaware.gov timed out. (connect timeout=15)'))
+[2026-12-23 07:36:15] Skipping this run — will retry next scheduled check.
