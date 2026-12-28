@@ -14319,3 +14319,12 @@ Call log:
 [2026-12-28 07:16:47] Found 25 opinions on page.
 [2026-12-28 07:16:47] No new opinions.
 [2026-12-28 07:16:47] Done.
+[2026-12-28 18:00:37] Checking for new DE court opinions...
+[2026-12-28 18:00:37] Using Playwright to fetch opinions page...
+[2026-12-28 18:00:41] Playwright found 25 opinion(s).
+[2026-12-28 18:00:41] Found 25 opinions on page.
+[2026-12-28 18:00:41] 1 new opinion(s)!
+[2026-12-28 18:00:41]   NEW: [12/28/2026] [Court of Chancery] Robert Garfield v. William Wang, et al. | 2025-0314-KHL | LachmundV.C.
+[2026-12-28 18:00:41]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405410
+[2026-12-28 18:00:42] ERROR sending email: Connection unexpectedly closed
+[2026-12-28 18:00:42] Done.
