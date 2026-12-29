@@ -54033,3 +54033,230 @@ Call log:
 [2026-12-28 23:31:05] Sending email: 20 new item(s) across 8 state(s).
 [2026-12-28 23:31:05] ERROR sending email: Connection unexpectedly closed
 [2026-12-28 23:31:05] Done.
+[2026-12-29 20:54:27] Checking for new AG press releases...
+[2026-12-29 20:54:27] Checking 50 state(s).
+[2026-12-29 20:54:27] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-29 20:54:27]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-29 20:54:30]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (246216 chars)
+[2026-12-29 20:54:30]   Playwright found 27 item(s) with configured selector
+[2026-12-29 20:54:30] [AL] Found 27 item(s) on page.
+[2026-12-29 20:54:30] [AL] No new items.
+[2026-12-29 20:54:30] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-29 20:54:31]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-29 20:54:51]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-29 20:55:11]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-29 20:55:11] [AK] No items returned (fetch failed or empty page).
+[2026-12-29 20:55:11] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-29 20:55:11] [AZ] Found 10 item(s) on page.
+[2026-12-29 20:55:11] [AZ] 1 new item(s):
+[2026-12-29 20:55:11]   NEW: Attorney General Mayes Announces $80 Million Bipartisan Multi-State Settlement with Hyundai, Kia for Engine Fire Hazard |  | https://www.azag.gov/press-release/attorney-general-mayes-announces-80-million-bipartisan-multi-state-settlement-hyundai
+[2026-12-29 20:55:11] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-29 20:55:12] [AR] Found 50 item(s) on page.
+[2026-12-29 20:55:12] [AR] No new items.
+[2026-12-29 20:55:12] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-29 20:55:12] [CA] Found 10 item(s) on page.
+[2026-12-29 20:55:12] [CA] 2 new item(s):
+[2026-12-29 20:55:12]   NEW: Attorney General Bonta Unwraps $2.8 Million in Grants to Keep Roadways Safe, Support Alcohol and Drug Impaired Driving Enforcement | Mon, 28 Dec 2026 21:24:17 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-unwraps-28-million-grants-keep-roadways-safe-support
+[2026-12-29 20:55:12]   NEW: Attorney General Bonta Secures $80 Million Settlement with Hyundai, Kia for Risk of Spontaneous Car Engine Fires | Tue, 29 Dec 2026 15:57:02 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-80-million-settlement-hyundai-kia-risk
+[2026-12-29 20:55:12] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-29 20:55:12] [CO] Found 50 item(s) on page.
+[2026-12-29 20:55:12] [CO] No new items.
+[2026-12-29 20:55:12] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-29 20:55:13] [CT] Found 33 item(s) on page.
+[2026-12-29 20:55:13] [CT] 1 new item(s):
+[2026-12-29 20:55:13]   NEW: Attorney General Tong Leads $80 Million Bipartisan Multistate Settlement With Hyundai, Kia for Engine Fire Hazard | 12/29/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/multistate-settlement-with-hyundai-and-kia-for-engine-fire-hazard
+[2026-12-29 20:55:13] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-29 20:55:13] [DE] Found 300 item(s) on page.
+[2026-12-29 20:55:13] [DE] 1 new item(s):
+[2026-12-29 20:55:13]   NEW: AG Jennings announces $80 million bipartisan, multistate settlement with Hyundai, Kia for engine fire hazard | Tue, 29 Dec 2026 07:41:39 +0000 | https://news.delaware.gov/2026/12/29/ag-jennings-announces-80-million-bipartisan-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard/
+[2026-12-29 20:55:13] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-29 20:55:13] [FL] Found 20 item(s) on page.
+[2026-12-29 20:55:13] [FL] No new items.
+[2026-12-29 20:55:13] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-29 20:55:13] [GA] Found 11 item(s) on page.
+[2026-12-29 20:55:13] [GA] No new items.
+[2026-12-29 20:55:13] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-29 20:55:13] [HI] Found 26 item(s) on page.
+[2026-12-29 20:55:13] [HI] No new items.
+[2026-12-29 20:55:13] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-29 20:55:13]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-29 20:55:17]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (69002 chars)
+[2026-12-29 20:55:17]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-29 20:55:17] [ID] Found 28 item(s) on page.
+[2026-12-29 20:55:17] [ID] 1 new item(s):
+[2026-12-29 20:55:17]   NEW: Dec 292026AG Labrador Announces $80M Consumer Protection Settlement with Hyundai, Kia for Engine Fire Hazard | Dec 292026 | https://www.ag.idaho.gov/newsroom/ag-labrador-announces-80m-consumer-protection-settlement-with-hyundai-kia-for-engine-fire-hazard/
+[2026-12-29 20:55:17] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-29 20:55:18] [IL] Found 50 item(s) on page.
+[2026-12-29 20:55:18] [IL] 1 new item(s):
+[2026-12-29 20:55:18]   NEW: December 29, 2026ATTORNEY GENERAL RAOUL LEADS $80 MILLION BIPARTISAN, MULTISTATE SETTLEMENT WITH HYUNDAI, KIA FOR ENGINE FIRE HAZARD | 2026-12-29 11:00 AM | https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-leads-80-million-bipartisan-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard
+[2026-12-29 20:55:18] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-29 20:55:18] [IN] Found 44 item(s) on page.
+[2026-12-29 20:55:18] [IN] No new items.
+[2026-12-29 20:55:18] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-29 20:55:18] [IA] Found 10 item(s) on page.
+[2026-12-29 20:55:18] [IA] 1 new item(s):
+[2026-12-29 20:55:18]   NEW: Attorney General Brenna Bird Announces $80 Million Bipartisan, Multistate Settlement with Hyundai, Kia for Engine Fire Hazard | December 29, 2026 | https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-announces-80-million-bipartisan-multistate-settlement-with-hyundai-k/
+[2026-12-29 20:55:18] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-29 20:55:18]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-29 20:55:21]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-29 20:55:21]   Playwright: page loaded but no links matched — check selectors
+[2026-12-29 20:55:21]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-29 20:55:21]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-29 20:55:42]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-29 20:56:02]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-29 20:56:02] [KS] No items returned (fetch failed or empty page).
+[2026-12-29 20:56:02] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-29 20:56:03] [KY] Found 27 item(s) on page.
+[2026-12-29 20:56:03] [KY] No new items.
+[2026-12-29 20:56:03] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-29 20:56:03] [LA] Found 20 item(s) on page.
+[2026-12-29 20:56:03] [LA] No new items.
+[2026-12-29 20:56:03] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-29 20:56:03] [ME] Found 26 item(s) on page.
+[2026-12-29 20:56:03] [ME] No new items.
+[2026-12-29 20:56:03] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-29 20:56:04] [MD] Found 50 item(s) on page.
+[2026-12-29 20:56:04] [MD] No new items.
+[2026-12-29 20:56:04] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-29 20:56:04]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-29 20:56:07]   Playwright loaded page: 'News and Announcements | Mass.gov' (180811 chars)
+[2026-12-29 20:56:07]   Playwright found 15 item(s) with configured selector
+[2026-12-29 20:56:07] [MA] Found 15 item(s) on page.
+[2026-12-29 20:56:07] [MA] 1 new item(s):
+[2026-12-29 20:56:07]   NEW: AG Campbell Announces $80 Million Multistate Settlement With Hyundai, Kia Over Engine Fire Hazard | 12/29/2026 | https://www.mass.gov/news/ag-campbell-announces-80-million-multistate-settlement-with-hyundai-kia-over-engine-fire-hazard
+[2026-12-29 20:56:07] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-29 20:56:07]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-29 20:56:10]   Playwright loaded page: 'Attorney General: Press Releases' (381524 chars)
+[2026-12-29 20:56:10]   Playwright found 10 item(s) with configured selector
+[2026-12-29 20:56:10] [MI] Found 10 item(s) on page.
+[2026-12-29 20:56:10] [MI] 1 new item(s):
+[2026-12-29 20:56:10]   NEW: AG Nessel Announces $80 Million National Settlement with Hyundai, Kia for Engine Fire Hazard |  | https://www.michigan.gov/ag/news/press-releases/2026/12/29/ag-nessel-announces-80-million-national-settlement-with-hyundai-kia-for-engine-fire-hazard
+[2026-12-29 20:56:10] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-29 20:56:10] [MN] Found 50 item(s) on page.
+[2026-12-29 20:56:10] [MN] No new items.
+[2026-12-29 20:56:10] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-29 20:56:10] [MS] Found 1 item(s) on page.
+[2026-12-29 20:56:10] [MS] 1 new item(s):
+[2026-12-29 20:56:10]   NEW: AG Fitch Announces $80 Million Multistate Settlement with Hyundai, Kia for Engine Fire Hazard (December 29, 2026) |  | https://attorneygenerallynnfitch.com/2026/12/29/ag-fitch-announces-80-million-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard-december-29-2026/
+[2026-12-29 20:56:10] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-29 20:56:10] [MO] Found 50 item(s) on page.
+[2026-12-29 20:56:10] [MO] 1 new item(s):
+[2026-12-29 20:56:10]   NEW: Attorney General Hanaway Encourages Missouri Drivers to Check for Potentially Dangerous Airbag Recalls |  | https://ago.mo.gov/attorney-general-hanaway-encourages-missouri-drivers-to-check-for-potentially-dangerous-airbag-recalls/
+[2026-12-29 20:56:10] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-29 20:56:11] [MT] Found 10 item(s) on page.
+[2026-12-29 20:56:11] [MT] No new items.
+[2026-12-29 20:56:11] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-29 20:56:11] [NE] Found 10 item(s) on page.
+[2026-12-29 20:56:11] [NE] 1 new item(s):
+[2026-12-29 20:56:11]   NEW: Attorney General Hilgers Announces $80 Million Bipartisan, Multistate Settlement with Hyundai, Kia for Engine Fire Hazard | Tue, 29 Dec 2026 18:51:42 +0000 | https://ago.nebraska.gov/news/attorney-general-hilgers-announces-80-million-bipartisan-multistate-settlement-hyundai-kia
+[2026-12-29 20:56:11] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-29 20:56:12] [NV] Found 50 item(s) on page.
+[2026-12-29 20:56:12] [NV] No new items.
+[2026-12-29 20:56:12] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-29 20:56:12]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-29 20:56:14]   Playwright loaded page: 'Access Denied' (316 chars)
+[2026-12-29 20:56:14]   Playwright: page loaded but no links matched — check selectors
+[2026-12-29 20:56:14]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-29 20:56:14]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-29 20:56:34]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-29 20:56:54]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-29 20:56:54] [NH] No items returned (fetch failed or empty page).
+[2026-12-29 20:56:54] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-29 20:56:56] [NJ] Found 5 item(s) on page.
+[2026-12-29 20:56:56] [NJ] 2 new item(s):
+[2026-12-29 20:56:56]   NEW: Attorney General Davenport Announces Results of Multi-County Enforcement Pilot Targeting Illicit Marijuana, Hemp, and Vape Products |  | https://www.njoag.gov/attorney-general-davenport-announces-results-of-multi-county-enforcement-pilot-targeting-illicit-marijuana-hemp-and-vape-products/
+[2026-12-29 20:56:56]   NEW: Attorney General Davenport Announces Bipartisan $80 Million Multistate Settlement with Hyundai, Kia for Engine Fire Hazard |  | https://www.njoag.gov/attorney-general-davenport-announces-bipartisan-80-million-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard/
+[2026-12-29 20:56:56] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-29 20:56:57] [NM] Found 12 item(s) on page.
+[2026-12-29 20:56:57] [NM] No new items.
+[2026-12-29 20:56:57] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-29 20:56:57] [NY] Found 25 item(s) on page.
+[2026-12-29 20:56:57] [NY] 1 new item(s):
+[2026-12-29 20:56:57]   NEW: Attorney General James Secures $80 Million and New Benefits for Car Owners Affected by Hyundai and Kia’s Catastrophic Engine Failures |  | https://ag.ny.gov/press-release/2026/attorney-general-james-secures-80-million-and-new-benefits-car-owners-affected
+[2026-12-29 20:56:57] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-29 20:57:01]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-29 20:57:23]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-29 20:57:44]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-29 20:57:44] [NC] No items returned (fetch failed or empty page).
+[2026-12-29 20:57:44] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-29 20:57:44] [ND] Found 10 item(s) on page.
+[2026-12-29 20:57:44] [ND] No new items.
+[2026-12-29 20:57:44] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-29 20:57:45] [OH] Found 10 item(s) on page.
+[2026-12-29 20:57:45] [OH] No new items.
+[2026-12-29 20:57:45] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-29 20:57:45]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-29 20:57:47]   Playwright loaded page: 'News Releases' (849683 chars)
+[2026-12-29 20:57:48]   Playwright: page loaded but no links matched — check selectors
+[2026-12-29 20:57:48]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-29 20:57:48] [OK] No items returned (fetch failed or empty page).
+[2026-12-29 20:57:48] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-29 20:57:49] [OR] Found 10 item(s) on page.
+[2026-12-29 20:57:49] [OR] 1 new item(s):
+[2026-12-29 20:57:49]   NEW: AG Rayfield Holds Hyundai and Kia Accountable for Engines That Burst into Flames |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-holds-hyundai-and-kia-accountable-for-engines-that-burst-into-flames/
+[2026-12-29 20:57:49] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-29 20:57:49] [PA] Found 12 item(s) on page.
+[2026-12-29 20:57:49] [PA] 2 new item(s):
+[2026-12-29 20:57:49]   NEW: CrimeDEC 29, 2026Cumberland County Man Sentenced for Killing Zachary Gula at Mechanicsburg HomeHARRISBURG — Attorney General Dave Sunday announced that a Mechanicsburg man will serve 12½ to 25 years in prison for fatally shooting 35-year-old Zachary Gula last year inside the…Read more | 2026-12-29T14:38:57-05:00 | https://www.attorneygeneral.gov/taking-action/cumberland-county-man-sentenced-for-killing-zachary-gula-at-mechanicsburg-home/
+[2026-12-29 20:57:49]   NEW: Press ReleaseDEC 29, 2026AG Sunday Announces $80 Million National Settlement with Hyundai, Kia Over Engine Fire Risks; Agreement also Provides Protections for DriversHARRISBURG – Attorney General Dave Sunday announced a national $80 million settlement with automobile manufacturers Hyundai and Kia over the sales of millions of vehicles equipped with faulty…Read more | 2026-12-29T13:41:37-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-80-million-national-settlement-with-hyundai-kia-over-engine-fire-risks-agreement-also-provides-protections-for-drivers/
+[2026-12-29 20:57:49] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-29 20:57:49] [RI] Found 10 item(s) on page.
+[2026-12-29 20:57:49] [RI] No new items.
+[2026-12-29 20:57:49] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-29 20:57:49]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-29 20:57:52]   Playwright loaded page: 'News - South Carolina Attorney General' (109480 chars)
+[2026-12-29 20:57:52]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-29 20:57:52] [SC] Found 9 item(s) on page.
+[2026-12-29 20:57:52] [SC] No new items.
+[2026-12-29 20:57:52] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-29 20:57:52]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-29 20:57:55]   Playwright loaded page: 'South Dakota Attorney General' (38218 chars)
+[2026-12-29 20:57:55]   Playwright found 1 item(s) with fallback 'a' selector
+[2026-12-29 20:57:55] [SD] Found 1 item(s) on page.
+[2026-12-29 20:57:55] [SD] No new items.
+[2026-12-29 20:57:55] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-29 20:57:55]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-29 20:58:15]   Attempt 2/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-29 20:58:35]   Attempt 3/3 failed for https://www.tn.gov/attorneygeneral/news.html: 403 Client Error: Forbidden for url: https://www.tn.gov/attorneygeneral/news.html
+[2026-12-29 20:58:35] [TN] No items returned (fetch failed or empty page).
+[2026-12-29 20:58:35] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-29 20:58:35] [TX] Found 50 item(s) on page.
+[2026-12-29 20:58:35] [TX] No new items.
+[2026-12-29 20:58:35] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-29 20:58:35]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-29 20:58:38]   Playwright loaded page: 'Press Releases - Utah Attorney General' (308095 chars)
+[2026-12-29 20:58:38]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-29 20:58:38] [UT] Found 50 item(s) on page.
+[2026-12-29 20:58:38] [UT] No new items.
+[2026-12-29 20:58:38] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-29 20:58:38] [VT] Found 50 item(s) on page.
+[2026-12-29 20:58:38] [VT] No new items.
+[2026-12-29 20:58:38] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-29 20:58:39] [VA] Found 50 item(s) on page.
+[2026-12-29 20:58:39] [VA] 2 new item(s):
+[2026-12-29 20:58:39]   NEW: Attorney General Jones Announces $80 Million Bipartisan Multistate Settlement with Hyundai Kia for Engine Fire Hazard |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3184-attorney-general-jones-announces-80-million-bipartisan-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard
+[2026-12-29 20:58:39]   NEW: Attorney General Jones Announces Price Gouging Protections in Effect Following State of Emergency Declaration for Winter Storm Recovery |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3183-attorney-general-jones-announces-price-gouging-protections-in-effect-following-state-of-emergency-declaration-for-winter-storm-recovery
+[2026-12-29 20:58:39] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-29 20:58:39] [WA] Found 15 item(s) on page.
+[2026-12-29 20:58:39] [WA] 1 new item(s):
+[2026-12-29 20:58:39]   NEW: Washington part of nationwide $80 million settlement with Hyundai and Kia over engine fire hazards | Tue, 29 Dec 2026 17:25:46 +0000 | https://www.atg.wa.gov/news/news-releases/washington-part-nationwide-80-million-settlement-hyundai-and-kia-over-engine
+[2026-12-29 20:58:39] [WV] Fetching https://ago.wv.gov/news
+[2026-12-29 20:58:39]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-29 20:58:42]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55924 chars)
+[2026-12-29 20:58:42]   Playwright found 30 item(s) with configured selector
+[2026-12-29 20:58:42] [WV] Found 30 item(s) on page.
+[2026-12-29 20:58:42] [WV] 1 new item(s):
+[2026-12-29 20:58:42]   NEW: Full Story | 2026-12-29T12:00:00Z | https://ago.wv.gov/article/attorney-general-mccuskey-announces-80-million-bipartisan-multistate-settlement-hyundai-kia
+[2026-12-29 20:58:42] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-29 20:58:42]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-29 20:58:46]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1613332 chars)
+[2026-12-29 20:58:46]   Playwright found 50 item(s) with configured selector
+[2026-12-29 20:58:46] [WI] Found 50 item(s) on page.
+[2026-12-29 20:58:46] [WI] No new items.
+[2026-12-29 20:58:46] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-29 20:58:46] [WY] Found 2 item(s) on page.
+[2026-12-29 20:58:46] [WY] No new items.
+[2026-12-29 20:58:46] States with fetch errors: AK, KS, NH, NC, OK, TN
+[2026-12-29 20:58:46] Sending email: 23 new item(s) across 19 state(s).
+[2026-12-29 20:58:46] ERROR sending email: Connection unexpectedly closed
+[2026-12-29 20:58:46] Done.
