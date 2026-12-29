@@ -14341,3 +14341,9 @@ Call log:
 [2026-12-29 02:01:28]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405420
 [2026-12-29 02:01:28] ERROR sending email: Connection unexpectedly closed
 [2026-12-29 02:01:28] Done.
+[2026-12-29 09:49:53] Checking for new DE court opinions...
+[2026-12-29 09:49:53] Using Playwright to fetch opinions page...
+[2026-12-29 09:49:56] Playwright found 25 opinion(s).
+[2026-12-29 09:49:56] Found 25 opinions on page.
+[2026-12-29 09:49:56] No new opinions.
+[2026-12-29 09:49:56] Done.
