@@ -14362,3 +14362,16 @@ Call log:
 [2026-12-29 17:41:06]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405400
 [2026-12-29 17:41:06] ERROR sending email: Connection unexpectedly closed
 [2026-12-29 17:41:06] Done.
+[2026-12-29 22:59:30] Checking for new DE court opinions...
+[2026-12-29 22:59:30] Using Playwright to fetch opinions page...
+[2026-12-29 22:59:34] Playwright found 25 opinion(s).
+[2026-12-29 22:59:34] Found 25 opinions on page.
+[2026-12-29 22:59:34] 3 new opinion(s)!
+[2026-12-29 22:59:34]   NEW: [12/29/2026] [Court of Chancery] In Re: Egg Superco, Inc., Assignor, To: Essendant (ABC), LLC, Assignee, | C.A. No. 2026-1162-TJF | FoxM.
+[2026-12-29 22:59:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405500
+[2026-12-29 22:59:34]   NEW: [12/29/2026] [Court of Chancery] Neil Luthra and Vann Avedisian v. HIR Holdings, LP | C.A. No. 2025-1122-LM | MitchellM.
+[2026-12-29 22:59:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405520
+[2026-12-29 22:59:34]   NEW: [12/29/2026] [Superior Court] TI Independence v. East Side Maintenance Corp. | N25C-07-113 MAH | HortonJ.
+[2026-12-29 22:59:34]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405490
+[2026-12-29 22:59:34] ERROR sending email: Connection unexpectedly closed
+[2026-12-29 22:59:34] Done.
