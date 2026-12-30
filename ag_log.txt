@@ -54260,3 +54260,242 @@ Call log:
 [2026-12-29 20:58:46] Sending email: 23 new item(s) across 19 state(s).
 [2026-12-29 20:58:46] ERROR sending email: Connection unexpectedly closed
 [2026-12-29 20:58:46] Done.
+[2026-12-30 20:21:34] Checking for new AG press releases...
+[2026-12-30 20:21:34] Checking 50 state(s).
+[2026-12-30 20:21:34] [AL] Fetching https://www.alabamaag.gov/news/
+[2026-12-30 20:21:34]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2026-12-30 20:21:37]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (245228 chars)
+[2026-12-30 20:21:37]   Playwright found 27 item(s) with configured selector
+[2026-12-30 20:21:37] [AL] Found 27 item(s) on page.
+[2026-12-30 20:21:37] [AL] 2 new item(s):
+[2026-12-30 20:21:37]   NEW: Read More >> |  | https://www.alabamaag.gov/attorney-general-marshall-joins-national-settlement-with-snapchat/
+[2026-12-30 20:21:37]   NEW: Read More >> |  | https://www.alabamaag.gov/attorney-general-marshall-announces-multistate-settlement-with-hyundai-kia-over-engine-fire-risk/
+[2026-12-30 20:21:37] [AK] Fetching https://law.alaska.gov/press/news.html
+[2026-12-30 20:21:37]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-30 20:21:57]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-30 20:22:17]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2026-12-30 20:22:17] [AK] No items returned (fetch failed or empty page).
+[2026-12-30 20:22:17] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2026-12-30 20:22:17] [AZ] Found 10 item(s) on page.
+[2026-12-30 20:22:17] [AZ] 1 new item(s):
+[2026-12-30 20:22:17]   NEW: Attorney General Mayes Joins Bipartisan National Settlement with Snapchat |  | https://www.azag.gov/press-release/attorney-general-mayes-joins-bipartisan-national-settlement-snapchat
+[2026-12-30 20:22:17] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2026-12-30 20:22:18] [AR] Found 50 item(s) on page.
+[2026-12-30 20:22:18] [AR] 1 new item(s):
+[2026-12-30 20:22:18]   NEW: Tuesday, December 29, 2026Attorney General Griffin Announces Two Arrests for Medicaid FraudRead More > |  | https://arkansasag.gov/news-release/attorney-general-griffin-announces-two-arrests-for-medicaid-fraud/
+[2026-12-30 20:22:18] [CA] Fetching https://oag.ca.gov/news/feed
+[2026-12-30 20:22:18] [CA] Found 10 item(s) on page.
+[2026-12-30 20:22:18] [CA] 1 new item(s):
+[2026-12-30 20:22:18]   NEW: Attorney General Bonta Secures Settlement with Parent Company of Snapchat, Continues Landmark Safety Transformation of Social Media Industry | Wed, 30 Dec 2026 02:12:18 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues
+[2026-12-30 20:22:18] [CO] Fetching https://coag.gov/media-center/press-room/
+[2026-12-30 20:22:19] [CO] Found 50 item(s) on page.
+[2026-12-30 20:22:19] [CO] No new items.
+[2026-12-30 20:22:19] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2026-12-30 20:22:19] [CT] Found 33 item(s) on page.
+[2026-12-30 20:22:19] [CT] 2 new item(s):
+[2026-12-30 20:22:19]   NEW: A Message from Attorney General William Tong: 2026 A Year in Review | 12/30/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/a-message-from-attorney-general-william-tong
+[2026-12-30 20:22:19]   NEW: Attorney General Tong Announces Bipartisan National Settlement with Snapchat | 12/30/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat
+[2026-12-30 20:22:19] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2026-12-30 20:22:20] [DE] Found 300 item(s) on page.
+[2026-12-30 20:22:20] [DE] 1 new item(s):
+[2026-12-30 20:22:20]   NEW: AG Jennings and bipartisan coalition secure national settlement with Snapchat | Wed, 30 Dec 2026 08:39:32 +0000 | https://news.delaware.gov/2026/12/30/ag-jennings-and-bipartisan-coalition-secure-national-settlement-with-snapchat/
+[2026-12-30 20:22:20] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2026-12-30 20:22:20] [FL] Found 20 item(s) on page.
+[2026-12-30 20:22:20] [FL] No new items.
+[2026-12-30 20:22:20] [GA] Fetching https://law.georgia.gov/press-releases
+[2026-12-30 20:22:21] [GA] Found 11 item(s) on page.
+[2026-12-30 20:22:21] [GA] 1 new item(s):
+[2026-12-30 20:22:21]   NEW: Carr Announces National Settlement Requiring Snap to Implement Groundbreaking Safety MeasuresDecember 30, 2026 |  | https://law.georgia.gov/press-releases/2026-12-30/carr-announces-national-settlement-requiring-snap-implement
+[2026-12-30 20:22:21] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2026-12-30 20:22:21] [HI] Found 26 item(s) on page.
+[2026-12-30 20:22:21] [HI] No new items.
+[2026-12-30 20:22:21] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-30 20:22:21]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2026-12-30 20:22:24]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (68290 chars)
+[2026-12-30 20:22:24]   Playwright found 28 item(s) with fallback 'a' selector
+[2026-12-30 20:22:24] [ID] Found 28 item(s) on page.
+[2026-12-30 20:22:24] [ID] 1 new item(s):
+[2026-12-30 20:22:24]   NEW: Dec 302026AG Labrador Defends the Right to Protect Places of Worship | Dec 302026 | https://www.ag.idaho.gov/newsroom/ag-labrador-defends-the-right-to-protect-places-of-worship/
+[2026-12-30 20:22:24] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2026-12-30 20:22:25] [IL] Found 50 item(s) on page.
+[2026-12-30 20:22:25] [IL] 1 new item(s):
+[2026-12-30 20:22:25]   NEW: December 30, 2026ATTORNEY GENERAL KWAME RAOUL LEADS BIPARTISAN NATIONAL SETTLEMENT WITH SNAPCHAT | 2026-12-30 9:30 AM | https://illinoisattorneygeneral.gov/news/story/attorney-general-kwame-raoul-leads-bipartisan-national-settlement-with-snapchat
+[2026-12-30 20:22:25] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2026-12-30 20:22:25] [IN] Found 44 item(s) on page.
+[2026-12-30 20:22:25] [IN] No new items.
+[2026-12-30 20:22:25] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2026-12-30 20:22:26] [IA] Found 10 item(s) on page.
+[2026-12-30 20:22:26] [IA] No new items.
+[2026-12-30 20:22:26] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-30 20:22:26]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2026-12-30 20:22:28]   Playwright loaded page: 'Access Denied' (341 chars)
+[2026-12-30 20:22:28]   Playwright: page loaded but no links matched — check selectors
+[2026-12-30 20:22:28]   [KS] Playwright fetch failed, falling back to regular scrape
+[2026-12-30 20:22:29]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-30 20:22:49]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-30 20:23:09]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2026-12-30 20:23:09] [KS] No items returned (fetch failed or empty page).
+[2026-12-30 20:23:09] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2026-12-30 20:23:10] [KY] Found 27 item(s) on page.
+[2026-12-30 20:23:10] [KY] No new items.
+[2026-12-30 20:23:10] [LA] Fetching https://ag.louisiana.gov/News
+[2026-12-30 20:23:11] [LA] Found 20 item(s) on page.
+[2026-12-30 20:23:11] [LA] No new items.
+[2026-12-30 20:23:11] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2026-12-30 20:23:11] [ME] Found 26 item(s) on page.
+[2026-12-30 20:23:11] [ME] 2 new item(s):
+[2026-12-30 20:23:11]   NEW: Attorney General Aaron M. Frey Joins Bipartisan National Settlement with Snapchat | 12/30/2026 | https://www.maine.gov/ag/news-and-library/press-releases/attorney-general-aaron-m-frey-joins-bipartisan-national-settlement
+[2026-12-30 20:23:11]   NEW: Attorney General Aaron M. Frey Announces $80 Million Bipartisan, Multistate Settlement with Hyundai, Kia for Engine Fire Hazard | 12/29/2026 | https://www.maine.gov/ag/news-and-library/press-releases/attorney-general-aaron-m-frey-announces-80-million-bipartisan
+[2026-12-30 20:23:11] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2026-12-30 20:23:12] [MD] Found 50 item(s) on page.
+[2026-12-30 20:23:12] [MD] No new items.
+[2026-12-30 20:23:12] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-30 20:23:12]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2026-12-30 20:23:15]   Playwright loaded page: 'News and Announcements | Mass.gov' (180965 chars)
+[2026-12-30 20:23:15]   Playwright found 15 item(s) with configured selector
+[2026-12-30 20:23:15] [MA] Found 15 item(s) on page.
+[2026-12-30 20:23:15] [MA] 1 new item(s):
+[2026-12-30 20:23:15]   NEW: AG Campbell Co-Leads Multistate Settlement With Snapchat To Protect Young People Online | 12/30/2026 | https://www.mass.gov/news/ag-campbell-co-leads-multistate-settlement-with-snapchat-to-protect-young-people-online
+[2026-12-30 20:23:15] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2026-12-30 20:23:15]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2026-12-30 20:23:18]   Playwright loaded page: 'Attorney General: Press Releases' (381532 chars)
+[2026-12-30 20:23:18]   Playwright found 10 item(s) with configured selector
+[2026-12-30 20:23:18] [MI] Found 10 item(s) on page.
+[2026-12-30 20:23:18] [MI] 2 new item(s):
+[2026-12-30 20:23:18]   NEW: AG Nessel Joins Bipartisan National Settlement with Snapchat |  | https://www.michigan.gov/ag/news/press-releases/2026/12/30/ag-nessel-joins-bipartisan-national-settlement-with-snapchat
+[2026-12-30 20:23:18]   NEW: AG Nessel Concludes Investigation into $2.5 Million Legislative Grant to Gavin Brown, Michigan Aerospace Manufacturers Association |  | https://www.michigan.gov/ag/news/press-releases/2026/12/30/ag-nessel-concludes-investigation-into-legislative-grant-to-aerospace-association
+[2026-12-30 20:23:18] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2026-12-30 20:23:18] [MN] Found 50 item(s) on page.
+[2026-12-30 20:23:18] [MN] No new items.
+[2026-12-30 20:23:18] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2026-12-30 20:23:18] [MS] Found 1 item(s) on page.
+[2026-12-30 20:23:18] [MS] 1 new item(s):
+[2026-12-30 20:23:18]   NEW: AG Fitch Secures Settlement with Snapchat to Protect Children Online (December 30, 2026) |  | https://attorneygenerallynnfitch.com/2026/12/30/ag-fitch-secures-settlement-with-snapchat-to-protect-children-online-december-30-2026/
+[2026-12-30 20:23:18] [MO] Fetching https://ago.mo.gov/press-releases/
+[2026-12-30 20:23:19] [MO] Found 50 item(s) on page.
+[2026-12-30 20:23:19] [MO] 2 new item(s):
+[2026-12-30 20:23:19]   NEW: Attorney General Hanaway Secures Sentence of Boone County Fraudster, $10,000 in Restitution for Victims |  | https://ago.mo.gov/attorney-general-hanaway-secures-sentence-of-boone-county-fraudster-10000-in-restitution-for-victims/
+[2026-12-30 20:23:19]   NEW: Attorney General Hanaway Announces $80 Million Multistate Settlement with Hyundai, Kia for Engine Fire Hazard |  | https://ago.mo.gov/attorney-general-hanaway-announces-80-million-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard/
+[2026-12-30 20:23:19] [MT] Fetching https://dojmt.gov/category/press-release/
+[2026-12-30 20:23:19] [MT] Found 10 item(s) on page.
+[2026-12-30 20:23:19] [MT] No new items.
+[2026-12-30 20:23:19] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2026-12-30 20:23:19] [NE] Found 10 item(s) on page.
+[2026-12-30 20:23:19] [NE] No new items.
+[2026-12-30 20:23:19] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2026-12-30 20:23:19] [NV] Found 50 item(s) on page.
+[2026-12-30 20:23:19] [NV] No new items.
+[2026-12-30 20:23:19] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2026-12-30 20:23:19]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2026-12-30 20:23:22]   Playwright loaded page: 'Access Denied' (314 chars)
+[2026-12-30 20:23:22]   Playwright: page loaded but no links matched — check selectors
+[2026-12-30 20:23:22]   [NH] Playwright fetch failed, falling back to regular scrape
+[2026-12-30 20:23:22]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-30 20:23:42]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-30 20:24:02]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2026-12-30 20:24:02] [NH] No items returned (fetch failed or empty page).
+[2026-12-30 20:24:02] [NJ] Fetching https://www.njoag.gov/news/
+[2026-12-30 20:24:04] [NJ] Found 5 item(s) on page.
+[2026-12-30 20:24:04] [NJ] 1 new item(s):
+[2026-12-30 20:24:04]   NEW: Attorney General Davenport, Division of Consumer Affairs Announce $337 Million Multistate Settlement Resolving Investigation Into Popular Teen App Snapchat |  | https://www.njoag.gov/attorney-general-davenport-division-of-consumer-affairs-announce-337-million-multistate-settlement-resolving-investigation-into-popular-teen-app-snapchat/
+[2026-12-30 20:24:04] [NM] Fetching https://nmdoj.gov/press-releases/
+[2026-12-30 20:24:06] [NM] Found 13 item(s) on page.
+[2026-12-30 20:24:06] [NM] 2 new item(s):
+[2026-12-30 20:24:06]   NEW: MEDIA ALERT: New Mexico Supreme Court Grants the NMDOJ’s Request to Halt Lea County Data Center Deal |  | https://nmdoj.gov/press-release/media-alert-new-mexico-supreme-court-grants-the-nmdojs-request-to-halt-lea-county-data-center-deal/
+[2026-12-30 20:24:06]   NEW: MEDIA ALERT: New Mexico Court of Appeals Upholds Vehicular Homicide Convictions in Death of 7-Year-Old Pronoy Bhattacharya |  | https://nmdoj.gov/press-release/media-alert-new-mexico-court-of-appeals-upholds-vehicular-homicide-convictions-in-death-of-7-year-old-pronoy-bhattacharya/
+[2026-12-30 20:24:06] [NY] Fetching https://ag.ny.gov/press-releases
+[2026-12-30 20:24:06] [NY] Found 25 item(s) on page.
+[2026-12-30 20:24:06] [NY] 3 new item(s):
+[2026-12-30 20:24:06]   NEW: Attorney General James Secures $337 Million from Snap and Reforms to Protect Children on Snapchat |  | https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children
+[2026-12-30 20:24:06]   NEW: Attorney General James’ Office of Special Investigation Releases Report on Death of Emilson Joan Ordoñez-Banegas |  | https://ag.ny.gov/press-release/2026/attorney-general-james-office-special-investigation-releases-report-death-13
+[2026-12-30 20:24:06]   NEW: Attorney General James Encourages New Yorkers to Report Potential Violations of Patients’ Rights to Her Office |  | https://ag.ny.gov/press-release/2026/attorney-general-james-encourages-new-yorkers-report-potential-violations
+[2026-12-30 20:24:06] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2026-12-30 20:24:10]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-30 20:24:32]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-30 20:24:55]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2026-12-30 20:24:55] [NC] No items returned (fetch failed or empty page).
+[2026-12-30 20:24:55] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2026-12-30 20:24:56] [ND] Found 10 item(s) on page.
+[2026-12-30 20:24:56] [ND] No new items.
+[2026-12-30 20:24:56] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2026-12-30 20:24:57] [OH] Found 10 item(s) on page.
+[2026-12-30 20:24:57] [OH] 1 new item(s):
+[2026-12-30 20:24:57]   NEW: AG Wilson Announces Second Big Tech Settlement Mandating Social-Media Protections for Minors | 12/30/2026 | https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Announces-Second-Big-Tech-Settlement-Man
+[2026-12-30 20:24:57] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-30 20:24:57]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2026-12-30 20:24:59]   Playwright loaded page: 'News Releases' (849683 chars)
+[2026-12-30 20:25:00]   Playwright: page loaded but no links matched — check selectors
+[2026-12-30 20:25:00]   [OK] Playwright fetch failed, falling back to regular scrape
+[2026-12-30 20:25:00] [OK] No items returned (fetch failed or empty page).
+[2026-12-30 20:25:00] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2026-12-30 20:25:00] [OR] Found 10 item(s) on page.
+[2026-12-30 20:25:00] [OR] 2 new item(s):
+[2026-12-30 20:25:00]   NEW: Attorney General Rayfield Announces Medicaid Fraud Enforcement Actions |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-announces-medicaid-fraud-enforcement-actions/
+[2026-12-30 20:25:00]   NEW: Attorney General Rayfield: More Needs to be Done to Hold Snapchat Accountable |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-more-needs-to-be-done-to-hold-snapchat-accountable/
+[2026-12-30 20:25:00] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2026-12-30 20:25:02] [PA] Found 12 item(s) on page.
+[2026-12-30 20:25:02] [PA] 1 new item(s):
+[2026-12-30 20:25:02]   NEW: CrimeDEC 30, 2026Philadelphia Repeat Offender Pleads Guilty, will Serve at Least 20 Years in Prison for Secretly Filming Woman, Sharing CSAMHARRISBURG — Attorney General Dave Sunday announced that a repeat sex offender from Philadelphia will serve up to 40 years in prison for his latest crimes — distribution…Read more | 2026-12-30T11:43:41-05:00 | https://www.attorneygeneral.gov/taking-action/philadelphia-repeat-offender-pleads-guilty-will-serve-at-least-20-years-in-prison-for-secretly-filming-woman-sharing-csam/
+[2026-12-30 20:25:02] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2026-12-30 20:25:02] [RI] Found 10 item(s) on page.
+[2026-12-30 20:25:02] [RI] No new items.
+[2026-12-30 20:25:02] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2026-12-30 20:25:02]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2026-12-30 20:25:05]   Playwright loaded page: 'News - South Carolina Attorney General' (109478 chars)
+[2026-12-30 20:25:05]   Playwright found 9 item(s) with fallback 'a' selector
+[2026-12-30 20:25:05] [SC] Found 9 item(s) on page.
+[2026-12-30 20:25:05] [SC] No new items.
+[2026-12-30 20:25:05] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2026-12-30 20:25:05]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2026&month=12
+[2026-12-30 20:25:08]   Playwright loaded page: 'South Dakota Attorney General' (36477 chars)
+[2026-12-30 20:25:08]   Playwright found 1 item(s) with fallback 'a' selector
+[2026-12-30 20:25:08] [SD] Found 1 item(s) on page.
+[2026-12-30 20:25:08] [SD] No new items.
+[2026-12-30 20:25:08] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2026-12-30 20:25:08]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-30 20:25:28] [TN] Found 50 item(s) on page.
+[2026-12-30 20:25:28] [TN] 1 new item(s):
+[2026-12-30 20:25:28]   NEW: Tennessee and Thirty-Eight Other States Secure $337 Million Snapchat Settlement to Protect Children Online |  | https://www.tn.gov/attorneygeneral/news/2026/12/30/pr26-55.html
+[2026-12-30 20:25:28] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2026-12-30 20:25:29] [TX] Found 50 item(s) on page.
+[2026-12-30 20:25:29] [TX] No new items.
+[2026-12-30 20:25:29] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2026-12-30 20:25:29]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2026-12-30 20:25:31]   Playwright loaded page: 'Press Releases - Utah Attorney General' (308635 chars)
+[2026-12-30 20:25:31]   Playwright found 50 item(s) with fallback 'a' selector
+[2026-12-30 20:25:31] [UT] Found 50 item(s) on page.
+[2026-12-30 20:25:31] [UT] No new items.
+[2026-12-30 20:25:31] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2026-12-30 20:25:32] [VT] Found 50 item(s) on page.
+[2026-12-30 20:25:32] [VT] No new items.
+[2026-12-30 20:25:32] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2026-12-30 20:25:33] [VA] Found 50 item(s) on page.
+[2026-12-30 20:25:33] [VA] 1 new item(s):
+[2026-12-30 20:25:33]   NEW: Attorney General Jay Jones Announces $337 Million, Bipartisan National Settlement with Snapchat for Harms to Children |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3185-attorney-general-jay-jones-announces-337-million-bipartisan-national-settlement-with-snapchat-for-harms-to-children
+[2026-12-30 20:25:33] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2026-12-30 20:25:33] [WA] Found 15 item(s) on page.
+[2026-12-30 20:25:33] [WA] 1 new item(s):
+[2026-12-30 20:25:33]   NEW: AG Brown joins bipartisan national settlement with Snapchat over youth safety | Wed, 30 Dec 2026 16:10:50 +0000 | https://www.atg.wa.gov/news/news-releases/ag-brown-joins-bipartisan-national-settlement-snapchat-over-youth-safety
+[2026-12-30 20:25:33] [WV] Fetching https://ago.wv.gov/news
+[2026-12-30 20:25:33]   Using Playwright headless browser for https://ago.wv.gov/news
+[2026-12-30 20:25:36]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55925 chars)
+[2026-12-30 20:25:36]   Playwright found 30 item(s) with configured selector
+[2026-12-30 20:25:36] [WV] Found 30 item(s) on page.
+[2026-12-30 20:25:36] [WV] 2 new item(s):
+[2026-12-30 20:25:36]   NEW: Full Story | 2026-12-30T12:00:00Z | https://ago.wv.gov/article/attorney-general-mccuskey-secures-snapchat-settlement-new-protections-west-virginia
+[2026-12-30 20:25:36]   NEW: Full Story | 2026-12-30T12:00:00Z | https://ago.wv.gov/article/attorney-general-mccuskey-urges-ncaa-let-wvu-basketballs-lorient-and-buchanan-play-kansas
+[2026-12-30 20:25:36] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-30 20:25:36]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2026-12-30 20:25:39]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1615577 chars)
+[2026-12-30 20:25:39]   Playwright found 50 item(s) with configured selector
+[2026-12-30 20:25:39] [WI] Found 50 item(s) on page.
+[2026-12-30 20:25:39] [WI] 2 new item(s):
+[2026-12-30 20:25:39]   NEW: Attorney General Kaul Joins Bipartisan National Settlement with Snapchat |  | https://www.wisdoj.gov/PressReleases/press-release-snapchat.pdf
+[2026-12-30 20:25:39]   NEW: Attorney General Kaul Announces $80 Million Bipartisan, Multistate Settlement With Hyundai, Kia for Alleged Engine Fire Hazard |  | https://www.wisdoj.gov/PressReleases/press-release-hk-settlement.pdf
+[2026-12-30 20:25:39] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2026-12-30 20:25:39] [WY] Found 2 item(s) on page.
+[2026-12-30 20:25:39] [WY] No new items.
+[2026-12-30 20:25:39] States with fetch errors: AK, KS, NH, NC, OK
+[2026-12-30 20:25:39] Sending email: 36 new item(s) across 25 state(s).
+[2026-12-30 20:25:40] ERROR sending email: Connection unexpectedly closed
+[2026-12-30 20:25:40] Done.
