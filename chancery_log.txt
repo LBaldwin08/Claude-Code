@@ -14425,3 +14425,18 @@ Call log:
 [2026-12-31 15:11:29] Found 25 opinions on page.
 [2026-12-31 15:11:29] No new opinions.
 [2026-12-31 15:11:29] Done.
+[2026-12-31 21:29:03] Checking for new DE court opinions...
+[2026-12-31 21:29:03] Using Playwright to fetch opinions page...
+[2026-12-31 21:29:06] Playwright found 25 opinion(s).
+[2026-12-31 21:29:06] Found 25 opinions on page.
+[2026-12-31 21:29:06] 4 new opinion(s)!
+[2026-12-31 21:29:06]   NEW: [12/31/2026] [Court of Chancery] Apoorva Lakshman v. BTL Foundation for International Services, et al. | C.A. No. 2025-1479-LM | MitchellM.
+[2026-12-31 21:29:06]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405590
+[2026-12-31 21:29:06]   NEW: [12/31/2026] [Superior Court] Lisa Kenevan, et. al. v. TikTok LLC, et. al. | N25C-02-073 PAW | WinstonJ.
+[2026-12-31 21:29:06]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405630
+[2026-12-31 21:29:06]   NEW: [12/31/2026] [Supreme Court(Court of Chancery)] Young-Jik Lee v. Swan Practice Holdings, P.C. | 521, 2026 | ZurnJ.
+[2026-12-31 21:29:06]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405640
+[2026-12-31 21:29:06]   NEW: [12/31/2026] [Supreme Court(Superior Court)] Sussex County Council vs Mulberry Knoll Associates, LLC | 494, 2026 | ZurnJ.
+[2026-12-31 21:29:06]        https://courts.delaware.gov/opinions/opinions/download.aspx?id=405620
+[2026-12-31 21:29:06] ERROR sending email: Connection unexpectedly closed
+[2026-12-31 21:29:06] Done.
