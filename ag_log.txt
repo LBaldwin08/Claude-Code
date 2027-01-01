@@ -54744,3 +54744,231 @@ Call log:
 [2026-12-31 20:49:23] Sending email: 24 new item(s) across 16 state(s).
 [2026-12-31 20:49:23] ERROR sending email: Connection unexpectedly closed
 [2026-12-31 20:49:23] Done.
+[2027-01-01 20:57:30] Checking for new AG press releases...
+[2027-01-01 20:57:30] Checking 50 state(s).
+[2027-01-01 20:57:30] [AL] Fetching https://www.alabamaag.gov/news/
+[2027-01-01 20:57:30]   Using Playwright headless browser for https://www.alabamaag.gov/news/
+[2027-01-01 20:57:33]   Playwright loaded page: 'Archived News - Alabama Attorney General's Office' (245175 chars)
+[2027-01-01 20:57:33]   Playwright found 27 item(s) with configured selector
+[2027-01-01 20:57:33] [AL] Found 27 item(s) on page.
+[2027-01-01 20:57:33] [AL] No new items.
+[2027-01-01 20:57:33] [AK] Fetching https://law.alaska.gov/press/news.html
+[2027-01-01 20:57:33]   Attempt 1/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2027-01-01 20:57:53]   Attempt 2/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2027-01-01 20:58:13]   Attempt 3/3 failed for https://law.alaska.gov/press/news.html: 403 Client Error: Forbidden for url: https://law.alaska.gov/press/news.html
+[2027-01-01 20:58:13] [AK] No items returned (fetch failed or empty page).
+[2027-01-01 20:58:13] [AZ] Fetching https://www.azag.gov/media/press-releases
+[2027-01-01 20:58:13] [AZ] Found 10 item(s) on page.
+[2027-01-01 20:58:13] [AZ] No new items.
+[2027-01-01 20:58:13] [AR] Fetching https://arkansasag.gov/news-alerts/news-releases/
+[2027-01-01 20:58:14] [AR] Found 50 item(s) on page.
+[2027-01-01 20:58:14] [AR] No new items.
+[2027-01-01 20:58:14] [CA] Fetching https://oag.ca.gov/news/feed
+[2027-01-01 20:58:14] [CA] Found 10 item(s) on page.
+[2027-01-01 20:58:14] [CA] 3 new item(s):
+[2027-01-01 20:58:14]   NEW: A Year in Review: Attorney General Bonta Highlights Work to Defend and Protect California’s People, Values, and Resources in 2026 | Thu, 31 Dec 2026 17:59:11 +0000 | https://oag.ca.gov/news/press-releases/year-review-attorney-general-bonta-highlights-work-defend-and-protect-california
+[2027-01-01 20:58:14]   NEW: Attorney General Bonta Files Lawsuit Challenging Trump Administration’s Illegal Attempt to Weaken Regulation of Heavy-Duty Vehicle Pollution | Thu, 31 Dec 2026 17:53:52 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-challenging-trump-administration%E2%80%99s-illegal
+[2027-01-01 20:58:14]   NEW: Attorney General Bonta Secures Critical, Early Wins Defending Social Media Safety and Warning Label Laws | Thu, 31 Dec 2026 19:50:40 +0000 | https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-critical-early-wins-defending-social-media-safety
+[2027-01-01 20:58:14] [CO] Fetching https://coag.gov/media-center/press-room/
+[2027-01-01 20:58:14] [CO] Found 50 item(s) on page.
+[2027-01-01 20:58:14] [CO] No new items.
+[2027-01-01 20:58:14] [CT] Fetching https://portal.ct.gov/ag/press-releases
+[2027-01-01 20:58:16] [CT] Found 33 item(s) on page.
+[2027-01-01 20:58:16] [CT] 1 new item(s):
+[2027-01-01 20:58:16]   NEW: Attorney General Tong Sues to Stop Trump Administration’s Illegal Attempt to Weaken Regulation of Heavy-Duty Vehicle Pollution | 12/31/2026 | https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-sues-to-stop-weakening-of-vehicle-pollution-regulations
+[2027-01-01 20:58:16] [DE] Fetching https://news.delaware.gov/category/justice/feed/
+[2027-01-01 20:58:16] [DE] Found 300 item(s) on page.
+[2027-01-01 20:58:16] [DE] No new items.
+[2027-01-01 20:58:16] [FL] Fetching https://www.myfloridalegal.com/newsreleases
+[2027-01-01 20:58:16] [FL] Found 20 item(s) on page.
+[2027-01-01 20:58:16] [FL] No new items.
+[2027-01-01 20:58:16] [GA] Fetching https://law.georgia.gov/press-releases
+[2027-01-01 20:58:17] [GA] Found 11 item(s) on page.
+[2027-01-01 20:58:17] [GA] No new items.
+[2027-01-01 20:58:17] [HI] Fetching https://ag.hawaii.gov/news-releases/
+[2027-01-01 20:58:17] [HI] Found 26 item(s) on page.
+[2027-01-01 20:58:17] [HI] No new items.
+[2027-01-01 20:58:17] [ID] Fetching https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2027-01-01 20:58:17]   Using Playwright headless browser for https://www.ag.idaho.gov/newsroom/category/press-releases/
+[2027-01-01 20:58:20]   Playwright loaded page: 'Press Releases Archives - Idaho Office of Attorney General' (68345 chars)
+[2027-01-01 20:58:20]   Playwright found 28 item(s) with fallback 'a' selector
+[2027-01-01 20:58:20] [ID] Found 28 item(s) on page.
+[2027-01-01 20:58:20] [ID] No new items.
+[2027-01-01 20:58:20] [IL] Fetching https://illinoisattorneygeneral.gov/news-room/
+[2027-01-01 20:58:21] [IL] Found 50 item(s) on page.
+[2027-01-01 20:58:21] [IL] No new items.
+[2027-01-01 20:58:21] [IN] Fetching https://www.in.gov/attorneygeneral/newsroom
+[2027-01-01 20:58:22] [IN] Found 44 item(s) on page.
+[2027-01-01 20:58:22] [IN] No new items.
+[2027-01-01 20:58:22] [IA] Fetching https://www.iowaattorneygeneral.gov/newsroom
+[2027-01-01 20:58:22] [IA] Found 10 item(s) on page.
+[2027-01-01 20:58:22] [IA] 3 new item(s):
+[2027-01-01 20:58:22]   NEW: Attorney General Brenna Bird Recaps Legacy of Serving Iowans, Upholding the Rule of Law | January 1, 2027 | https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-recaps-legacy-of-serving-iowans-upholding-the-rule-of-law/
+[2027-01-01 20:58:22]   NEW: Attorney General Brenna Bird Announces Settlement with Lorex Corporation for Home Security Cameras Tied to Chinese Company Dahua | December 31, 2026 | https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-announces-settlement-with-lorex-corporation-for-home-security-cameras-t/
+[2027-01-01 20:58:22]   NEW: Attorney General Brenna Bird Announces Pilot Program to Stop Scammers, Keep Iowans Safe Online | December 31, 2026 | https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-announces-pilot-program-to-stop-scammers-keep-iowans-safe-online/
+[2027-01-01 20:58:22] [KS] Fetching https://ag.ks.gov/about-the-office/news/press-releases
+[2027-01-01 20:58:22]   Using Playwright headless browser for https://ag.ks.gov/about-the-office/news/press-releases
+[2027-01-01 20:58:25]   Playwright loaded page: 'Access Denied' (341 chars)
+[2027-01-01 20:58:25]   Playwright: page loaded but no links matched — check selectors
+[2027-01-01 20:58:25]   [KS] Playwright fetch failed, falling back to regular scrape
+[2027-01-01 20:58:25]   Attempt 1/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2027-01-01 20:58:46]   Attempt 2/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2027-01-01 20:59:06]   Attempt 3/3 failed for https://ag.ks.gov/about-the-office/news/press-releases: 403 Client Error: Forbidden for url: https://www.ag.ks.gov/about-the-office/news/press-releases
+[2027-01-01 20:59:06] [KS] No items returned (fetch failed or empty page).
+[2027-01-01 20:59:06] [KY] Fetching https://ag.ky.gov/news/Pages/default.aspx
+[2027-01-01 20:59:07] [KY] Found 27 item(s) on page.
+[2027-01-01 20:59:07] [KY] No new items.
+[2027-01-01 20:59:07] [LA] Fetching https://ag.louisiana.gov/News
+[2027-01-01 20:59:08] [LA] Found 20 item(s) on page.
+[2027-01-01 20:59:08] [LA] No new items.
+[2027-01-01 20:59:08] [ME] Fetching https://www.maine.gov/ag/news-and-library/press-releases
+[2027-01-01 20:59:08] [ME] Found 26 item(s) on page.
+[2027-01-01 20:59:08] [ME] No new items.
+[2027-01-01 20:59:08] [MD] Fetching https://oag.maryland.gov/News/Pages/press-release-archive.aspx
+[2027-01-01 20:59:09] [MD] Found 50 item(s) on page.
+[2027-01-01 20:59:09] [MD] No new items.
+[2027-01-01 20:59:09] [MA] Fetching https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2027-01-01 20:59:09]   Using Playwright headless browser for https://www.mass.gov/orgs/office-of-the-attorney-general/news
+[2027-01-01 20:59:12]   Playwright loaded page: 'News and Announcements | Mass.gov' (180961 chars)
+[2027-01-01 20:59:12]   Playwright found 15 item(s) with configured selector
+[2027-01-01 20:59:12] [MA] Found 15 item(s) on page.
+[2027-01-01 20:59:12] [MA] No new items.
+[2027-01-01 20:59:12] [MI] Fetching https://www.michigan.gov/ag/news/press-releases
+[2027-01-01 20:59:12]   Using Playwright headless browser for https://www.michigan.gov/ag/news/press-releases
+[2027-01-01 20:59:15]   Playwright loaded page: 'Attorney General: Press Releases' (381442 chars)
+[2027-01-01 20:59:15]   Playwright found 10 item(s) with configured selector
+[2027-01-01 20:59:15] [MI] Found 10 item(s) on page.
+[2027-01-01 20:59:15] [MI] 3 new item(s):
+[2027-01-01 20:59:15]   NEW: Eli Savit Sworn In as Michigan’s 55th Attorney General |  | https://www.michigan.gov/ag/news/press-releases/2027/01/01/eli-savit-sworn-in-as-michigan-55th-attorney-general
+[2027-01-01 20:59:15]   NEW: AG Nessel Touts Key Accomplishments During Her Tenure |  | https://www.michigan.gov/ag/news/press-releases/2026/12/31/ag-nessel-touts-key-accomplishments-during-her-tenure
+[2027-01-01 20:59:15]   NEW: MDOC Inmate Charged for Fraudulent Court Filings and Alleged Prison Release Scam |  | https://www.michigan.gov/ag/news/press-releases/2026/12/30/mdoc-inmate-charged-for-fraudulent-court-filings-and-alleged-prison-release-scam
+[2027-01-01 20:59:15] [MN] Fetching https://www.ag.state.mn.us/Office/Communications.asp
+[2027-01-01 20:59:15] [MN] Found 50 item(s) on page.
+[2027-01-01 20:59:15] [MN] No new items.
+[2027-01-01 20:59:15] [MS] Fetching https://attorneygenerallynnfitch.com/media/press-releases/
+[2027-01-01 20:59:16] [MS] Found 1 item(s) on page.
+[2027-01-01 20:59:16] [MS] No new items.
+[2027-01-01 20:59:16] [MO] Fetching https://ago.mo.gov/press-releases/
+[2027-01-01 20:59:16] [MO] Found 50 item(s) on page.
+[2027-01-01 20:59:16] [MO] No new items.
+[2027-01-01 20:59:16] [MT] Fetching https://dojmt.gov/category/press-release/
+[2027-01-01 20:59:17] [MT] Found 10 item(s) on page.
+[2027-01-01 20:59:17] [MT] No new items.
+[2027-01-01 20:59:17] [NE] Fetching https://ago.nebraska.gov/rss/news
+[2027-01-01 20:59:17] [NE] Found 10 item(s) on page.
+[2027-01-01 20:59:17] [NE] No new items.
+[2027-01-01 20:59:17] [NV] Fetching https://ag.nv.gov/News/Press_Releases/
+[2027-01-01 20:59:17] [NV] Found 50 item(s) on page.
+[2027-01-01 20:59:17] [NV] No new items.
+[2027-01-01 20:59:17] [NH] Fetching https://www.doj.nh.gov/resources/press-releases
+[2027-01-01 20:59:17]   Using Playwright headless browser for https://www.doj.nh.gov/resources/press-releases
+[2027-01-01 20:59:20]   Playwright loaded page: 'Access Denied' (316 chars)
+[2027-01-01 20:59:20]   Playwright: page loaded but no links matched — check selectors
+[2027-01-01 20:59:20]   [NH] Playwright fetch failed, falling back to regular scrape
+[2027-01-01 20:59:20]   Attempt 1/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2027-01-01 20:59:40]   Attempt 2/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2027-01-01 21:00:00]   Attempt 3/3 failed for https://www.doj.nh.gov/resources/press-releases: 403 Client Error: Forbidden for url: https://www.doj.nh.gov/resources/press-releases
+[2027-01-01 21:00:00] [NH] No items returned (fetch failed or empty page).
+[2027-01-01 21:00:00] [NJ] Fetching https://www.njoag.gov/news/
+[2027-01-01 21:00:02] [NJ] Found 5 item(s) on page.
+[2027-01-01 21:00:02] [NJ] 2 new item(s):
+[2027-01-01 21:00:02]   NEW: Attorney General Davenport Joins Lawsuit Challenging Trump Administration’s Illegal Attempt to Weaken Regulation of Heavy-Duty Vehicle Pollution |  | https://www.njoag.gov/attorney-general-davenport-joins-lawsuit-challenging-trump-administrations-illegal-attempt-to-weaken-regulation-of-heavy-duty-vehicle-pollution/
+[2027-01-01 21:00:02]   NEW: Youth Charged in Connection with Shooting at American Dream Mall |  | https://www.njoag.gov/youth-charged-in-connection-with-shooting-at-american-dream-mall/
+[2027-01-01 21:00:02] [NM] Fetching https://nmdoj.gov/press-releases/
+[2027-01-01 21:00:03] [NM] Found 13 item(s) on page.
+[2027-01-01 21:00:03] [NM] No new items.
+[2027-01-01 21:00:03] [NY] Fetching https://ag.ny.gov/press-releases
+[2027-01-01 21:00:03] [NY] Found 25 item(s) on page.
+[2027-01-01 21:00:03] [NY] No new items.
+[2027-01-01 21:00:03] [NC] Fetching https://ncdoj.gov/newsroom/press-releases/
+[2027-01-01 21:00:06]   Attempt 1/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2027-01-01 21:00:30]   Attempt 2/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2027-01-01 21:00:53]   Attempt 3/3 failed for https://ncdoj.gov/newsroom/press-releases/: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[2027-01-01 21:00:53] [NC] No items returned (fetch failed or empty page).
+[2027-01-01 21:00:53] [ND] Fetching https://attorneygeneral.nd.gov/news/
+[2027-01-01 21:00:53] [ND] Found 10 item(s) on page.
+[2027-01-01 21:00:53] [ND] 1 new item(s):
+[2027-01-01 21:00:53]   NEW: A new Attorney General’s Opinion has been issued to Walsh County | December 31, 2026December 31, 2026 | https://attorneygeneral.nd.gov/a-new-attorney-generals-opinion-has-been-issued-to-walsh-county/
+[2027-01-01 21:00:53] [OH] Fetching https://www.ohioattorneygeneral.gov/Media/News-Releases
+[2027-01-01 21:00:54] [OH] Found 10 item(s) on page.
+[2027-01-01 21:00:54] [OH] 2 new item(s):
+[2027-01-01 21:00:54]   NEW: Ohio Secures $160 Million Agreement With Norfolk Southern Over 2023 East Palestine Train Derailment | 12/31/2026 | https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/Ohio-Secures-$160-Million-Agreement-With-Norfolk-S
+[2027-01-01 21:00:54]   NEW: AG Wilson Announces $5.5 Million Settlement With Debt Collector | 12/30/2026 | https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Announces-$5-5-Million-Settlement-With-D
+[2027-01-01 21:00:54] [OK] Fetching https://oklahoma.gov/oag/news/newsroom.html
+[2027-01-01 21:00:54]   Using Playwright headless browser for https://oklahoma.gov/oag/news/newsroom.html
+[2027-01-01 21:00:56]   Playwright loaded page: 'News Releases' (849683 chars)
+[2027-01-01 21:00:57]   Playwright: page loaded but no links matched — check selectors
+[2027-01-01 21:00:57]   [OK] Playwright fetch failed, falling back to regular scrape
+[2027-01-01 21:00:57] [OK] No items returned (fetch failed or empty page).
+[2027-01-01 21:00:57] [OR] Fetching https://www.doj.state.or.us/media/news-media-releases/all-media-releases/
+[2027-01-01 21:00:58] [OR] Found 10 item(s) on page.
+[2027-01-01 21:00:58] [OR] 1 new item(s):
+[2027-01-01 21:00:58]   NEW: Attorney General Rayfield Takes Action to Stop Trump Administration from Gutting Vehicle Pollution Regulation |  | https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-action-to-stop-trump-administration-from-gutting-vehicle-pollution-regulation/
+[2027-01-01 21:00:58] [PA] Fetching https://www.attorneygeneral.gov/taking-action/
+[2027-01-01 21:00:59] [PA] Found 12 item(s) on page.
+[2027-01-01 21:00:59] [PA] 2 new item(s):
+[2027-01-01 21:00:59]   NEW: Press ReleaseDEC 31, 2026AG Sunday Announces Settlement with Norfolk Southern for Outstanding Costs Tied to Pollution, Possible Health Impacts Caused by 2023 Train Derailment in OhioHARRISBURG — Attorney General Dave Sunday announced a settlement with Norfolk Southern resolving outstanding costs for impacts to Pennsylvania residents and first responders — and contamination of natural…Read more | 2026-12-31T16:43:00-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-settlement-with-norfolk-southern-for-outstanding-costs-tied-to-pollution-possible-health-impacts-caused-by-2023-train-derailment-in-ohio/
+[2027-01-01 21:00:59]   NEW: Press ReleaseDEC 30, 2026AG Sunday Announces National Settlement with Debt Collectors Portfolio Recovery Associates that will Bring Payments to Thousands of PennsylvaniansHARRISBURG – Attorney General Dave Sunday announced that Pennsylvania has joined 36 other states in reaching a $5.5 million dollar national settlement with Portfolio Recovery Associates (PRA), one…Read more | 2026-12-30T16:07:50-05:00 | https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-national-settlement-with-debt-collectors-portfolio-recovery-associates-that-will-bring-payments-to-thousands-of-pennsylvanians/
+[2027-01-01 21:00:59] [RI] Fetching https://riag.ri.gov/press-releases.xml
+[2027-01-01 21:00:59] [RI] Found 10 item(s) on page.
+[2027-01-01 21:00:59] [RI] 2 new item(s):
+[2027-01-01 21:00:59]   NEW: Attorney General Neronha announces two bipartisan consumer settlements, securing over $670,000 for the state and affected Rhode Island consumers | Thu, 31 Dec 2026 15:32:36 +0000 | https://riag.ri.gov/press-releases/attorney-general-neronha-announces-two-bipartisan-consumer-settlements-securing-over
+[2027-01-01 21:00:59]   NEW: Attorney General Neronha secures $650,000 in restitution for consumers affected by prescription drug cost-sharing program | Wed, 30 Dec 2026 17:24:09 +0000 | https://riag.ri.gov/press-releases/attorney-general-neronha-secures-650000-restitution-consumers-affected-prescription
+[2027-01-01 21:00:59] [SC] Fetching https://www.scag.gov/about-the-office/news/
+[2027-01-01 21:00:59]   Using Playwright headless browser for https://www.scag.gov/about-the-office/news/
+[2027-01-01 21:01:02]   Playwright loaded page: 'News - South Carolina Attorney General' (109480 chars)
+[2027-01-01 21:01:02]   Playwright found 9 item(s) with fallback 'a' selector
+[2027-01-01 21:01:02] [SC] Found 9 item(s) on page.
+[2027-01-01 21:01:02] [SC] No new items.
+[2027-01-01 21:01:02] [SD] Fetching https://atg.sd.gov/pressreleasearchive.aspx
+[2027-01-01 21:01:02]   Using Playwright headless browser for https://atg.sd.gov/pressreleasearchive.aspx?year=2027&month=1
+[2027-01-01 21:01:05]   Playwright loaded page: 'South Dakota Attorney General' (36024 chars)
+[2027-01-01 21:01:05]   Playwright found 1 item(s) with fallback 'a' selector
+[2027-01-01 21:01:05] [SD] Found 1 item(s) on page.
+[2027-01-01 21:01:05] [SD] No new items.
+[2027-01-01 21:01:05] [TN] Fetching https://www.tn.gov/attorneygeneral/news.html
+[2027-01-01 21:01:05]   Attempt 1/3 failed for https://www.tn.gov/attorneygeneral/news.html: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2027-01-01 21:01:25] [TN] Found 50 item(s) on page.
+[2027-01-01 21:01:25] [TN] No new items.
+[2027-01-01 21:01:25] [TX] Fetching https://www.texasattorneygeneral.gov/news/releases
+[2027-01-01 21:01:26] [TX] Found 50 item(s) on page.
+[2027-01-01 21:01:26] [TX] 1 new item(s):
+[2027-01-01 21:01:26]   NEW: Attor­ney Gen­er­al Ken Pax­ton Secures Set­tle­ment to Pro­tect Texas’s South­ern Bor­der with Float­ing Bar­ri­ers for the Next30Years |  | https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-settlement-protect-texass-southern-border-floating-barriers-next
+[2027-01-01 21:01:26] [UT] Fetching https://attorneygeneral.utah.gov/newsroom/
+[2027-01-01 21:01:26]   Using Playwright headless browser for https://attorneygeneral.utah.gov/newsroom/
+[2027-01-01 21:01:28]   Playwright loaded page: 'Press Releases - Utah Attorney General' (308632 chars)
+[2027-01-01 21:01:29]   Playwright found 50 item(s) with fallback 'a' selector
+[2027-01-01 21:01:29] [UT] Found 50 item(s) on page.
+[2027-01-01 21:01:29] [UT] No new items.
+[2027-01-01 21:01:29] [VT] Fetching https://ago.vermont.gov/blog/category/press-releases
+[2027-01-01 21:01:29] [VT] Found 50 item(s) on page.
+[2027-01-01 21:01:29] [VT] No new items.
+[2027-01-01 21:01:29] [VA] Fetching https://www.oag.state.va.us/media-center/news-releases
+[2027-01-01 21:01:30] [VA] Found 50 item(s) on page.
+[2027-01-01 21:01:30] [VA] 1 new item(s):
+[2027-01-01 21:01:30]   NEW: Attorney General Jay Jones Recognizes January 2027 as Human Trafficking Prevention Month |  | https://www.oag.state.va.us/media-center/news-releases/jay-jones/3186-attorney-general-jay-jones-recognizes-january-2027-as-human-trafficking-prevention-month
+[2027-01-01 21:01:30] [WA] Fetching https://www.atg.wa.gov/news/news-releases-rss
+[2027-01-01 21:01:30] [WA] Found 15 item(s) on page.
+[2027-01-01 21:01:30] [WA] 1 new item(s):
+[2027-01-01 21:01:30]   NEW: AG Brown sues over EPA’s illegal attempt to weaken regulation of heavy-duty truck emissions | Thu, 31 Dec 2026 22:21:28 +0000 | https://www.atg.wa.gov/news/news-releases/ag-brown-sues-over-epa-s-illegal-attempt-weaken-regulation-heavy-duty-truck
+[2027-01-01 21:01:30] [WV] Fetching https://ago.wv.gov/news
+[2027-01-01 21:01:30]   Using Playwright headless browser for https://ago.wv.gov/news
+[2027-01-01 21:01:33]   Playwright loaded page: 'News | Office of the WV Attorney General John B. McCuskey' (55925 chars)
+[2027-01-01 21:01:33]   Playwright found 30 item(s) with configured selector
+[2027-01-01 21:01:33] [WV] Found 30 item(s) on page.
+[2027-01-01 21:01:33] [WV] No new items.
+[2027-01-01 21:01:33] [WI] Fetching https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2027-01-01 21:01:33]   Using Playwright headless browser for https://www.wisdoj.gov/Pages/AboutUs/press-releases.aspx
+[2027-01-01 21:01:37]   Playwright loaded page: 'Wisconsin Department of Justice Press Release Archive' (1910265 chars)
+[2027-01-01 21:01:37]   Playwright found 50 item(s) with configured selector
+[2027-01-01 21:01:37] [WI] Found 50 item(s) on page.
+[2027-01-01 21:01:37] [WI] 2 new item(s):
+[2027-01-01 21:01:37]   NEW: Attorney General Kaul Joins Bipartisan National Settlement with Snapchat |  | https://www.wisdoj.gov/_layouts/15/listform.aspx?PageType=4&ListId=%7B63019BF3%2D2ABB%2D438C%2D8369%2DB8A8D29AF1C5%7D&ID=1482&ContentTypeID=0x010091179977300F2C42B866C53EF47002F2
+[2027-01-01 21:01:37]   NEW: Attorney General Kaul Announces $80 Million Bipartisan, Multistate Settlement With Hyundai, Kia for Alleged Engine Fire Hazard |  | https://www.wisdoj.gov/_layouts/15/listform.aspx?PageType=4&ListId=%7B63019BF3%2D2ABB%2D438C%2D8369%2DB8A8D29AF1C5%7D&ID=1481&ContentTypeID=0x010091179977300F2C42B866C53EF47002F2
+[2027-01-01 21:01:37] [WY] Fetching https://sites.google.com/a/wyo.gov/wy-ag/press-releases
+[2027-01-01 21:01:38] [WY] Found 2 item(s) on page.
+[2027-01-01 21:01:38] [WY] No new items.
+[2027-01-01 21:01:38] States with fetch errors: AK, KS, NH, NC, OK
+[2027-01-01 21:01:38] Sending email: 25 new item(s) across 14 state(s).
+[2027-01-01 21:01:38] ERROR sending email: Connection unexpectedly closed
+[2027-01-01 21:01:38] Done.
