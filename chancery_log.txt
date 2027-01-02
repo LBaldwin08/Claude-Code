@@ -14477,3 +14477,10 @@ Call log:
 [2027-01-02 03:35:45] Found 0 opinions on page.
 [2027-01-02 03:35:45] No new opinions.
 [2027-01-02 03:35:45] Done.
+[2027-01-02 11:02:16] Checking for new DE court opinions...
+[2027-01-02 11:02:16] Using Playwright to fetch opinions page...
+[2027-01-02 11:02:27] DEBUG: 0 opinions found. Sample links on page: [('#content', 'Skip to Content'), ('#CourtsMenu', 'Courts'), ('/supreme/', 'Supreme Court'), ('/chancery/', 'Court of Chancery'), ('/superior/', 'Superior Court'), ('/family/', 'Family Court'), ('/commonpleas/', 'Court of Common Pleas'), ('/jpcourt/', 'Justice of the Peace'), ('/aoc/', 'Administrative Office of the Courts'), ('/aoc/ada.aspx', 'Accessibility'), ('/aoc/communitycourt.aspx', 'Community Court'), ('/locations/', 'Hours and Locations'), ('/locations/holidays.aspx', 'Holidays and Closings'), ('/aoc/courtinterpreter/', 'Interpreter Services'), ('/career/', 'Job Opportunities'), ('/lawlibraries/', 'Judicial Law Libraries'), ('/agencies.aspx', 'Non-Judicial Agencies'), ('/overview.aspx', 'Overview of the Courts'), ('#ServicesMenu', 'eServices'), ('/lawlibraries/chat.aspx', 'Ask a Law Librarian')]
+[2027-01-02 11:02:27] Playwright found 0 opinion(s).
+[2027-01-02 11:02:27] Found 0 opinions on page.
+[2027-01-02 11:02:27] No new opinions.
+[2027-01-02 11:02:27] Done.
