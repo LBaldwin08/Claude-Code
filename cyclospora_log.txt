@@ -5836,3 +5836,40 @@
 [2027-01-01 21:14:47] [cdc_newsroom] No new items.
 [2027-01-01 21:14:47] No new cyclospora + Taylor Farms/Taco Bell matches.
 [2027-01-01 21:14:47] Done.
+[2027-01-02 19:16:03] Checking for new FDA/CDC cyclospora items...
+[2027-01-02 19:16:03] [fda_outbreaks] Fetching https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+[2027-01-02 19:16:03]   Using Playwright headless browser for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+[2027-01-02 19:16:05]   Playwright loaded page: '' (161 chars)
+[2027-01-02 19:16:06]   Playwright: page loaded but no links matched — check selectors
+[2027-01-02 19:16:06]   [fda_outbreaks] Playwright fetch failed, falling back to plain HTTP
+[2027-01-02 19:16:06]   Attempt 1/3 failed for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:16:26]   Attempt 2/3 failed for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:16:46]   Attempt 3/3 failed for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:16:46] [fda_outbreaks] No items returned (fetch failed or empty page).
+[2027-01-02 19:16:46] [fda_recalls] Fetching https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml
+[2027-01-02 19:16:46]   Attempt 1/3 failed for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:17:07]   Attempt 2/3 failed for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:17:27]   Attempt 3/3 failed for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:17:27]   [fda_recalls] RSS fetch failed, falling back to HTML scrape
+[2027-01-02 19:17:27]   Using Playwright headless browser for https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts
+[2027-01-02 19:17:29]   Playwright loaded page: '' (161 chars)
+[2027-01-02 19:17:29]   Playwright: page loaded but no links matched — check selectors
+[2027-01-02 19:17:29]   [fda_recalls] Playwright fetch failed, falling back to plain HTTP
+[2027-01-02 19:17:29]   Attempt 1/3 failed for https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:17:49]   Attempt 2/3 failed for https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:18:10]   Attempt 3/3 failed for https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+[2027-01-02 19:18:10] [fda_recalls] No items returned (fetch failed or empty page).
+[2027-01-02 19:18:10] [cdc_cyclospora] Fetching https://www.cdc.gov/cyclosporiasis/outbreaks/index.html
+[2027-01-02 19:18:10]   Using Playwright headless browser for https://www.cdc.gov/cyclosporiasis/outbreaks/index.html
+[2027-01-02 19:18:13]   Playwright loaded page: 'Cyclosporiasis Outbreaks and Investigations | Cyclosporiasis | CDC' (65156 chars)
+[2027-01-02 19:18:13]   Playwright found 5 item(s) with configured selector
+[2027-01-02 19:18:13] [cdc_cyclospora] Found 5 item(s) on page.
+[2027-01-02 19:18:13] [cdc_cyclospora] No new items.
+[2027-01-02 19:18:13] [cdc_newsroom] Fetching https://www.cdc.gov/media/index.html
+[2027-01-02 19:18:13]   Using Playwright headless browser for https://www.cdc.gov/media/index.html
+[2027-01-02 19:18:15]   Playwright loaded page: 'CDC Newsroom | CDC' (102061 chars)
+[2027-01-02 19:18:15]   Playwright found 11 item(s) with configured selector
+[2027-01-02 19:18:15] [cdc_newsroom] Found 11 item(s) on page.
+[2027-01-02 19:18:15] [cdc_newsroom] No new items.
+[2027-01-02 19:18:15] No new cyclospora + Taylor Farms/Taco Bell matches.
+[2027-01-02 19:18:15] Done.
